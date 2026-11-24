@@ -1062,6 +1062,34 @@ PTREE DecompCplus::IntDecomp ( const PTREE &paramTree, int funcAlone )
             statementf = 0 ;
             @exp "(" @list ")";
             break ;
+        case <GENERIC_ENTRY,type,exp> : 
+            {
+                statementf =  0 ;
+                @type <S> ":" <S> @exp
+            }
+            break ;
+        case <GENERIC_DEFAULT,exp> : 
+            {
+                statementf =  0 ;
+                "default" <S> ":" <S> @exp
+            }
+            break ;
+        case <GENERIC,exp,list> : 
+            {
+                PTREE   entry ;
+                statementf =  0 ;
+                "_Generic(" @exp "," <NL>
+                    <T> {{
+                            while ( (entry = nextl(list)) ) {
+                                @entry
+                                if ( list != () ) {
+                                    "," <NL>
+                                }
+                            }
+                        }}
+                ")";
+            }
+            break ;
         case <VA_ARG,exp1,exp2> : 
             statementf = 0 ;
             "va_arg(" @exp1 "," @exp2 ")";

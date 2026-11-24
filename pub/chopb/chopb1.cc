@@ -811,13 +811,13 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                         UnputChar(1);
 #line 317 "chopb.met"
-                        goto _exitDumpToken50;
+                        goto _exitDumpToken53;
 #line 317 "chopb.met"
                     }
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken50 :;
+                _exitDumpToken53 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -875,7 +875,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken53 :;
+                _exitDumpToken56 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -921,7 +921,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                         UnputChar(1);
 #line 317 "chopb.met"
-                        goto _exitDumpToken56;
+                        goto _exitDumpToken59;
 #line 317 "chopb.met"
                     }
 #line 317 "chopb.met"
@@ -943,7 +943,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken56 :;
+                _exitDumpToken59 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1041,7 +1041,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken62 :;
+                _exitDumpToken65 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1105,7 +1105,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                             break;
 #line 317 "chopb.met"
-                        _exitDumpToken67 :;
+                        _exitDumpToken70 :;
 #line 317 "chopb.met"
                         default :
 #line 317 "chopb.met"
@@ -1141,7 +1141,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken65 :;
+                _exitDumpToken68 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1183,7 +1183,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken70 :;
+                _exitDumpToken73 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1241,7 +1241,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken73 :;
+                _exitDumpToken76 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1299,7 +1299,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken76 :;
+                _exitDumpToken79 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1347,7 +1347,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                             break;
 #line 317 "chopb.met"
-                        _exitDumpToken79 :;
+                        _exitDumpToken82 :;
 #line 317 "chopb.met"
                         default :
 #line 317 "chopb.met"
@@ -1433,7 +1433,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                                         UnputChar(1);
 #line 317 "chopb.met"
-                                        goto _exitDumpToken85;
+                                        goto _exitDumpToken88;
 #line 317 "chopb.met"
                                     }
 #line 317 "chopb.met"
@@ -1459,7 +1459,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                                         UnputChar(1);
 #line 317 "chopb.met"
-                                        goto _exitDumpToken85;
+                                        goto _exitDumpToken88;
 #line 317 "chopb.met"
                                     }
 #line 317 "chopb.met"
@@ -1485,19 +1485,19 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                                         UnputChar(1);
 #line 317 "chopb.met"
-                                        goto _exitDumpToken85;
+                                        goto _exitDumpToken88;
 #line 317 "chopb.met"
                                     }
 #line 317 "chopb.met"
                                     break;
 #line 317 "chopb.met"
-                                _exitDumpToken85 :;
+                                _exitDumpToken88 :;
 #line 317 "chopb.met"
                                 default :
 #line 317 "chopb.met"
                                     UnputChar(3);
 #line 317 "chopb.met"
-                                goto _exitDumpToken78;
+                                goto _exitDumpToken81;
 #line 317 "chopb.met"
                             }
 #line 317 "chopb.met"
@@ -1505,7 +1505,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                             UnputChar(2);
 #line 317 "chopb.met"
-                            goto _exitDumpToken78;
+                            goto _exitDumpToken81;
 #line 317 "chopb.met"
                         }
 #line 317 "chopb.met"
@@ -1513,13 +1513,13 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                         UnputChar(1);
 #line 317 "chopb.met"
-                        goto _exitDumpToken78;
+                        goto _exitDumpToken81;
 #line 317 "chopb.met"
                     }
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken78 :;
+                _exitDumpToken81 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1567,7 +1567,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                             break;
 #line 317 "chopb.met"
-                        _exitDumpToken90 :;
+                        _exitDumpToken93 :;
 #line 317 "chopb.met"
                         default :
 #line 317 "chopb.met"
@@ -1603,7 +1603,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken89 :;
+                _exitDumpToken92 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1661,7 +1661,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken93 :;
+                _exitDumpToken96 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1703,7 +1703,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken96 :;
+                _exitDumpToken99 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1745,7 +1745,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken98 :;
+                _exitDumpToken101 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1787,7 +1787,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken100 :;
+                _exitDumpToken103 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1877,7 +1877,7 @@ int chopb::Lex ()
 #line 317 "chopb.met"
                     break;
 #line 317 "chopb.met"
-                _exitDumpToken105 :;
+                _exitDumpToken108 :;
 #line 317 "chopb.met"
                 default :
 #line 317 "chopb.met"
@@ -1901,9 +1901,79 @@ int chopb::Lex ()
 #line 317 "chopb.met"
             NextChar();
 #line 317 "chopb.met"
-            if (GetStringS("_extension__",1)) {
+            switch(c) {
 #line 317 "chopb.met"
-                lexEl.Value = chopb::__EXTENSION__;
+                case '_' :
+#line 317 "chopb.met"
+                    NextChar();
+#line 317 "chopb.met"
+                    if (GetStringS("extension__",1)) {
+#line 317 "chopb.met"
+                        lexEl.Value = chopb::__EXTENSION__;
+#line 317 "chopb.met"
+                        firstOnLine = 0;
+#line 317 "chopb.met"
+                        tokenAhead = 1;
+#line 317 "chopb.met"
+                        PUT_COORD_CALL;
+#line 317 "chopb.met"
+                        return(1);
+#line 317 "chopb.met"
+                    } else {
+#line 317 "chopb.met"
+                        UnputChar(1);
+#line 317 "chopb.met"
+                        goto _exitDumpToken110;
+#line 317 "chopb.met"
+                    }
+#line 317 "chopb.met"
+                    break;
+#line 317 "chopb.met"
+                case 'G' :
+#line 317 "chopb.met"
+                    NextChar();
+#line 317 "chopb.met"
+                    if (GetStringS("eneric",1)) {
+#line 317 "chopb.met"
+                        lexEl.Value = chopb::_GENERIC;
+#line 317 "chopb.met"
+                        firstOnLine = 0;
+#line 317 "chopb.met"
+                        tokenAhead = 1;
+#line 317 "chopb.met"
+                        PUT_COORD_CALL;
+#line 317 "chopb.met"
+                        return(1);
+#line 317 "chopb.met"
+                    } else {
+#line 317 "chopb.met"
+                        UnputChar(1);
+#line 317 "chopb.met"
+                        goto _exitDumpToken110;
+#line 317 "chopb.met"
+                    }
+#line 317 "chopb.met"
+                    break;
+#line 317 "chopb.met"
+                _exitDumpToken110 :;
+#line 317 "chopb.met"
+                default :
+#line 317 "chopb.met"
+                    UnputChar(1);
+#line 317 "chopb.met"
+                goto _exitDumpToken0;
+#line 317 "chopb.met"
+            }
+#line 317 "chopb.met"
+            break;
+#line 317 "chopb.met"
+        case 'd' :
+#line 317 "chopb.met"
+            NextChar();
+#line 317 "chopb.met"
+            if (GetStringS("efault",1)) {
+#line 317 "chopb.met"
+                lexEl.Value = chopb::DEFAULT;
 #line 317 "chopb.met"
                 firstOnLine = 0;
 #line 317 "chopb.met"
@@ -8346,82 +8416,10 @@ int chopb::formatBeg ()
     ETCO
     TILD
     OPERATOR
--- 83 -- ident_mul
+-- 83 -- generic
     META
-    IDENT
-    DPOIDPOI
--- 84 -- include_dir
-    META
-    INCLUDE_DIR
--- 85 -- inclusive_or_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 86 -- initializer
-    ALWAYS
--- 87 -- inline_namespace
-    META
-    INLINE
--- 88 -- inside_declaration
-    ALWAYS
--- 89 -- inside_declaration1
+    _GENERIC
+-- 84 -- generic_entry
     META
     IDENT
     AUTO
@@ -8452,22 +8450,129 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 90 -- inside_declaration2
+    DEFAULT
+-- 85 -- ident_mul
+    META
+    IDENT
+    DPOIDPOI
+-- 86 -- include_dir
+    META
+    INCLUDE_DIR
+-- 87 -- inclusive_or_expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 88 -- initializer
+    ALWAYS
+-- 89 -- inline_namespace
+    META
+    INLINE
+-- 90 -- inside_declaration
+    ALWAYS
+-- 91 -- inside_declaration1
+    META
+    IDENT
+    AUTO
+    REGISTER
+    VOLATILE
+    __ATTRIBUTE__
+    __ASM__
+    INLINE
+    VIRTUAL
+    FRIEND
+    CONST
+    CONSTEXPR
+    CONSTEVAL
+    NOEXCEPT
+    ENUM
+    STRUCT
+    UNION
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 92 -- inside_declaration2
     META
     IDENT
     DPOI
--- 91 -- inside_declaration_extension
+-- 93 -- inside_declaration_extension
     ALWAYS
--- 92 -- label_beg
+-- 94 -- label_beg
     META
     IDENT
--- 93 -- lambda
+-- 95 -- lambda
     META
     COUV
--- 94 -- linkage_specification
+-- 96 -- linkage_specification
     META
     EXTERN
--- 95 -- logical_and_expression
+-- 97 -- logical_and_expression
     META
     IDENT
     STRING
@@ -8528,7 +8633,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 96 -- logical_or_expression
+-- 98 -- logical_or_expression
     META
     IDENT
     STRING
@@ -8589,10 +8694,10 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 97 -- long_type
+-- 99 -- long_type
     META
     LONG
--- 98 -- macro
+-- 100 -- macro
     META
     DECLARE_DYNAMIC
     DECLARE_SERIAL
@@ -8605,19 +8710,19 @@ int chopb::formatBeg ()
     CATCH_ALL
     CATCH_UPPER
     AND_CATCH
--- 99 -- macro_extended
+-- 101 -- macro_extended
     ALWAYS
--- 100 -- main_entry
+-- 102 -- main_entry
     META
     LANGUAGE
--- 101 -- member_declarator
+-- 103 -- member_declarator
     META
     IDENT
     DPOIDPOI
--- 102 -- message_map
+-- 104 -- message_map
     META
     BEGIN_MESSAGE_MAP
--- 103 -- multiplicative_expression
+-- 105 -- multiplicative_expression
     META
     IDENT
     STRING
@@ -8678,14 +8783,14 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 104 -- name_space
+-- 106 -- name_space
     META
     NAMESPACE
     USING
--- 105 -- new_1
+-- 107 -- new_1
     META
     POUV
--- 106 -- new_2
+-- 108 -- new_2
     META
     IDENT
     AUTO
@@ -8717,9 +8822,9 @@ int chopb::formatBeg ()
     SIGNED
     UNSIGNED
     POUV
--- 107 -- new_declarator
+-- 109 -- new_declarator
     ALWAYS
--- 108 -- new_type_name
+-- 110 -- new_type_name
     META
     IDENT
     AUTO
@@ -8750,24 +8855,24 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 109 -- noexcept_call
+-- 111 -- noexcept_call
     META
     NOEXCEPT
--- 110 -- none_statement
+-- 112 -- none_statement
     ALWAYS
--- 111 -- operator_function_name
+-- 113 -- operator_function_name
     META
     OPERATOR
--- 112 -- other_config
+-- 114 -- other_config
     META
     PRAGMA_CONTENT
--- 113 -- parameter_list
+-- 115 -- parameter_list
     META
     POUV
--- 114 -- parameter_list_extended
+-- 116 -- parameter_list_extended
     META
     POUV
--- 115 -- pm_expression
+-- 117 -- pm_expression
     META
     IDENT
     STRING
@@ -8828,7 +8933,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 116 -- postfix_expression
+-- 118 -- postfix_expression
     META
     IDENT
     STRING
@@ -8879,13 +8984,13 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 117 -- pretty::bidon
+-- 119 -- pretty::bidon
     META
     PLUS____TIRETIRETIRETIRETIRETIRE____
--- 118 -- pretty::parse_entry
+-- 120 -- pretty::parse_entry
     META
     PLUS____TIRETIRETIRETIRETIRETIRE____
--- 119 -- primary_expression
+-- 121 -- primary_expression
     META
     IDENT
     STRING
@@ -8922,14 +9027,14 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 120 -- program
+-- 122 -- program
     ALWAYS
--- 121 -- protect_declare
+-- 123 -- protect_declare
     META
     PRIVATE
     PROTECTED
     PUBLIC
--- 122 -- protected_array_declaration
+-- 124 -- protected_array_declaration
     META
     _PROTECTEDARRAY
     _PROTECTEDARRAY_S
@@ -8937,27 +9042,27 @@ int chopb::formatBeg ()
     _PROTECTEDPOINTER_S
     _TYPEDEF_PROTECTEDARRAY
     _TYPEDEF_PROTECTEDARRAY_S
--- 123 -- ptr_operator
+-- 125 -- ptr_operator
     META
     IDENT
     DPOIDPOI
     ETOI
     ETCO
--- 124 -- qualified_name
+-- 126 -- qualified_name
     META
     IDENT
     TILD
--- 125 -- qualified_name_elem
+-- 127 -- qualified_name_elem
     META
     DPOIDPOI
--- 126 -- quick_prog
+-- 128 -- quick_prog
     ALWAYS
--- 127 -- quick_prog_elem
+-- 129 -- quick_prog_elem
     ALWAYS
--- 128 -- range_in_liste
+-- 130 -- range_in_liste
     META
     IDENT
--- 129 -- range_modifier
+-- 131 -- range_modifier
     META
     IDENT
     REGISTER
@@ -8971,7 +9076,7 @@ int chopb::formatBeg ()
     CONSTEXPR
     CONSTEVAL
     NOEXCEPT
--- 130 -- range_modifier_function
+-- 132 -- range_modifier_function
     META
     __ATTRIBUTE__
     __ASM__
@@ -8982,12 +9087,12 @@ int chopb::formatBeg ()
     CONSTEXPR
     CONSTEVAL
     NOEXCEPT
--- 131 -- range_modifier_ident
+-- 133 -- range_modifier_ident
     ALWAYS
--- 132 -- range_pragma
+-- 134 -- range_pragma
     META
     PRAGMA_RANGE
--- 133 -- relational_expression
+-- 135 -- relational_expression
     META
     IDENT
     STRING
@@ -9048,9 +9153,9 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 134 -- sc_specifier
+-- 136 -- sc_specifier
     ALWAYS
--- 135 -- shift_expression
+-- 137 -- shift_expression
     META
     IDENT
     STRING
@@ -9111,7 +9216,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 136 -- short_long_int_char
+-- 138 -- short_long_int_char
     META
     INT
     CHAR
@@ -9119,30 +9224,13 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 137 -- signed_type
+-- 139 -- signed_type
     META
     SIGNED
--- 138 -- simple_ident
+-- 140 -- simple_ident
     META
     IDENT
--- 139 -- simple_type
-    META
-    IDENT
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
--- 140 -- simple_type_name
+-- 141 -- simple_type
     META
     IDENT
     AUTO
@@ -9159,12 +9247,29 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 141 -- sizeof_type
+-- 142 -- simple_type_name
+    META
+    IDENT
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 143 -- sizeof_type
     META
     POUV
--- 142 -- stat_all
+-- 144 -- stat_all
     ALWAYS
--- 143 -- stat_dir
+-- 145 -- stat_dir
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -9176,7 +9281,7 @@ int chopb::formatBeg ()
     DEFINE_DIR
     UNDEF_DIR
     LINE_REFERENCE_DIR
--- 144 -- stat_dir_switch
+-- 146 -- stat_dir_switch
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -9188,7 +9293,7 @@ int chopb::formatBeg ()
     DEFINE_DIR
     UNDEF_DIR
     LINE_REFERENCE_DIR
--- 145 -- stat_if_dir
+-- 147 -- stat_if_dir
     META
     IDENT
     STRING
@@ -9249,11 +9354,11 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 146 -- stat_ifdef_dir
+-- 148 -- stat_ifdef_dir
     META
     IFDEF_DIR
     IFNDEF_DIR
--- 147 -- statement
+-- 149 -- statement
     META
     GOTO
     IDENT
@@ -9336,7 +9441,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 148 -- statement_expression
+-- 150 -- statement_expression
     META
     IDENT
     STRING
@@ -9397,10 +9502,10 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 149 -- string_list
+-- 151 -- string_list
     META
     STRING
--- 150 -- switch_elem
+-- 152 -- switch_elem
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -9414,13 +9519,13 @@ int chopb::formatBeg ()
     LINE_REFERENCE_DIR
     CASE
     DEFAULT
--- 151 -- switch_list
+-- 153 -- switch_list
     META
     AOUV
--- 152 -- template_type
+-- 154 -- template_type
     META
     INFE
--- 153 -- type_and_declarator
+-- 155 -- type_and_declarator
     META
     IDENT
     AUTO
@@ -9453,41 +9558,10 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 154 -- type_descr
+-- 156 -- type_descr
     META
     IDENT
--- 155 -- type_name
-    META
-    IDENT
-    AUTO
-    REGISTER
-    VOLATILE
-    __ATTRIBUTE__
-    __ASM__
-    INLINE
-    VIRTUAL
-    FRIEND
-    CONST
-    CONSTEXPR
-    CONSTEVAL
-    NOEXCEPT
-    ENUM
-    STRUCT
-    UNION
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
--- 156 -- type_specifier
+-- 157 -- type_name
     META
     IDENT
     AUTO
@@ -9518,7 +9592,7 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 157 -- type_specifier_without_param
+-- 158 -- type_specifier
     META
     IDENT
     AUTO
@@ -9549,7 +9623,7 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 158 -- typedef_and_declarator
+-- 159 -- type_specifier_without_param
     META
     IDENT
     AUTO
@@ -9580,7 +9654,38 @@ int chopb::formatBeg ()
     SHORT
     SIGNED
     UNSIGNED
--- 159 -- unary_expression
+-- 160 -- typedef_and_declarator
+    META
+    IDENT
+    AUTO
+    REGISTER
+    VOLATILE
+    __ATTRIBUTE__
+    __ASM__
+    INLINE
+    VIRTUAL
+    FRIEND
+    CONST
+    CONSTEXPR
+    CONSTEVAL
+    NOEXCEPT
+    ENUM
+    STRUCT
+    UNION
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 161 -- unary_expression
     META
     IDENT
     STRING
@@ -9641,10 +9746,10 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 160 -- unsigned_type
+-- 162 -- unsigned_type
     META
     UNSIGNED
--- 161 -- cplus::assignment_expression
+-- 163 -- cplus::assignment_expression
     META
     IDENT
     STRING
@@ -9705,71 +9810,10 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 162 -- cplus::cast_expression_value
+-- 164 -- cplus::cast_expression_value
     META
     POUV
--- 163 -- cplus::exclusive_or_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 164 -- cplus::expression
+-- 165 -- cplus::exclusive_or_expression
     META
     IDENT
     STRING
@@ -9830,9 +9874,70 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 165 -- cplus::main_entry
+-- 166 -- cplus::expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 167 -- cplus::main_entry
     ALWAYS
--- 166 -- cplus::multiplicative_expression
+-- 168 -- cplus::multiplicative_expression
     META
     IDENT
     STRING
@@ -9893,7 +9998,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 167 -- cplus::postfix_expression
+-- 169 -- cplus::postfix_expression
     META
     IDENT
     STRING
@@ -9944,7 +10049,7 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 168 -- cplus::primary_expression
+-- 170 -- cplus::primary_expression
     META
     IDENT
     STRING
@@ -9974,69 +10079,9 @@ int chopb::formatBeg ()
     TILD
     OPERATOR
     VA_ARG
+    _GENERIC
     COUV
--- 169 -- cplus::relational_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 170 -- cplus::shift_expression
+-- 171 -- cplus::relational_expression
     META
     IDENT
     STRING
@@ -10097,7 +10142,68 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 171 -- cplus::statement
+-- 172 -- cplus::shift_expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 173 -- cplus::statement
     META
     GOTO
     IDENT
@@ -10174,18 +10280,18 @@ int chopb::formatBeg ()
     NEXTL
     PARSE
     IN
--- 172 -- old
+-- 174 -- old
     ALWAYS
--- 173 -- prog
+-- 175 -- prog
     META
     LANGUAGE
--- 174 -- take_follow
+-- 176 -- take_follow
     META
     INFE
     INFESUPE
--- 175 -- take_follow_list
+-- 177 -- take_follow_list
     ALWAYS
--- 176 -- take_follow_super
+-- 178 -- take_follow_super
     META
     IDENT
     STRING
@@ -10248,42 +10354,42 @@ int chopb::formatBeg ()
     IN
 */
 
-signed char *chopb::_tokenArray [177] = {
+signed char *chopb::_tokenArray [179] = {
     (signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\200\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\017\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\033\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\177\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\300\377\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\300\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\160\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\202\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\370\377\377\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -10311,13 +10417,13 @@ signed char *chopb::_tokenArray [177] = {
     ,(signed char *) "\020\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\100\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -10327,33 +10433,35 @@ signed char *chopb::_tokenArray [177] = {
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\340\377\377\377\377\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\377\007\000\370\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\300\377\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\060\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\140\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\017\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -10364,14 +10472,14 @@ signed char *chopb::_tokenArray [177] = {
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\002\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\120\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\120\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\300\017\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\220\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
@@ -10382,9 +10490,9 @@ signed char *chopb::_tokenArray [177] = {
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\374\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\002\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
@@ -10394,40 +10502,40 @@ signed char *chopb::_tokenArray [177] = {
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\360\177\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\377\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\200\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\340\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\016\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
 };
-typedef int (chopb::*(DEF_FUNC_TOKEN_ARRAY [177]))() ;
+typedef int (chopb::*(DEF_FUNC_TOKEN_ARRAY [179]))() ;
 DEF_FUNC_TOKEN_ARRAY chopb::_tokenFuncArray = {
     /*bidon                          */0,
     /*parse_entry                    */0,
@@ -10512,6 +10620,8 @@ DEF_FUNC_TOKEN_ARRAY chopb::_tokenFuncArray = {
     /*for_statement                  */0,
     /*func_declaration               */(&chopb::Lex),
     /*func_declarator                */(&chopb::Lex),
+    /*generic                        */(&chopb::Lex),
+    /*generic_entry                  */(&chopb::Lex),
     /*ident_mul                      */(&chopb::Lex),
     /*include_dir                    */(&chopb::Lex),
     /*inclusive_or_expression        */(&chopb::Lex),
@@ -10607,7 +10717,7 @@ DEF_FUNC_TOKEN_ARRAY chopb::_tokenFuncArray = {
     /*take_follow_list               */0,
     /*take_follow_super              */(&chopb::Lex)
 };
-int chopb::_tokenNbFuncArray [177] = {
+int chopb::_tokenNbFuncArray [179] = {
     /*bidon                          */0,
     /*parse_entry                    */0,
     /*abstract_declarator            */0,
@@ -10691,6 +10801,8 @@ int chopb::_tokenNbFuncArray [177] = {
     /*for_statement                  */0,
     /*func_declaration               */1,
     /*func_declarator                */1,
+    /*generic                        */1,
+    /*generic_entry                  */1,
     /*ident_mul                      */1,
     /*include_dir                    */1,
     /*inclusive_or_expression        */1,
@@ -10801,29 +10913,30 @@ int _arityNode_chopb[] = {   2 , 1 , 1 , 1 , 1 , 2 , -1 , 3 , 1 , 1 , 1 , 0
                            , -1 , 1 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1
                            , -1 , 1 , 1 , 1 , 2 , -1 , 4 , 3 , -1 , 1 , 2
                            , 2 , 2 , -1 , -1 , 2 , 1 , -1 , 2 , -1 , -1 , -1
-                           , -1 , 4 , 2 , 2 , -1 , -1 , 1 , -1 , -1 , -1 , -1
-                           , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 2
-                           , 3 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 1 , 1
-                           , 1 , 1 , 1 , -1 , 1 , 2 , 2 , -1 , 1 , 2 , 2
-                           , 2 , 2 , 4 , 0 , 2 , 1 , 2 , 2 , 2 , 2 , 2
-                           , 2 , 2 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 2 , 2
-                           , 0 , 2 , -1 , 1 , 1 , -1 , 3 , 2 , 1 , 1 , 1
-                           , 1 , 1 , 1 , 3 , 0 , 1 , 3 , 3 , 2 , 2 , 2
-                           , 2 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
+                           , -1 , 4 , 2 , 2 , -1 , -1 , -1 , 1 , -1 , -1 , -1
+                           , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1
+                           , 2 , 3 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 1
+                           , 1 , 1 , 1 , 1 , -1 , 1 , 2 , 2 , -1 , 1 , 2
+                           , 2 , 2 , 2 , 4 , 0 , 2 , 1 , 2 , 2 , 2 , 2
+                           , 2 , 2 , 2 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 2
+                           , 2 , 0 , 2 , -1 , 1 , 1 , -1 , 3 , 2 , 1 , 1
+                           , 1 , 1 , 1 , 1 , 3 , 0 , 1 , 3 , 3 , 2 , 2
+                           , 2 , 2 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
                            , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
-                           , 1 , 1 , 0 , -1 , -1 , 2 , 2 , 2 , 2 , 1 , -1
-                           , 2 , 1 , -1 , 1 , -1 , 2 , 2 , 0 , -1 , 1 , 2
-                           , 11 , 0 , -1 , 2 , 1 , 1 , 5 , 0 , -1 , 0 , 2
-                           , 1 , 2 , -1 , 2 , 1 , 0 , 0 , 2 , 1 , -1 , 2
-                           , 2 , 2 , 2 , 2 , 2 , 2 , 0 , -1 , -1 , -1 , -1
-                           , -1 , -1 , 2 , 2 , 2 , 2 , 1 , 2 , 2 , 1 , 1
-                           , 1 , 0 , 1 , 2 , 5 , 4 , 5 , 4 , 1 , 1 , 1
-                           , 1 , 2 , 2 , 2 , 2 , 2 , 2 , 0 , 0 , 1 , 1
-                           , 1 , 1 , 1 , -1 , 1 , 2 , 1 , 2 , 1 , 1 , 1
-                           , 1 , 1 , 1 , 1 , 1 , -1 , -1 , 1 , -1 , -1 , -1
-                           , -1 , -1 , 1 , -1 , -1 , -1 , -1 , 3 , -1 , 1 , -1
-                           , 1 , -1 , -1 , 2 , 2 , 1 , 0 , 1 , 2 , 0 , 2
-                           , 1 , -1 , 0 , 0 , 0 , 1 , 1 , 1 };
+                           , 1 , 1 , 1 , 0 , -1 , -1 , 2 , 2 , 2 , 2 , 1
+                           , -1 , 2 , 1 , -1 , 1 , -1 , 2 , 2 , 0 , -1 , 1
+                           , 2 , 11 , 0 , 2 , 2 , -1 , 2 , 1 , 1 , 5 , 0
+                           , -1 , 0 , 2 , 1 , 2 , -1 , 2 , 1 , 0 , 0 , 2
+                           , 1 , -1 , 2 , 2 , 2 , 2 , 2 , 2 , 2 , 0 , -1
+                           , -1 , -1 , -1 , -1 , -1 , 2 , 2 , 2 , 2 , 1 , 2
+                           , 2 , 1 , 1 , 1 , 0 , 1 , 2 , 5 , 4 , 5 , 4
+                           , 1 , 1 , 1 , 1 , 2 , 2 , 2 , 2 , 2 , 2 , 0
+                           , 0 , 1 , 1 , 1 , 1 , 1 , -1 , 1 , 2 , 1 , 2
+                           , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , -1 , -1 , 1
+                           , -1 , -1 , -1 , -1 , -1 , 1 , -1 , -1 , -1 , -1 , 3
+                           , -1 , 1 , -1 , 1 , -1 , -1 , 2 , 2 , 1 , 0 , 1
+                           , 2 , 0 , 2 , 1 , -1 , 0 , 0 , 0 , 1 , 1 , 1
+ };
 
     
 STRINGELEM * listConst_chopb;
@@ -10840,252 +10953,255 @@ void chopb::InitConst()
         
         STRINGELEM * inter = listConst;
         listConst = (STRINGELEM *) 0;
-        AddConstVal("chopb::NODE_LIST", 415);
-        AddConstVal("chopb::NODE_TREE", 414);
-        AddConstVal("chopb::SPACE", 413);
-        AddConstVal("chopb::SEP_OMIT", 412);
-        AddConstVal("chopb::SEP_BEFORE", 411);
-        AddConstVal("chopb::SEP_AFTER", 410);
-        AddConstVal("chopb::AFERAFER", 409);
-        AddConstVal("chopb::ALINEA", 408);
-        AddConstVal("chopb::CHOP_DEF", 407);
-        AddConstVal("chopb::NIL", 406);
-        AddConstVal("chopb::IN_LANG", 405);
-        AddConstVal("chopb::NEXT", 404);
-        AddConstVal("chopb::DEF_IDENT", 403);
-        AddConstVal("chopb::BOX", 402);
-        AddConstVal("chopb::EXPO", 401);
-        AddConstVal("chopb::EXPO_AFF", 400);
-        AddConstVal("chopb::ETOIETOIEGAL", 399);
-        AddConstVal("chopb::IN", 398);
-        AddConstVal("chopb::PARSE", 397);
-        AddConstVal("chopb::NEXTL", 396);
-        AddConstVal("chopb::VALUE", 395);
-        AddConstVal("chopb::INFESUPE", 394);
-        AddConstVal("chopb::FOREACH", 393);
-        AddConstVal("chopb::INFESEPOSUPE", 392);
-        AddConstVal("chopb::INFESEPBSUPE", 391);
-        AddConstVal("chopb::INFESEPASUPE", 390);
-        AddConstVal("chopb::AOUVAOUV", 389);
-        AddConstVal("chopb::ARRO", 388);
-        AddConstVal("chopb::NL_BEG", 387);
-        AddConstVal("chopb::TAB_BEG", 386);
-        AddConstVal("chopb::SPACE_BEG", 385);
-        AddConstVal("chopb::MAKETREE_SUP", 384);
-        AddConstVal("chopb::MAKETREE_INF", 383);
-        AddConstVal("chopb::PARSE_ELEM", 382);
-        AddConstVal("chopb::SIMP_ETOI", 381);
-        AddConstVal("chopb::ETOI_ETOI", 380);
-        AddConstVal("chopb::TUNSIGNED", 379);
-        AddConstVal("chopb::BDECR", 378);
-        AddConstVal("chopb::BINCR", 377);
-        AddConstVal("chopb::ADDR", 376);
-        AddConstVal("chopb::NOT", 375);
-        AddConstVal("chopb::LNEG", 374);
-        AddConstVal("chopb::POS", 373);
-        AddConstVal("chopb::NEG", 372);
-        AddConstVal("chopb::PARAM_TYPE", 371);
-        AddConstVal("chopb::STRING_LIST", 370);
-        AddConstVal("chopb::LABEL", 369);
-        AddConstVal("chopb::THROW_ANSI", 368);
-        AddConstVal("chopb::ELSE", 367);
-        AddConstVal("chopb::DECL_TYPE", 366);
-        AddConstVal("chopb::CLASSNAME", 365);
-        AddConstVal("chopb::TIDENT", 364);
-        AddConstVal("chopb::TSIGNED", 363);
-        AddConstVal("chopb::TSHORT", 362);
-        AddConstVal("chopb::TCHAR", 361);
-        AddConstVal("chopb::TINT", 360);
-        AddConstVal("chopb::RSHI", 359);
-        AddConstVal("chopb::LSHI", 358);
-        AddConstVal("chopb::LT", 357);
-        AddConstVal("chopb::GT", 356);
-        AddConstVal("chopb::GEQU", 355);
-        AddConstVal("chopb::LEQU", 354);
-        AddConstVal("chopb::SPACE_ARROW", 353);
-        AddConstVal("chopb::TAB_DIRECTIVE", 352);
-        AddConstVal("chopb::ENUM_PARAMETERS_UNDER", 351);
-        AddConstVal("chopb::ENUM_VERT_VALUE", 350);
-        AddConstVal("chopb::PROTECTED_ARRAY_S_TYPEDEF", 349);
-        AddConstVal("chopb::PROTECTED_ARRAY_TYPEDEF", 348);
-        AddConstVal("chopb::PROTECTED_ARRAY_S", 347);
-        AddConstVal("chopb::PROTECTED_ARRAY", 346);
-        AddConstVal("chopb::PROTECT_MEMB", 345);
-        AddConstVal("chopb::LANGUAGE", 344);
-        AddConstVal("chopb::ELIPSIS_EXPRESSION", 343);
-        AddConstVal("chopb::EXP", 342);
-        AddConstVal("chopb::ADECR", 341);
-        AddConstVal("chopb::AINCR", 340);
-        AddConstVal("chopb::ARROW", 339);
-        AddConstVal("chopb::REF", 338);
-        AddConstVal("chopb::VARIADIC_EXPRESSION", 337);
-        AddConstVal("chopb::EXP_BRA", 336);
-        AddConstVal("chopb::EXP_LIST", 335);
-        AddConstVal("chopb::ARROW_MEMB", 334);
-        AddConstVal("chopb::DOT_MEMB", 333);
-        AddConstVal("chopb::POINETOI", 332);
-        AddConstVal("chopb::TIRESUPEETOI", 331);
-        AddConstVal("chopb::SUPESUPE", 330);
-        AddConstVal("chopb::INFEINFE", 329);
-        AddConstVal("chopb::SUPEEGAL", 328);
-        AddConstVal("chopb::INFEEGAL", 327);
-        AddConstVal("chopb::NONE", 326);
-        AddConstVal("chopb::NEW_DECLARATOR", 325);
-        AddConstVal("chopb::USING_TYPE", 324);
-        AddConstVal("chopb::USING_NAMESPACE", 323);
-        AddConstVal("chopb::NAMESPACE_ALIAS", 322);
-        AddConstVal("chopb::REM", 321);
-        AddConstVal("chopb::DIV", 320);
-        AddConstVal("chopb::MUL", 319);
-        AddConstVal("chopb::POURC", 318);
-        AddConstVal("chopb::MESSAGE_MAP", 317);
-        AddConstVal("chopb::MACRO", 316);
-        AddConstVal("chopb::TDOUBLE", 315);
-        AddConstVal("chopb::TFLOAT", 314);
-        AddConstVal("chopb::TLONG", 313);
-        AddConstVal("chopb::OR", 312);
-        AddConstVal("chopb::VBARVBAR", 311);
-        AddConstVal("chopb::AND", 310);
-        AddConstVal("chopb::COMPOUND_EXT", 309);
-        AddConstVal("chopb::EXTERNAL", 308);
-        AddConstVal("chopb::MUTABLE", 307);
-        AddConstVal("chopb::TIRESUPE", 306);
-        AddConstVal("chopb::CAPTURE_ALL", 305);
-        AddConstVal("chopb::LAMBDA", 304);
-        AddConstVal("chopb::INLINE_NAMESPACE", 303);
-        AddConstVal("chopb::INITIALIZER", 302);
-        AddConstVal("chopb::LOR", 301);
-        AddConstVal("chopb::VBAR", 300);
-        AddConstVal("chopb::DELETE_FUNCTION", 299);
-        AddConstVal("chopb::FUNC", 298);
-        AddConstVal("chopb::ALL_OF", 297);
-        AddConstVal("chopb::EXTENSION", 296);
-        AddConstVal("chopb::__EXTENSION__", 295);
-        AddConstVal("chopb::STAT_VOID", 294);
-        AddConstVal("chopb::TYPEDEF", 293);
-        AddConstVal("chopb::TEMPLATE_DECL", 292);
-        AddConstVal("chopb::SUPE", 291);
-        AddConstVal("chopb::CLASS_PARAM", 290);
-        AddConstVal("chopb::TEMPLATE", 289);
-        AddConstVal("chopb::EXP_SEQ", 288);
-        AddConstVal("chopb::LXOR", 287);
-        AddConstVal("chopb::CHAP", 286);
-        AddConstVal("chopb::EXCEPTION_LIST", 285);
-        AddConstVal("chopb::EXCEPTION_ANSI", 284);
-        AddConstVal("chopb::EXCEPTION", 283);
-        AddConstVal("chopb::NEQU", 282);
-        AddConstVal("chopb::EQU", 281);
-        AddConstVal("chopb::EXCLEGAL", 280);
-        AddConstVal("chopb::EGALEGAL", 279);
-        AddConstVal("chopb::ENUM_CLASS", 278);
-        AddConstVal("chopb::PRAGMA", 277);
-        AddConstVal("chopb::PARAMETERS", 276);
-        AddConstVal("chopb::FUNC_HEADER", 275);
-        AddConstVal("chopb::INDENT_FUNCTION_TYPE", 274);
-        AddConstVal("chopb::COMMENT_PLUS", 273);
-        AddConstVal("chopb::COMMENT_END", 272);
-        AddConstVal("chopb::COMMENT_MIDDLE", 271);
-        AddConstVal("chopb::COMMENT_START", 270);
-        AddConstVal("chopb::MARGIN_VALUE", 269);
-        AddConstVal("chopb::BRACE_ALIGN_VALUE", 268);
-        AddConstVal("chopb::DECL_ALIGN", 267);
-        AddConstVal("chopb::ASSIGN_ALIGN", 266);
-        AddConstVal("chopb::SINGLE_SWITCH_INDENT_VALUE", 265);
-        AddConstVal("chopb::SIMPLIFY_VALUE", 264);
-        AddConstVal("chopb::SIMPLIFY", 263);
-        AddConstVal("chopb::MODE_VALUE", 262);
-        AddConstVal("chopb::TAB_VALUE", 261);
-        AddConstVal("chopb::CONFIG", 260);
-        AddConstVal("chopb::NOT_MANAGED", 259);
-        AddConstVal("chopb::NO_PRETTY", 258);
-        AddConstVal("chopb::ALINE", 257);
-        AddConstVal("chopb::ERROR", 256);
-        AddConstVal("chopb::UNDEF", 255);
-        AddConstVal("chopb::TYP_AFF_BRA", 254);
-        AddConstVal("chopb::TYP_AFF_CALL", 253);
-        AddConstVal("chopb::MEMBER_DECLARATOR", 252);
-        AddConstVal("chopb::TYP_ARRAY", 251);
-        AddConstVal("chopb::FOR_DECLARATION", 250);
-        AddConstVal("chopb::DECLARATION", 249);
-        AddConstVal("chopb::CTOR_INITIALIZER", 248);
-        AddConstVal("chopb::BRACE_MARKER", 247);
-        AddConstVal("chopb::CTOR_INIT", 246);
-        AddConstVal("chopb::LONGLONG", 245);
-        AddConstVal("chopb::IUNLONGLONG", 244);
-        AddConstVal("chopb::IUNLONG", 243);
-        AddConstVal("chopb::IUN", 242);
-        AddConstVal("chopb::ILONGLONG", 241);
-        AddConstVal("chopb::ILONG", 240);
-        AddConstVal("chopb::RANGE_MODIFIER", 239);
-        AddConstVal("chopb::COND_AFF", 238);
-        AddConstVal("chopb::INTE", 237);
-        AddConstVal("chopb::COMPOUND", 236);
-        AddConstVal("chopb::CLASS_DECL", 235);
-        AddConstVal("chopb::AFER", 234);
-        AddConstVal("chopb::CATCH_ANSI", 233);
-        AddConstVal("chopb::EXCEPT_ANSI_ALL", 232);
-        AddConstVal("chopb::CAST", 231);
-        AddConstVal("chopb::TYP_BIT", 230);
-        AddConstVal("chopb::PROTECT", 229);
-        AddConstVal("chopb::BASE_LIST", 228);
-        AddConstVal("chopb::ATTRIBUTE_CALL", 227);
-        AddConstVal("chopb::XOR_AFF", 226);
-        AddConstVal("chopb::OR_AFF", 225);
-        AddConstVal("chopb::AND_AFF", 224);
-        AddConstVal("chopb::RSH_AFF", 223);
-        AddConstVal("chopb::LSH_AFF", 222);
-        AddConstVal("chopb::MIN_AFF", 221);
-        AddConstVal("chopb::PLU_AFF", 220);
-        AddConstVal("chopb::REM_AFF", 219);
-        AddConstVal("chopb::DIV_AFF", 218);
-        AddConstVal("chopb::MUL_AFF", 217);
-        AddConstVal("chopb::AFF", 216);
-        AddConstVal("chopb::ASM_CALL", 215);
-        AddConstVal("chopb::EXP_ARRAY", 214);
-        AddConstVal("chopb::VAR_LIST", 213);
-        AddConstVal("chopb::TYP_LIST", 212);
-        AddConstVal("chopb::TYP_AFF", 211);
-        AddConstVal("chopb::ABST_DECLARATOR", 210);
-        AddConstVal("chopb::DECLARATOR", 209);
-        AddConstVal("chopb::LAND", 208);
-        AddConstVal("chopb::INIT_NEW", 207);
-        AddConstVal("chopb::VIRG", 206);
-        AddConstVal("chopb::QUALIFIED", 205);
-        AddConstVal("chopb::MINUS", 204);
-        AddConstVal("chopb::TYP", 203);
-        AddConstVal("chopb::PFER", 202);
-        AddConstVal("chopb::DESTRUCT", 201);
-        AddConstVal("chopb::TYP_REF", 200);
-        AddConstVal("chopb::TYP_VARIADIC", 199);
-        AddConstVal("chopb::TYP_MOV", 198);
-        AddConstVal("chopb::TYP_ADDR", 197);
-        AddConstVal("chopb::INFE", 196);
-        AddConstVal("chopb::_TYPEDEF_PROTECTEDARRAY_S", 195);
-        AddConstVal("chopb::_TYPEDEF_PROTECTEDARRAY", 194);
-        AddConstVal("chopb::_PROTECTEDPOINTER_S", 193);
-        AddConstVal("chopb::_PROTECTEDPOINTER", 192);
-        AddConstVal("chopb::_PROTECTEDARRAY_S", 191);
-        AddConstVal("chopb::_PROTECTEDARRAY", 190);
-        AddConstVal("chopb::USING", 189);
-        AddConstVal("chopb::NAMESPACE", 188);
-        AddConstVal("chopb::CATCH", 187);
-        AddConstVal("chopb::DPOI", 186);
-        AddConstVal("chopb::PUBLIC", 185);
-        AddConstVal("chopb::PROTECTED", 184);
-        AddConstVal("chopb::PRIVATE", 183);
-        AddConstVal("chopb::CHAPEGAL", 182);
-        AddConstVal("chopb::VBAREGAL", 181);
-        AddConstVal("chopb::ETCOEGAL", 180);
-        AddConstVal("chopb::SUPESUPEEGAL", 179);
-        AddConstVal("chopb::INFEINFEEGAL", 178);
-        AddConstVal("chopb::TIREEGAL", 177);
-        AddConstVal("chopb::PLUSEGAL", 176);
-        AddConstVal("chopb::POURCEGAL", 175);
-        AddConstVal("chopb::ETOIEGAL", 174);
-        AddConstVal("chopb::EGAL", 173);
-        AddConstVal("chopb::ASM", 172);
-        AddConstVal("chopb::CFER", 171);
-        AddConstVal("chopb::COUV", 170);
+        AddConstVal("chopb::NODE_LIST", 418);
+        AddConstVal("chopb::NODE_TREE", 417);
+        AddConstVal("chopb::SPACE", 416);
+        AddConstVal("chopb::SEP_OMIT", 415);
+        AddConstVal("chopb::SEP_BEFORE", 414);
+        AddConstVal("chopb::SEP_AFTER", 413);
+        AddConstVal("chopb::AFERAFER", 412);
+        AddConstVal("chopb::ALINEA", 411);
+        AddConstVal("chopb::CHOP_DEF", 410);
+        AddConstVal("chopb::NIL", 409);
+        AddConstVal("chopb::IN_LANG", 408);
+        AddConstVal("chopb::NEXT", 407);
+        AddConstVal("chopb::DEF_IDENT", 406);
+        AddConstVal("chopb::BOX", 405);
+        AddConstVal("chopb::EXPO", 404);
+        AddConstVal("chopb::EXPO_AFF", 403);
+        AddConstVal("chopb::ETOIETOIEGAL", 402);
+        AddConstVal("chopb::IN", 401);
+        AddConstVal("chopb::PARSE", 400);
+        AddConstVal("chopb::NEXTL", 399);
+        AddConstVal("chopb::VALUE", 398);
+        AddConstVal("chopb::INFESUPE", 397);
+        AddConstVal("chopb::FOREACH", 396);
+        AddConstVal("chopb::INFESEPOSUPE", 395);
+        AddConstVal("chopb::INFESEPBSUPE", 394);
+        AddConstVal("chopb::INFESEPASUPE", 393);
+        AddConstVal("chopb::AOUVAOUV", 392);
+        AddConstVal("chopb::ARRO", 391);
+        AddConstVal("chopb::NL_BEG", 390);
+        AddConstVal("chopb::TAB_BEG", 389);
+        AddConstVal("chopb::SPACE_BEG", 388);
+        AddConstVal("chopb::MAKETREE_SUP", 387);
+        AddConstVal("chopb::MAKETREE_INF", 386);
+        AddConstVal("chopb::PARSE_ELEM", 385);
+        AddConstVal("chopb::SIMP_ETOI", 384);
+        AddConstVal("chopb::ETOI_ETOI", 383);
+        AddConstVal("chopb::TUNSIGNED", 382);
+        AddConstVal("chopb::BDECR", 381);
+        AddConstVal("chopb::BINCR", 380);
+        AddConstVal("chopb::ADDR", 379);
+        AddConstVal("chopb::NOT", 378);
+        AddConstVal("chopb::LNEG", 377);
+        AddConstVal("chopb::POS", 376);
+        AddConstVal("chopb::NEG", 375);
+        AddConstVal("chopb::PARAM_TYPE", 374);
+        AddConstVal("chopb::STRING_LIST", 373);
+        AddConstVal("chopb::LABEL", 372);
+        AddConstVal("chopb::THROW_ANSI", 371);
+        AddConstVal("chopb::ELSE", 370);
+        AddConstVal("chopb::DECL_TYPE", 369);
+        AddConstVal("chopb::CLASSNAME", 368);
+        AddConstVal("chopb::TIDENT", 367);
+        AddConstVal("chopb::TSIGNED", 366);
+        AddConstVal("chopb::TSHORT", 365);
+        AddConstVal("chopb::TCHAR", 364);
+        AddConstVal("chopb::TINT", 363);
+        AddConstVal("chopb::RSHI", 362);
+        AddConstVal("chopb::LSHI", 361);
+        AddConstVal("chopb::LT", 360);
+        AddConstVal("chopb::GT", 359);
+        AddConstVal("chopb::GEQU", 358);
+        AddConstVal("chopb::LEQU", 357);
+        AddConstVal("chopb::SPACE_ARROW", 356);
+        AddConstVal("chopb::TAB_DIRECTIVE", 355);
+        AddConstVal("chopb::ENUM_PARAMETERS_UNDER", 354);
+        AddConstVal("chopb::ENUM_VERT_VALUE", 353);
+        AddConstVal("chopb::PROTECTED_ARRAY_S_TYPEDEF", 352);
+        AddConstVal("chopb::PROTECTED_ARRAY_TYPEDEF", 351);
+        AddConstVal("chopb::PROTECTED_ARRAY_S", 350);
+        AddConstVal("chopb::PROTECTED_ARRAY", 349);
+        AddConstVal("chopb::PROTECT_MEMB", 348);
+        AddConstVal("chopb::LANGUAGE", 347);
+        AddConstVal("chopb::ELIPSIS_EXPRESSION", 346);
+        AddConstVal("chopb::EXP", 345);
+        AddConstVal("chopb::ADECR", 344);
+        AddConstVal("chopb::AINCR", 343);
+        AddConstVal("chopb::ARROW", 342);
+        AddConstVal("chopb::REF", 341);
+        AddConstVal("chopb::VARIADIC_EXPRESSION", 340);
+        AddConstVal("chopb::EXP_BRA", 339);
+        AddConstVal("chopb::EXP_LIST", 338);
+        AddConstVal("chopb::ARROW_MEMB", 337);
+        AddConstVal("chopb::DOT_MEMB", 336);
+        AddConstVal("chopb::POINETOI", 335);
+        AddConstVal("chopb::TIRESUPEETOI", 334);
+        AddConstVal("chopb::SUPESUPE", 333);
+        AddConstVal("chopb::INFEINFE", 332);
+        AddConstVal("chopb::SUPEEGAL", 331);
+        AddConstVal("chopb::INFEEGAL", 330);
+        AddConstVal("chopb::NONE", 329);
+        AddConstVal("chopb::NEW_DECLARATOR", 328);
+        AddConstVal("chopb::USING_TYPE", 327);
+        AddConstVal("chopb::USING_NAMESPACE", 326);
+        AddConstVal("chopb::NAMESPACE_ALIAS", 325);
+        AddConstVal("chopb::REM", 324);
+        AddConstVal("chopb::DIV", 323);
+        AddConstVal("chopb::MUL", 322);
+        AddConstVal("chopb::POURC", 321);
+        AddConstVal("chopb::MESSAGE_MAP", 320);
+        AddConstVal("chopb::MACRO", 319);
+        AddConstVal("chopb::TDOUBLE", 318);
+        AddConstVal("chopb::TFLOAT", 317);
+        AddConstVal("chopb::TLONG", 316);
+        AddConstVal("chopb::OR", 315);
+        AddConstVal("chopb::VBARVBAR", 314);
+        AddConstVal("chopb::AND", 313);
+        AddConstVal("chopb::COMPOUND_EXT", 312);
+        AddConstVal("chopb::EXTERNAL", 311);
+        AddConstVal("chopb::MUTABLE", 310);
+        AddConstVal("chopb::TIRESUPE", 309);
+        AddConstVal("chopb::CAPTURE_ALL", 308);
+        AddConstVal("chopb::LAMBDA", 307);
+        AddConstVal("chopb::INLINE_NAMESPACE", 306);
+        AddConstVal("chopb::INITIALIZER", 305);
+        AddConstVal("chopb::LOR", 304);
+        AddConstVal("chopb::VBAR", 303);
+        AddConstVal("chopb::GENERIC_ENTRY", 302);
+        AddConstVal("chopb::GENERIC", 301);
+        AddConstVal("chopb::DELETE_FUNCTION", 300);
+        AddConstVal("chopb::FUNC", 299);
+        AddConstVal("chopb::ALL_OF", 298);
+        AddConstVal("chopb::EXTENSION", 297);
+        AddConstVal("chopb::__EXTENSION__", 296);
+        AddConstVal("chopb::STAT_VOID", 295);
+        AddConstVal("chopb::TYPEDEF", 294);
+        AddConstVal("chopb::TEMPLATE_DECL", 293);
+        AddConstVal("chopb::SUPE", 292);
+        AddConstVal("chopb::CLASS_PARAM", 291);
+        AddConstVal("chopb::TEMPLATE", 290);
+        AddConstVal("chopb::EXP_SEQ", 289);
+        AddConstVal("chopb::LXOR", 288);
+        AddConstVal("chopb::CHAP", 287);
+        AddConstVal("chopb::EXCEPTION_LIST", 286);
+        AddConstVal("chopb::EXCEPTION_ANSI", 285);
+        AddConstVal("chopb::EXCEPTION", 284);
+        AddConstVal("chopb::NEQU", 283);
+        AddConstVal("chopb::EQU", 282);
+        AddConstVal("chopb::EXCLEGAL", 281);
+        AddConstVal("chopb::EGALEGAL", 280);
+        AddConstVal("chopb::ENUM_CLASS", 279);
+        AddConstVal("chopb::PRAGMA", 278);
+        AddConstVal("chopb::PARAMETERS", 277);
+        AddConstVal("chopb::FUNC_HEADER", 276);
+        AddConstVal("chopb::INDENT_FUNCTION_TYPE", 275);
+        AddConstVal("chopb::COMMENT_PLUS", 274);
+        AddConstVal("chopb::COMMENT_END", 273);
+        AddConstVal("chopb::COMMENT_MIDDLE", 272);
+        AddConstVal("chopb::COMMENT_START", 271);
+        AddConstVal("chopb::MARGIN_VALUE", 270);
+        AddConstVal("chopb::BRACE_ALIGN_VALUE", 269);
+        AddConstVal("chopb::DECL_ALIGN", 268);
+        AddConstVal("chopb::ASSIGN_ALIGN", 267);
+        AddConstVal("chopb::SINGLE_SWITCH_INDENT_VALUE", 266);
+        AddConstVal("chopb::SIMPLIFY_VALUE", 265);
+        AddConstVal("chopb::SIMPLIFY", 264);
+        AddConstVal("chopb::MODE_VALUE", 263);
+        AddConstVal("chopb::TAB_VALUE", 262);
+        AddConstVal("chopb::CONFIG", 261);
+        AddConstVal("chopb::NOT_MANAGED", 260);
+        AddConstVal("chopb::NO_PRETTY", 259);
+        AddConstVal("chopb::ALINE", 258);
+        AddConstVal("chopb::ERROR", 257);
+        AddConstVal("chopb::UNDEF", 256);
+        AddConstVal("chopb::TYP_AFF_BRA", 255);
+        AddConstVal("chopb::TYP_AFF_CALL", 254);
+        AddConstVal("chopb::MEMBER_DECLARATOR", 253);
+        AddConstVal("chopb::TYP_ARRAY", 252);
+        AddConstVal("chopb::FOR_DECLARATION", 251);
+        AddConstVal("chopb::DECLARATION", 250);
+        AddConstVal("chopb::CTOR_INITIALIZER", 249);
+        AddConstVal("chopb::BRACE_MARKER", 248);
+        AddConstVal("chopb::CTOR_INIT", 247);
+        AddConstVal("chopb::LONGLONG", 246);
+        AddConstVal("chopb::IUNLONGLONG", 245);
+        AddConstVal("chopb::IUNLONG", 244);
+        AddConstVal("chopb::IUN", 243);
+        AddConstVal("chopb::ILONGLONG", 242);
+        AddConstVal("chopb::ILONG", 241);
+        AddConstVal("chopb::RANGE_MODIFIER", 240);
+        AddConstVal("chopb::COND_AFF", 239);
+        AddConstVal("chopb::INTE", 238);
+        AddConstVal("chopb::COMPOUND", 237);
+        AddConstVal("chopb::CLASS_DECL", 236);
+        AddConstVal("chopb::AFER", 235);
+        AddConstVal("chopb::CATCH_ANSI", 234);
+        AddConstVal("chopb::EXCEPT_ANSI_ALL", 233);
+        AddConstVal("chopb::CAST", 232);
+        AddConstVal("chopb::TYP_BIT", 231);
+        AddConstVal("chopb::PROTECT", 230);
+        AddConstVal("chopb::BASE_LIST", 229);
+        AddConstVal("chopb::ATTRIBUTE_CALL", 228);
+        AddConstVal("chopb::XOR_AFF", 227);
+        AddConstVal("chopb::OR_AFF", 226);
+        AddConstVal("chopb::AND_AFF", 225);
+        AddConstVal("chopb::RSH_AFF", 224);
+        AddConstVal("chopb::LSH_AFF", 223);
+        AddConstVal("chopb::MIN_AFF", 222);
+        AddConstVal("chopb::PLU_AFF", 221);
+        AddConstVal("chopb::REM_AFF", 220);
+        AddConstVal("chopb::DIV_AFF", 219);
+        AddConstVal("chopb::MUL_AFF", 218);
+        AddConstVal("chopb::AFF", 217);
+        AddConstVal("chopb::ASM_CALL", 216);
+        AddConstVal("chopb::EXP_ARRAY", 215);
+        AddConstVal("chopb::VAR_LIST", 214);
+        AddConstVal("chopb::TYP_LIST", 213);
+        AddConstVal("chopb::TYP_AFF", 212);
+        AddConstVal("chopb::ABST_DECLARATOR", 211);
+        AddConstVal("chopb::DECLARATOR", 210);
+        AddConstVal("chopb::LAND", 209);
+        AddConstVal("chopb::INIT_NEW", 208);
+        AddConstVal("chopb::VIRG", 207);
+        AddConstVal("chopb::QUALIFIED", 206);
+        AddConstVal("chopb::MINUS", 205);
+        AddConstVal("chopb::TYP", 204);
+        AddConstVal("chopb::PFER", 203);
+        AddConstVal("chopb::DESTRUCT", 202);
+        AddConstVal("chopb::TYP_REF", 201);
+        AddConstVal("chopb::TYP_VARIADIC", 200);
+        AddConstVal("chopb::TYP_MOV", 199);
+        AddConstVal("chopb::TYP_ADDR", 198);
+        AddConstVal("chopb::INFE", 197);
+        AddConstVal("chopb::_TYPEDEF_PROTECTEDARRAY_S", 196);
+        AddConstVal("chopb::_TYPEDEF_PROTECTEDARRAY", 195);
+        AddConstVal("chopb::_PROTECTEDPOINTER_S", 194);
+        AddConstVal("chopb::_PROTECTEDPOINTER", 193);
+        AddConstVal("chopb::_PROTECTEDARRAY_S", 192);
+        AddConstVal("chopb::_PROTECTEDARRAY", 191);
+        AddConstVal("chopb::USING", 190);
+        AddConstVal("chopb::NAMESPACE", 189);
+        AddConstVal("chopb::CATCH", 188);
+        AddConstVal("chopb::DPOI", 187);
+        AddConstVal("chopb::PUBLIC", 186);
+        AddConstVal("chopb::PROTECTED", 185);
+        AddConstVal("chopb::PRIVATE", 184);
+        AddConstVal("chopb::CHAPEGAL", 183);
+        AddConstVal("chopb::VBAREGAL", 182);
+        AddConstVal("chopb::ETCOEGAL", 181);
+        AddConstVal("chopb::SUPESUPEEGAL", 180);
+        AddConstVal("chopb::INFEINFEEGAL", 179);
+        AddConstVal("chopb::TIREEGAL", 178);
+        AddConstVal("chopb::PLUSEGAL", 177);
+        AddConstVal("chopb::POURCEGAL", 176);
+        AddConstVal("chopb::ETOIEGAL", 175);
+        AddConstVal("chopb::EGAL", 174);
+        AddConstVal("chopb::ASM", 173);
+        AddConstVal("chopb::CFER", 172);
+        AddConstVal("chopb::COUV", 171);
+        AddConstVal("chopb::_GENERIC", 170);
         AddConstVal("chopb::VA_ARG", 169);
         AddConstVal("chopb::DELETE", 168);
         AddConstVal("chopb::NEW", 167);
@@ -11258,7 +11374,7 @@ void chopb::InitConst()
         AddConstVal("LIST",0);
         listConst_chopb = listConst;
         listConst = inter;
-        AddLang("chopb",_arityNode_chopb,listConst_chopb,bri_parse_entry_chopb,415,(OVER_LANG *) 0);
+        AddLang("chopb",_arityNode_chopb,listConst_chopb,bri_parse_entry_chopb,418,(OVER_LANG *) 0);
         }
 }
 

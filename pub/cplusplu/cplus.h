@@ -140,6 +140,8 @@ class cplus: public pretty,public virtual Parser {
     virtual PPTREE for_statement ( int error_free) ;
     virtual PPTREE func_declaration ( int error_free) ;
     virtual PPTREE func_declarator ( int error_free) ;
+    virtual PPTREE generic ( int error_free) ;
+    virtual PPTREE generic_entry ( int error_free) ;
     virtual PPTREE ident_mul ( int error_free) ;
     virtual PPTREE include_dir ( int error_free) ;
     virtual PPTREE inclusive_or_expression ( int error_free) ;
@@ -227,225 +229,229 @@ class cplus: public pretty,public virtual Parser {
     int inside_long;
     int switchContext;
     int noString;
-    static signed char * _tokenArray [161];
-    static int (cplus::*(_tokenFuncArray [161])) ();
-    static int _tokenNbFuncArray [161];
+    static signed char * _tokenArray [163];
+    static int (cplus::*(_tokenFuncArray [163])) ();
+    static int _tokenNbFuncArray [163];
 
     virtual int SortKeyWord (int ret);
     virtual int UpSortKeyWord (int ret); 
     virtual void InitConst ();
     
     enum constants {
-        TUNSIGNED =     379 ,
-        BDECR =     378 ,
-        BINCR =     377 ,
-        ADDR =  376 ,
-        NOT =   375 ,
-        LNEG =  374 ,
-        POS =   373 ,
-        NEG =   372 ,
-        PARAM_TYPE =    371 ,
-        STRING_LIST =   370 ,
-        LABEL =     369 ,
-        THROW_ANSI =    368 ,
-        ELSE =  367 ,
-        DECL_TYPE =     366 ,
-        CLASSNAME =     365 ,
-        TIDENT =    364 ,
-        TSIGNED =   363 ,
-        TSHORT =    362 ,
-        TCHAR =     361 ,
-        TINT =  360 ,
-        RSHI =  359 ,
-        LSHI =  358 ,
-        LT =    357 ,
-        GT =    356 ,
-        GEQU =  355 ,
-        LEQU =  354 ,
-        SPACE_ARROW =   353 ,
-        TAB_DIRECTIVE =     352 ,
-        ENUM_PARAMETERS_UNDER =     351 ,
-        ENUM_VERT_VALUE =   350 ,
-        PROTECTED_ARRAY_S_TYPEDEF =     349 ,
-        PROTECTED_ARRAY_TYPEDEF =   348 ,
-        PROTECTED_ARRAY_S =     347 ,
-        PROTECTED_ARRAY =   346 ,
-        PROTECT_MEMB =  345 ,
-        LANGUAGE =  344 ,
-        ELIPSIS_EXPRESSION =    343 ,
-        EXP =   342 ,
-        ADECR =     341 ,
-        AINCR =     340 ,
-        ARROW =     339 ,
-        REF =   338 ,
-        VARIADIC_EXPRESSION =   337 ,
-        EXP_BRA =   336 ,
-        EXP_LIST =  335 ,
-        ARROW_MEMB =    334 ,
-        DOT_MEMB =  333 ,
-        POINETOI =  332 ,
-        TIRESUPEETOI =  331 ,
-        SUPESUPE =  330 ,
-        INFEINFE =  329 ,
-        SUPEEGAL =  328 ,
-        INFEEGAL =  327 ,
-        NONE =  326 ,
-        NEW_DECLARATOR =    325 ,
-        USING_TYPE =    324 ,
-        USING_NAMESPACE =   323 ,
-        NAMESPACE_ALIAS =   322 ,
-        REM =   321 ,
-        DIV =   320 ,
-        MUL =   319 ,
-        POURC =     318 ,
-        MESSAGE_MAP =   317 ,
-        MACRO =     316 ,
-        TDOUBLE =   315 ,
-        TFLOAT =    314 ,
-        TLONG =     313 ,
-        OR =    312 ,
-        VBARVBAR =  311 ,
-        AND =   310 ,
-        COMPOUND_EXT =  309 ,
-        EXTERNAL =  308 ,
-        MUTABLE =   307 ,
-        TIRESUPE =  306 ,
-        CAPTURE_ALL =   305 ,
-        LAMBDA =    304 ,
-        INLINE_NAMESPACE =  303 ,
-        INITIALIZER =   302 ,
-        LOR =   301 ,
-        VBAR =  300 ,
-        DELETE_FUNCTION =   299 ,
-        FUNC =  298 ,
-        ALL_OF =    297 ,
-        EXTENSION =     296 ,
-        __EXTENSION__ =     295 ,
-        STAT_VOID =     294 ,
-        TYPEDEF =   293 ,
-        TEMPLATE_DECL =     292 ,
-        SUPE =  291 ,
-        CLASS_PARAM =   290 ,
-        TEMPLATE =  289 ,
-        EXP_SEQ =   288 ,
-        LXOR =  287 ,
-        CHAP =  286 ,
-        EXCEPTION_LIST =    285 ,
-        EXCEPTION_ANSI =    284 ,
-        EXCEPTION =     283 ,
-        NEQU =  282 ,
-        EQU =   281 ,
-        EXCLEGAL =  280 ,
-        EGALEGAL =  279 ,
-        ENUM_CLASS =    278 ,
-        PRAGMA =    277 ,
-        PARAMETERS =    276 ,
-        FUNC_HEADER =   275 ,
-        INDENT_FUNCTION_TYPE =  274 ,
-        COMMENT_PLUS =  273 ,
-        COMMENT_END =   272 ,
-        COMMENT_MIDDLE =    271 ,
-        COMMENT_START =     270 ,
-        MARGIN_VALUE =  269 ,
-        BRACE_ALIGN_VALUE =     268 ,
-        DECL_ALIGN =    267 ,
-        ASSIGN_ALIGN =  266 ,
-        SINGLE_SWITCH_INDENT_VALUE =    265 ,
-        SIMPLIFY_VALUE =    264 ,
-        SIMPLIFY =  263 ,
-        MODE_VALUE =    262 ,
-        TAB_VALUE =     261 ,
-        CONFIG =    260 ,
-        NOT_MANAGED =   259 ,
-        NO_PRETTY =     258 ,
-        ALINE =     257 ,
-        ERROR =     256 ,
-        UNDEF =     255 ,
-        TYP_AFF_BRA =   254 ,
-        TYP_AFF_CALL =  253 ,
-        MEMBER_DECLARATOR =     252 ,
-        TYP_ARRAY =     251 ,
-        FOR_DECLARATION =   250 ,
-        DECLARATION =   249 ,
-        CTOR_INITIALIZER =  248 ,
-        BRACE_MARKER =  247 ,
-        CTOR_INIT =     246 ,
-        LONGLONG =  245 ,
-        IUNLONGLONG =   244 ,
-        IUNLONG =   243 ,
-        IUN =   242 ,
-        ILONGLONG =     241 ,
-        ILONG =     240 ,
-        RANGE_MODIFIER =    239 ,
-        COND_AFF =  238 ,
-        INTE =  237 ,
-        COMPOUND =  236 ,
-        CLASS_DECL =    235 ,
-        AFER =  234 ,
-        CATCH_ANSI =    233 ,
-        EXCEPT_ANSI_ALL =   232 ,
-        CAST =  231 ,
-        TYP_BIT =   230 ,
-        PROTECT =   229 ,
-        BASE_LIST =     228 ,
-        ATTRIBUTE_CALL =    227 ,
-        XOR_AFF =   226 ,
-        OR_AFF =    225 ,
-        AND_AFF =   224 ,
-        RSH_AFF =   223 ,
-        LSH_AFF =   222 ,
-        MIN_AFF =   221 ,
-        PLU_AFF =   220 ,
-        REM_AFF =   219 ,
-        DIV_AFF =   218 ,
-        MUL_AFF =   217 ,
-        AFF =   216 ,
-        ASM_CALL =  215 ,
-        EXP_ARRAY =     214 ,
-        VAR_LIST =  213 ,
-        TYP_LIST =  212 ,
-        TYP_AFF =   211 ,
-        ABST_DECLARATOR =   210 ,
-        DECLARATOR =    209 ,
-        LAND =  208 ,
-        INIT_NEW =  207 ,
-        VIRG =  206 ,
-        QUALIFIED =     205 ,
-        MINUS =     204 ,
-        TYP =   203 ,
-        PFER =  202 ,
-        DESTRUCT =  201 ,
-        TYP_REF =   200 ,
-        TYP_VARIADIC =  199 ,
-        TYP_MOV =   198 ,
-        TYP_ADDR =  197 ,
-        INFE =  196 ,
-        _TYPEDEF_PROTECTEDARRAY_S =     195 ,
-        _TYPEDEF_PROTECTEDARRAY =   194 ,
-        _PROTECTEDPOINTER_S =   193 ,
-        _PROTECTEDPOINTER =     192 ,
-        _PROTECTEDARRAY_S =     191 ,
-        _PROTECTEDARRAY =   190 ,
-        USING =     189 ,
-        NAMESPACE =     188 ,
-        CATCH =     187 ,
-        DPOI =  186 ,
-        PUBLIC =    185 ,
-        PROTECTED =     184 ,
-        PRIVATE =   183 ,
-        CHAPEGAL =  182 ,
-        VBAREGAL =  181 ,
-        ETCOEGAL =  180 ,
-        SUPESUPEEGAL =  179 ,
-        INFEINFEEGAL =  178 ,
-        TIREEGAL =  177 ,
-        PLUSEGAL =  176 ,
-        POURCEGAL =     175 ,
-        ETOIEGAL =  174 ,
-        EGAL =  173 ,
-        ASM =   172 ,
-        CFER =  171 ,
-        COUV =  170 ,
+        TUNSIGNED =     383 ,
+        BDECR =     382 ,
+        BINCR =     381 ,
+        ADDR =  380 ,
+        NOT =   379 ,
+        LNEG =  378 ,
+        POS =   377 ,
+        NEG =   376 ,
+        PARAM_TYPE =    375 ,
+        STRING_LIST =   374 ,
+        LABEL =     373 ,
+        THROW_ANSI =    372 ,
+        ELSE =  371 ,
+        DECL_TYPE =     370 ,
+        CLASSNAME =     369 ,
+        TIDENT =    368 ,
+        TSIGNED =   367 ,
+        TSHORT =    366 ,
+        TCHAR =     365 ,
+        TINT =  364 ,
+        RSHI =  363 ,
+        LSHI =  362 ,
+        LT =    361 ,
+        GT =    360 ,
+        GEQU =  359 ,
+        LEQU =  358 ,
+        SPACE_ARROW =   357 ,
+        TAB_DIRECTIVE =     356 ,
+        ENUM_PARAMETERS_UNDER =     355 ,
+        ENUM_VERT_VALUE =   354 ,
+        PROTECTED_ARRAY_S_TYPEDEF =     353 ,
+        PROTECTED_ARRAY_TYPEDEF =   352 ,
+        PROTECTED_ARRAY_S =     351 ,
+        PROTECTED_ARRAY =   350 ,
+        PROTECT_MEMB =  349 ,
+        LANGUAGE =  348 ,
+        ELIPSIS_EXPRESSION =    347 ,
+        EXP =   346 ,
+        ADECR =     345 ,
+        AINCR =     344 ,
+        ARROW =     343 ,
+        REF =   342 ,
+        VARIADIC_EXPRESSION =   341 ,
+        EXP_BRA =   340 ,
+        EXP_LIST =  339 ,
+        ARROW_MEMB =    338 ,
+        DOT_MEMB =  337 ,
+        POINETOI =  336 ,
+        TIRESUPEETOI =  335 ,
+        SUPESUPE =  334 ,
+        INFEINFE =  333 ,
+        SUPEEGAL =  332 ,
+        INFEEGAL =  331 ,
+        NONE =  330 ,
+        NEW_DECLARATOR =    329 ,
+        USING_TYPE =    328 ,
+        USING_NAMESPACE =   327 ,
+        NAMESPACE_ALIAS =   326 ,
+        REM =   325 ,
+        DIV =   324 ,
+        MUL =   323 ,
+        POURC =     322 ,
+        MESSAGE_MAP =   321 ,
+        MACRO =     320 ,
+        TDOUBLE =   319 ,
+        TFLOAT =    318 ,
+        TLONG =     317 ,
+        OR =    316 ,
+        VBARVBAR =  315 ,
+        AND =   314 ,
+        COMPOUND_EXT =  313 ,
+        EXTERNAL =  312 ,
+        MUTABLE =   311 ,
+        TIRESUPE =  310 ,
+        CAPTURE_ALL =   309 ,
+        LAMBDA =    308 ,
+        INLINE_NAMESPACE =  307 ,
+        INITIALIZER =   306 ,
+        LOR =   305 ,
+        VBAR =  304 ,
+        GENERIC_DEFAULT =   303 ,
+        GENERIC_ENTRY =     302 ,
+        GENERIC =   301 ,
+        DELETE_FUNCTION =   300 ,
+        FUNC =  299 ,
+        ALL_OF =    298 ,
+        EXTENSION =     297 ,
+        __EXTENSION__ =     296 ,
+        STAT_VOID =     295 ,
+        TYPEDEF =   294 ,
+        TEMPLATE_DECL =     293 ,
+        SUPE =  292 ,
+        CLASS_PARAM =   291 ,
+        TEMPLATE =  290 ,
+        EXP_SEQ =   289 ,
+        LXOR =  288 ,
+        CHAP =  287 ,
+        EXCEPTION_LIST =    286 ,
+        EXCEPTION_ANSI =    285 ,
+        EXCEPTION =     284 ,
+        NEQU =  283 ,
+        EQU =   282 ,
+        EXCLEGAL =  281 ,
+        EGALEGAL =  280 ,
+        ENUM_CLASS =    279 ,
+        PRAGMA =    278 ,
+        PARAMETERS =    277 ,
+        FUNC_HEADER =   276 ,
+        INDENT_FUNCTION_TYPE =  275 ,
+        COMMENT_PLUS =  274 ,
+        COMMENT_END =   273 ,
+        COMMENT_MIDDLE =    272 ,
+        COMMENT_START =     271 ,
+        MARGIN_VALUE =  270 ,
+        BRACE_ALIGN_VALUE =     269 ,
+        DECL_ALIGN =    268 ,
+        ASSIGN_ALIGN =  267 ,
+        SINGLE_SWITCH_INDENT_VALUE =    266 ,
+        SIMPLIFY_VALUE =    265 ,
+        SIMPLIFY =  264 ,
+        MODE_VALUE =    263 ,
+        TAB_VALUE =     262 ,
+        CONFIG =    261 ,
+        NOT_MANAGED =   260 ,
+        NO_PRETTY =     259 ,
+        ALINE =     258 ,
+        ERROR =     257 ,
+        UNDEF =     256 ,
+        TYP_AFF_BRA =   255 ,
+        TYP_AFF_CALL =  254 ,
+        MEMBER_DECLARATOR =     253 ,
+        TYP_ARRAY =     252 ,
+        FOR_DECLARATION =   251 ,
+        DECLARATION =   250 ,
+        CTOR_INITIALIZER =  249 ,
+        BRACE_MARKER =  248 ,
+        CTOR_INIT =     247 ,
+        LONGLONG =  246 ,
+        IUNLONGLONG =   245 ,
+        IUNLONG =   244 ,
+        IUN =   243 ,
+        ILONGLONG =     242 ,
+        ILONG =     241 ,
+        RANGE_MODIFIER =    240 ,
+        COND_AFF =  239 ,
+        INTE =  238 ,
+        COMPOUND =  237 ,
+        CLASS_DECL =    236 ,
+        AFER =  235 ,
+        CATCH_ANSI =    234 ,
+        EXCEPT_ANSI_ALL =   233 ,
+        CAST =  232 ,
+        TYP_BIT =   231 ,
+        PROTECT =   230 ,
+        BASE_LIST =     229 ,
+        ATTRIBUTE_CALL =    228 ,
+        XOR_AFF =   227 ,
+        OR_AFF =    226 ,
+        AND_AFF =   225 ,
+        RSH_AFF =   224 ,
+        LSH_AFF =   223 ,
+        MIN_AFF =   222 ,
+        PLU_AFF =   221 ,
+        REM_AFF =   220 ,
+        DIV_AFF =   219 ,
+        MUL_AFF =   218 ,
+        AFF =   217 ,
+        ASM_CALL =  216 ,
+        EXP_ARRAY =     215 ,
+        VAR_LIST =  214 ,
+        TYP_LIST =  213 ,
+        TYP_AFF =   212 ,
+        ABST_DECLARATOR =   211 ,
+        DECLARATOR =    210 ,
+        LAND =  209 ,
+        INIT_NEW =  208 ,
+        VIRG =  207 ,
+        QUALIFIED =     206 ,
+        MINUS =     205 ,
+        TYP =   204 ,
+        PFER =  203 ,
+        DESTRUCT =  202 ,
+        TYP_REF =   201 ,
+        TYP_VARIADIC =  200 ,
+        TYP_MOV =   199 ,
+        TYP_ADDR =  198 ,
+        INFE =  197 ,
+        _TYPEDEF_PROTECTEDARRAY_S =     196 ,
+        _TYPEDEF_PROTECTEDARRAY =   195 ,
+        _PROTECTEDPOINTER_S =   194 ,
+        _PROTECTEDPOINTER =     193 ,
+        _PROTECTEDARRAY_S =     192 ,
+        _PROTECTEDARRAY =   191 ,
+        USING =     190 ,
+        NAMESPACE =     189 ,
+        CATCH =     188 ,
+        DPOI =  187 ,
+        PUBLIC =    186 ,
+        PROTECTED =     185 ,
+        PRIVATE =   184 ,
+        CHAPEGAL =  183 ,
+        VBAREGAL =  182 ,
+        ETCOEGAL =  181 ,
+        SUPESUPEEGAL =  180 ,
+        INFEINFEEGAL =  179 ,
+        TIREEGAL =  178 ,
+        PLUSEGAL =  177 ,
+        POURCEGAL =     176 ,
+        ETOIEGAL =  175 ,
+        EGAL =  174 ,
+        ASM =   173 ,
+        CFER =  172 ,
+        COUV =  171 ,
+        _GENERIC =  170 ,
         VA_ARG =    169 ,
         DELETE =    168 ,
         NEW =   167 ,
@@ -617,216 +623,220 @@ class cplus: public pretty,public virtual Parser {
 extern cplus * parser_cplus;
 
 #endif
-#define TUNSIGNED_cplus     379
-#define BDECR_cplus     378
-#define BINCR_cplus     377
-#define ADDR_cplus  376
-#define NOT_cplus   375
-#define LNEG_cplus  374
-#define POS_cplus   373
-#define NEG_cplus   372
-#define PARAM_TYPE_cplus    371
-#define STRING_LIST_cplus   370
-#define LABEL_cplus     369
-#define THROW_ANSI_cplus    368
-#define ELSE_cplus  367
-#define DECL_TYPE_cplus     366
-#define CLASSNAME_cplus     365
-#define TIDENT_cplus    364
-#define TSIGNED_cplus   363
-#define TSHORT_cplus    362
-#define TCHAR_cplus     361
-#define TINT_cplus  360
-#define RSHI_cplus  359
-#define LSHI_cplus  358
-#define LT_cplus    357
-#define GT_cplus    356
-#define GEQU_cplus  355
-#define LEQU_cplus  354
-#define SPACE_ARROW_cplus   353
-#define TAB_DIRECTIVE_cplus     352
-#define ENUM_PARAMETERS_UNDER_cplus     351
-#define ENUM_VERT_VALUE_cplus   350
-#define PROTECTED_ARRAY_S_TYPEDEF_cplus     349
-#define PROTECTED_ARRAY_TYPEDEF_cplus   348
-#define PROTECTED_ARRAY_S_cplus     347
-#define PROTECTED_ARRAY_cplus   346
-#define PROTECT_MEMB_cplus  345
-#define LANGUAGE_cplus  344
-#define ELIPSIS_EXPRESSION_cplus    343
-#define EXP_cplus   342
-#define ADECR_cplus     341
-#define AINCR_cplus     340
-#define ARROW_cplus     339
-#define REF_cplus   338
-#define VARIADIC_EXPRESSION_cplus   337
-#define EXP_BRA_cplus   336
-#define EXP_LIST_cplus  335
-#define ARROW_MEMB_cplus    334
-#define DOT_MEMB_cplus  333
-#define POINETOI_cplus  332
-#define TIRESUPEETOI_cplus  331
-#define SUPESUPE_cplus  330
-#define INFEINFE_cplus  329
-#define SUPEEGAL_cplus  328
-#define INFEEGAL_cplus  327
-#define NONE_cplus  326
-#define NEW_DECLARATOR_cplus    325
-#define USING_TYPE_cplus    324
-#define USING_NAMESPACE_cplus   323
-#define NAMESPACE_ALIAS_cplus   322
-#define REM_cplus   321
-#define DIV_cplus   320
-#define MUL_cplus   319
-#define POURC_cplus     318
-#define MESSAGE_MAP_cplus   317
-#define MACRO_cplus     316
-#define TDOUBLE_cplus   315
-#define TFLOAT_cplus    314
-#define TLONG_cplus     313
-#define OR_cplus    312
-#define VBARVBAR_cplus  311
-#define AND_cplus   310
-#define COMPOUND_EXT_cplus  309
-#define EXTERNAL_cplus  308
-#define MUTABLE_cplus   307
-#define TIRESUPE_cplus  306
-#define CAPTURE_ALL_cplus   305
-#define LAMBDA_cplus    304
-#define INLINE_NAMESPACE_cplus  303
-#define INITIALIZER_cplus   302
-#define LOR_cplus   301
-#define VBAR_cplus  300
-#define DELETE_FUNCTION_cplus   299
-#define FUNC_cplus  298
-#define ALL_OF_cplus    297
-#define EXTENSION_cplus     296
-#define __EXTENSION___cplus     295
-#define STAT_VOID_cplus     294
-#define TYPEDEF_cplus   293
-#define TEMPLATE_DECL_cplus     292
-#define SUPE_cplus  291
-#define CLASS_PARAM_cplus   290
-#define TEMPLATE_cplus  289
-#define EXP_SEQ_cplus   288
-#define LXOR_cplus  287
-#define CHAP_cplus  286
-#define EXCEPTION_LIST_cplus    285
-#define EXCEPTION_ANSI_cplus    284
-#define EXCEPTION_cplus     283
-#define NEQU_cplus  282
-#define EQU_cplus   281
-#define EXCLEGAL_cplus  280
-#define EGALEGAL_cplus  279
-#define ENUM_CLASS_cplus    278
-#define PRAGMA_cplus    277
-#define PARAMETERS_cplus    276
-#define FUNC_HEADER_cplus   275
-#define INDENT_FUNCTION_TYPE_cplus  274
-#define COMMENT_PLUS_cplus  273
-#define COMMENT_END_cplus   272
-#define COMMENT_MIDDLE_cplus    271
-#define COMMENT_START_cplus     270
-#define MARGIN_VALUE_cplus  269
-#define BRACE_ALIGN_VALUE_cplus     268
-#define DECL_ALIGN_cplus    267
-#define ASSIGN_ALIGN_cplus  266
-#define SINGLE_SWITCH_INDENT_VALUE_cplus    265
-#define SIMPLIFY_VALUE_cplus    264
-#define SIMPLIFY_cplus  263
-#define MODE_VALUE_cplus    262
-#define TAB_VALUE_cplus     261
-#define CONFIG_cplus    260
-#define NOT_MANAGED_cplus   259
-#define NO_PRETTY_cplus     258
-#define ALINE_cplus     257
-#define ERROR_cplus     256
-#define UNDEF_cplus     255
-#define TYP_AFF_BRA_cplus   254
-#define TYP_AFF_CALL_cplus  253
-#define MEMBER_DECLARATOR_cplus     252
-#define TYP_ARRAY_cplus     251
-#define FOR_DECLARATION_cplus   250
-#define DECLARATION_cplus   249
-#define CTOR_INITIALIZER_cplus  248
-#define BRACE_MARKER_cplus  247
-#define CTOR_INIT_cplus     246
-#define LONGLONG_cplus  245
-#define IUNLONGLONG_cplus   244
-#define IUNLONG_cplus   243
-#define IUN_cplus   242
-#define ILONGLONG_cplus     241
-#define ILONG_cplus     240
-#define RANGE_MODIFIER_cplus    239
-#define COND_AFF_cplus  238
-#define INTE_cplus  237
-#define COMPOUND_cplus  236
-#define CLASS_DECL_cplus    235
-#define AFER_cplus  234
-#define CATCH_ANSI_cplus    233
-#define EXCEPT_ANSI_ALL_cplus   232
-#define CAST_cplus  231
-#define TYP_BIT_cplus   230
-#define PROTECT_cplus   229
-#define BASE_LIST_cplus     228
-#define ATTRIBUTE_CALL_cplus    227
-#define XOR_AFF_cplus   226
-#define OR_AFF_cplus    225
-#define AND_AFF_cplus   224
-#define RSH_AFF_cplus   223
-#define LSH_AFF_cplus   222
-#define MIN_AFF_cplus   221
-#define PLU_AFF_cplus   220
-#define REM_AFF_cplus   219
-#define DIV_AFF_cplus   218
-#define MUL_AFF_cplus   217
-#define AFF_cplus   216
-#define ASM_CALL_cplus  215
-#define EXP_ARRAY_cplus     214
-#define VAR_LIST_cplus  213
-#define TYP_LIST_cplus  212
-#define TYP_AFF_cplus   211
-#define ABST_DECLARATOR_cplus   210
-#define DECLARATOR_cplus    209
-#define LAND_cplus  208
-#define INIT_NEW_cplus  207
-#define VIRG_cplus  206
-#define QUALIFIED_cplus     205
-#define MINUS_cplus     204
-#define TYP_cplus   203
-#define PFER_cplus  202
-#define DESTRUCT_cplus  201
-#define TYP_REF_cplus   200
-#define TYP_VARIADIC_cplus  199
-#define TYP_MOV_cplus   198
-#define TYP_ADDR_cplus  197
-#define INFE_cplus  196
-#define _TYPEDEF_PROTECTEDARRAY_S_cplus     195
-#define _TYPEDEF_PROTECTEDARRAY_cplus   194
-#define _PROTECTEDPOINTER_S_cplus   193
-#define _PROTECTEDPOINTER_cplus     192
-#define _PROTECTEDARRAY_S_cplus     191
-#define _PROTECTEDARRAY_cplus   190
-#define USING_cplus     189
-#define NAMESPACE_cplus     188
-#define CATCH_cplus     187
-#define DPOI_cplus  186
-#define PUBLIC_cplus    185
-#define PROTECTED_cplus     184
-#define PRIVATE_cplus   183
-#define CHAPEGAL_cplus  182
-#define VBAREGAL_cplus  181
-#define ETCOEGAL_cplus  180
-#define SUPESUPEEGAL_cplus  179
-#define INFEINFEEGAL_cplus  178
-#define TIREEGAL_cplus  177
-#define PLUSEGAL_cplus  176
-#define POURCEGAL_cplus     175
-#define ETOIEGAL_cplus  174
-#define EGAL_cplus  173
-#define ASM_cplus   172
-#define CFER_cplus  171
-#define COUV_cplus  170
+#define TUNSIGNED_cplus     383
+#define BDECR_cplus     382
+#define BINCR_cplus     381
+#define ADDR_cplus  380
+#define NOT_cplus   379
+#define LNEG_cplus  378
+#define POS_cplus   377
+#define NEG_cplus   376
+#define PARAM_TYPE_cplus    375
+#define STRING_LIST_cplus   374
+#define LABEL_cplus     373
+#define THROW_ANSI_cplus    372
+#define ELSE_cplus  371
+#define DECL_TYPE_cplus     370
+#define CLASSNAME_cplus     369
+#define TIDENT_cplus    368
+#define TSIGNED_cplus   367
+#define TSHORT_cplus    366
+#define TCHAR_cplus     365
+#define TINT_cplus  364
+#define RSHI_cplus  363
+#define LSHI_cplus  362
+#define LT_cplus    361
+#define GT_cplus    360
+#define GEQU_cplus  359
+#define LEQU_cplus  358
+#define SPACE_ARROW_cplus   357
+#define TAB_DIRECTIVE_cplus     356
+#define ENUM_PARAMETERS_UNDER_cplus     355
+#define ENUM_VERT_VALUE_cplus   354
+#define PROTECTED_ARRAY_S_TYPEDEF_cplus     353
+#define PROTECTED_ARRAY_TYPEDEF_cplus   352
+#define PROTECTED_ARRAY_S_cplus     351
+#define PROTECTED_ARRAY_cplus   350
+#define PROTECT_MEMB_cplus  349
+#define LANGUAGE_cplus  348
+#define ELIPSIS_EXPRESSION_cplus    347
+#define EXP_cplus   346
+#define ADECR_cplus     345
+#define AINCR_cplus     344
+#define ARROW_cplus     343
+#define REF_cplus   342
+#define VARIADIC_EXPRESSION_cplus   341
+#define EXP_BRA_cplus   340
+#define EXP_LIST_cplus  339
+#define ARROW_MEMB_cplus    338
+#define DOT_MEMB_cplus  337
+#define POINETOI_cplus  336
+#define TIRESUPEETOI_cplus  335
+#define SUPESUPE_cplus  334
+#define INFEINFE_cplus  333
+#define SUPEEGAL_cplus  332
+#define INFEEGAL_cplus  331
+#define NONE_cplus  330
+#define NEW_DECLARATOR_cplus    329
+#define USING_TYPE_cplus    328
+#define USING_NAMESPACE_cplus   327
+#define NAMESPACE_ALIAS_cplus   326
+#define REM_cplus   325
+#define DIV_cplus   324
+#define MUL_cplus   323
+#define POURC_cplus     322
+#define MESSAGE_MAP_cplus   321
+#define MACRO_cplus     320
+#define TDOUBLE_cplus   319
+#define TFLOAT_cplus    318
+#define TLONG_cplus     317
+#define OR_cplus    316
+#define VBARVBAR_cplus  315
+#define AND_cplus   314
+#define COMPOUND_EXT_cplus  313
+#define EXTERNAL_cplus  312
+#define MUTABLE_cplus   311
+#define TIRESUPE_cplus  310
+#define CAPTURE_ALL_cplus   309
+#define LAMBDA_cplus    308
+#define INLINE_NAMESPACE_cplus  307
+#define INITIALIZER_cplus   306
+#define LOR_cplus   305
+#define VBAR_cplus  304
+#define GENERIC_DEFAULT_cplus   303
+#define GENERIC_ENTRY_cplus     302
+#define GENERIC_cplus   301
+#define DELETE_FUNCTION_cplus   300
+#define FUNC_cplus  299
+#define ALL_OF_cplus    298
+#define EXTENSION_cplus     297
+#define __EXTENSION___cplus     296
+#define STAT_VOID_cplus     295
+#define TYPEDEF_cplus   294
+#define TEMPLATE_DECL_cplus     293
+#define SUPE_cplus  292
+#define CLASS_PARAM_cplus   291
+#define TEMPLATE_cplus  290
+#define EXP_SEQ_cplus   289
+#define LXOR_cplus  288
+#define CHAP_cplus  287
+#define EXCEPTION_LIST_cplus    286
+#define EXCEPTION_ANSI_cplus    285
+#define EXCEPTION_cplus     284
+#define NEQU_cplus  283
+#define EQU_cplus   282
+#define EXCLEGAL_cplus  281
+#define EGALEGAL_cplus  280
+#define ENUM_CLASS_cplus    279
+#define PRAGMA_cplus    278
+#define PARAMETERS_cplus    277
+#define FUNC_HEADER_cplus   276
+#define INDENT_FUNCTION_TYPE_cplus  275
+#define COMMENT_PLUS_cplus  274
+#define COMMENT_END_cplus   273
+#define COMMENT_MIDDLE_cplus    272
+#define COMMENT_START_cplus     271
+#define MARGIN_VALUE_cplus  270
+#define BRACE_ALIGN_VALUE_cplus     269
+#define DECL_ALIGN_cplus    268
+#define ASSIGN_ALIGN_cplus  267
+#define SINGLE_SWITCH_INDENT_VALUE_cplus    266
+#define SIMPLIFY_VALUE_cplus    265
+#define SIMPLIFY_cplus  264
+#define MODE_VALUE_cplus    263
+#define TAB_VALUE_cplus     262
+#define CONFIG_cplus    261
+#define NOT_MANAGED_cplus   260
+#define NO_PRETTY_cplus     259
+#define ALINE_cplus     258
+#define ERROR_cplus     257
+#define UNDEF_cplus     256
+#define TYP_AFF_BRA_cplus   255
+#define TYP_AFF_CALL_cplus  254
+#define MEMBER_DECLARATOR_cplus     253
+#define TYP_ARRAY_cplus     252
+#define FOR_DECLARATION_cplus   251
+#define DECLARATION_cplus   250
+#define CTOR_INITIALIZER_cplus  249
+#define BRACE_MARKER_cplus  248
+#define CTOR_INIT_cplus     247
+#define LONGLONG_cplus  246
+#define IUNLONGLONG_cplus   245
+#define IUNLONG_cplus   244
+#define IUN_cplus   243
+#define ILONGLONG_cplus     242
+#define ILONG_cplus     241
+#define RANGE_MODIFIER_cplus    240
+#define COND_AFF_cplus  239
+#define INTE_cplus  238
+#define COMPOUND_cplus  237
+#define CLASS_DECL_cplus    236
+#define AFER_cplus  235
+#define CATCH_ANSI_cplus    234
+#define EXCEPT_ANSI_ALL_cplus   233
+#define CAST_cplus  232
+#define TYP_BIT_cplus   231
+#define PROTECT_cplus   230
+#define BASE_LIST_cplus     229
+#define ATTRIBUTE_CALL_cplus    228
+#define XOR_AFF_cplus   227
+#define OR_AFF_cplus    226
+#define AND_AFF_cplus   225
+#define RSH_AFF_cplus   224
+#define LSH_AFF_cplus   223
+#define MIN_AFF_cplus   222
+#define PLU_AFF_cplus   221
+#define REM_AFF_cplus   220
+#define DIV_AFF_cplus   219
+#define MUL_AFF_cplus   218
+#define AFF_cplus   217
+#define ASM_CALL_cplus  216
+#define EXP_ARRAY_cplus     215
+#define VAR_LIST_cplus  214
+#define TYP_LIST_cplus  213
+#define TYP_AFF_cplus   212
+#define ABST_DECLARATOR_cplus   211
+#define DECLARATOR_cplus    210
+#define LAND_cplus  209
+#define INIT_NEW_cplus  208
+#define VIRG_cplus  207
+#define QUALIFIED_cplus     206
+#define MINUS_cplus     205
+#define TYP_cplus   204
+#define PFER_cplus  203
+#define DESTRUCT_cplus  202
+#define TYP_REF_cplus   201
+#define TYP_VARIADIC_cplus  200
+#define TYP_MOV_cplus   199
+#define TYP_ADDR_cplus  198
+#define INFE_cplus  197
+#define _TYPEDEF_PROTECTEDARRAY_S_cplus     196
+#define _TYPEDEF_PROTECTEDARRAY_cplus   195
+#define _PROTECTEDPOINTER_S_cplus   194
+#define _PROTECTEDPOINTER_cplus     193
+#define _PROTECTEDARRAY_S_cplus     192
+#define _PROTECTEDARRAY_cplus   191
+#define USING_cplus     190
+#define NAMESPACE_cplus     189
+#define CATCH_cplus     188
+#define DPOI_cplus  187
+#define PUBLIC_cplus    186
+#define PROTECTED_cplus     185
+#define PRIVATE_cplus   184
+#define CHAPEGAL_cplus  183
+#define VBAREGAL_cplus  182
+#define ETCOEGAL_cplus  181
+#define SUPESUPEEGAL_cplus  180
+#define INFEINFEEGAL_cplus  179
+#define TIREEGAL_cplus  178
+#define PLUSEGAL_cplus  177
+#define POURCEGAL_cplus     176
+#define ETOIEGAL_cplus  175
+#define EGAL_cplus  174
+#define ASM_cplus   173
+#define CFER_cplus  172
+#define COUV_cplus  171
+#define _GENERIC_cplus  170
 #define VA_ARG_cplus    169
 #define DELETE_cplus    168
 #define NEW_cplus   167

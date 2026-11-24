@@ -811,13 +811,13 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                         UnputChar(1);
 #line 317 "metachop.met"
-                        goto _exitDumpToken109;
+                        goto _exitDumpToken115;
 #line 317 "metachop.met"
                     }
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken109 :;
+                _exitDumpToken115 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -875,7 +875,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken112 :;
+                _exitDumpToken118 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -921,7 +921,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                         UnputChar(1);
 #line 317 "metachop.met"
-                        goto _exitDumpToken115;
+                        goto _exitDumpToken121;
 #line 317 "metachop.met"
                     }
 #line 317 "metachop.met"
@@ -943,7 +943,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken115 :;
+                _exitDumpToken121 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1041,7 +1041,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken121 :;
+                _exitDumpToken127 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1105,7 +1105,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                             break;
 #line 317 "metachop.met"
-                        _exitDumpToken126 :;
+                        _exitDumpToken132 :;
 #line 317 "metachop.met"
                         default :
 #line 317 "metachop.met"
@@ -1141,7 +1141,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken124 :;
+                _exitDumpToken130 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1183,7 +1183,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken129 :;
+                _exitDumpToken135 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1241,7 +1241,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken132 :;
+                _exitDumpToken138 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1299,7 +1299,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken135 :;
+                _exitDumpToken141 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1347,7 +1347,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                             break;
 #line 317 "metachop.met"
-                        _exitDumpToken138 :;
+                        _exitDumpToken144 :;
 #line 317 "metachop.met"
                         default :
 #line 317 "metachop.met"
@@ -1433,7 +1433,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                                         UnputChar(1);
 #line 317 "metachop.met"
-                                        goto _exitDumpToken144;
+                                        goto _exitDumpToken150;
 #line 317 "metachop.met"
                                     }
 #line 317 "metachop.met"
@@ -1459,7 +1459,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                                         UnputChar(1);
 #line 317 "metachop.met"
-                                        goto _exitDumpToken144;
+                                        goto _exitDumpToken150;
 #line 317 "metachop.met"
                                     }
 #line 317 "metachop.met"
@@ -1485,19 +1485,19 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                                         UnputChar(1);
 #line 317 "metachop.met"
-                                        goto _exitDumpToken144;
+                                        goto _exitDumpToken150;
 #line 317 "metachop.met"
                                     }
 #line 317 "metachop.met"
                                     break;
 #line 317 "metachop.met"
-                                _exitDumpToken144 :;
+                                _exitDumpToken150 :;
 #line 317 "metachop.met"
                                 default :
 #line 317 "metachop.met"
                                     UnputChar(3);
 #line 317 "metachop.met"
-                                goto _exitDumpToken137;
+                                goto _exitDumpToken143;
 #line 317 "metachop.met"
                             }
 #line 317 "metachop.met"
@@ -1505,7 +1505,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                             UnputChar(2);
 #line 317 "metachop.met"
-                            goto _exitDumpToken137;
+                            goto _exitDumpToken143;
 #line 317 "metachop.met"
                         }
 #line 317 "metachop.met"
@@ -1513,13 +1513,13 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                         UnputChar(1);
 #line 317 "metachop.met"
-                        goto _exitDumpToken137;
+                        goto _exitDumpToken143;
 #line 317 "metachop.met"
                     }
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken137 :;
+                _exitDumpToken143 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1567,7 +1567,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                             break;
 #line 317 "metachop.met"
-                        _exitDumpToken149 :;
+                        _exitDumpToken155 :;
 #line 317 "metachop.met"
                         default :
 #line 317 "metachop.met"
@@ -1603,7 +1603,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken148 :;
+                _exitDumpToken154 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1661,7 +1661,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken152 :;
+                _exitDumpToken158 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1703,7 +1703,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken155 :;
+                _exitDumpToken161 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1745,7 +1745,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken157 :;
+                _exitDumpToken163 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1787,7 +1787,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken159 :;
+                _exitDumpToken165 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1877,7 +1877,7 @@ int metachop::Lex ()
 #line 317 "metachop.met"
                     break;
 #line 317 "metachop.met"
-                _exitDumpToken164 :;
+                _exitDumpToken170 :;
 #line 317 "metachop.met"
                 default :
 #line 317 "metachop.met"
@@ -1901,9 +1901,79 @@ int metachop::Lex ()
 #line 317 "metachop.met"
             NextChar();
 #line 317 "metachop.met"
-            if (GetStringS("_extension__",1)) {
+            switch(c) {
 #line 317 "metachop.met"
-                lexEl.Value = metachop::__EXTENSION__;
+                case '_' :
+#line 317 "metachop.met"
+                    NextChar();
+#line 317 "metachop.met"
+                    if (GetStringS("extension__",1)) {
+#line 317 "metachop.met"
+                        lexEl.Value = metachop::__EXTENSION__;
+#line 317 "metachop.met"
+                        firstOnLine = 0;
+#line 317 "metachop.met"
+                        tokenAhead = 1;
+#line 317 "metachop.met"
+                        PUT_COORD_CALL;
+#line 317 "metachop.met"
+                        return(1);
+#line 317 "metachop.met"
+                    } else {
+#line 317 "metachop.met"
+                        UnputChar(1);
+#line 317 "metachop.met"
+                        goto _exitDumpToken172;
+#line 317 "metachop.met"
+                    }
+#line 317 "metachop.met"
+                    break;
+#line 317 "metachop.met"
+                case 'G' :
+#line 317 "metachop.met"
+                    NextChar();
+#line 317 "metachop.met"
+                    if (GetStringS("eneric",1)) {
+#line 317 "metachop.met"
+                        lexEl.Value = metachop::_GENERIC;
+#line 317 "metachop.met"
+                        firstOnLine = 0;
+#line 317 "metachop.met"
+                        tokenAhead = 1;
+#line 317 "metachop.met"
+                        PUT_COORD_CALL;
+#line 317 "metachop.met"
+                        return(1);
+#line 317 "metachop.met"
+                    } else {
+#line 317 "metachop.met"
+                        UnputChar(1);
+#line 317 "metachop.met"
+                        goto _exitDumpToken172;
+#line 317 "metachop.met"
+                    }
+#line 317 "metachop.met"
+                    break;
+#line 317 "metachop.met"
+                _exitDumpToken172 :;
+#line 317 "metachop.met"
+                default :
+#line 317 "metachop.met"
+                    UnputChar(1);
+#line 317 "metachop.met"
+                goto _exitDumpToken0;
+#line 317 "metachop.met"
+            }
+#line 317 "metachop.met"
+            break;
+#line 317 "metachop.met"
+        case 'd' :
+#line 317 "metachop.met"
+            NextChar();
+#line 317 "metachop.met"
+            if (GetStringS("efault",1)) {
+#line 317 "metachop.met"
+                lexEl.Value = metachop::DEFAULT;
 #line 317 "metachop.met"
                 firstOnLine = 0;
 #line 317 "metachop.met"
@@ -6930,82 +7000,10 @@ int metachop::Lex ()
     ETCO
     TILD
     OPERATOR
--- 83 -- ident_mul
+-- 83 -- generic
     META
-    IDENT
-    DPOIDPOI
--- 84 -- include_dir
-    META
-    INCLUDE_DIR
--- 85 -- inclusive_or_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 86 -- initializer
-    ALWAYS
--- 87 -- inline_namespace
-    META
-    INLINE
--- 88 -- inside_declaration
-    ALWAYS
--- 89 -- inside_declaration1
+    _GENERIC
+-- 84 -- generic_entry
     META
     IDENT
     AUTO
@@ -7036,22 +7034,129 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 90 -- inside_declaration2
+    DEFAULT
+-- 85 -- ident_mul
+    META
+    IDENT
+    DPOIDPOI
+-- 86 -- include_dir
+    META
+    INCLUDE_DIR
+-- 87 -- inclusive_or_expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 88 -- initializer
+    ALWAYS
+-- 89 -- inline_namespace
+    META
+    INLINE
+-- 90 -- inside_declaration
+    ALWAYS
+-- 91 -- inside_declaration1
+    META
+    IDENT
+    AUTO
+    REGISTER
+    VOLATILE
+    __ATTRIBUTE__
+    __ASM__
+    INLINE
+    VIRTUAL
+    FRIEND
+    CONST
+    CONSTEXPR
+    CONSTEVAL
+    NOEXCEPT
+    ENUM
+    STRUCT
+    UNION
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 92 -- inside_declaration2
     META
     IDENT
     DPOI
--- 91 -- inside_declaration_extension
+-- 93 -- inside_declaration_extension
     ALWAYS
--- 92 -- label_beg
+-- 94 -- label_beg
     META
     IDENT
--- 93 -- lambda
+-- 95 -- lambda
     META
     COUV
--- 94 -- linkage_specification
+-- 96 -- linkage_specification
     META
     EXTERN
--- 95 -- logical_and_expression
+-- 97 -- logical_and_expression
     META
     IDENT
     STRING
@@ -7112,7 +7217,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 96 -- logical_or_expression
+-- 98 -- logical_or_expression
     META
     IDENT
     STRING
@@ -7173,10 +7278,10 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 97 -- long_type
+-- 99 -- long_type
     META
     LONG
--- 98 -- macro
+-- 100 -- macro
     META
     DECLARE_DYNAMIC
     DECLARE_SERIAL
@@ -7189,19 +7294,19 @@ int metachop::Lex ()
     CATCH_ALL
     CATCH_UPPER
     AND_CATCH
--- 99 -- macro_extended
+-- 101 -- macro_extended
     ALWAYS
--- 100 -- main_entry
+-- 102 -- main_entry
     META
     LANGUAGE
--- 101 -- member_declarator
+-- 103 -- member_declarator
     META
     IDENT
     DPOIDPOI
--- 102 -- message_map
+-- 104 -- message_map
     META
     BEGIN_MESSAGE_MAP
--- 103 -- multiplicative_expression
+-- 105 -- multiplicative_expression
     META
     IDENT
     STRING
@@ -7262,14 +7367,14 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 104 -- name_space
+-- 106 -- name_space
     META
     NAMESPACE
     USING
--- 105 -- new_1
+-- 107 -- new_1
     META
     POUV
--- 106 -- new_2
+-- 108 -- new_2
     META
     IDENT
     AUTO
@@ -7301,9 +7406,9 @@ int metachop::Lex ()
     SIGNED
     UNSIGNED
     POUV
--- 107 -- new_declarator
+-- 109 -- new_declarator
     ALWAYS
--- 108 -- new_type_name
+-- 110 -- new_type_name
     META
     IDENT
     AUTO
@@ -7334,24 +7439,24 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 109 -- noexcept_call
+-- 111 -- noexcept_call
     META
     NOEXCEPT
--- 110 -- none_statement
+-- 112 -- none_statement
     ALWAYS
--- 111 -- operator_function_name
+-- 113 -- operator_function_name
     META
     OPERATOR
--- 112 -- other_config
+-- 114 -- other_config
     META
     PRAGMA_CONTENT
--- 113 -- parameter_list
+-- 115 -- parameter_list
     META
     POUV
--- 114 -- parameter_list_extended
+-- 116 -- parameter_list_extended
     META
     POUV
--- 115 -- pm_expression
+-- 117 -- pm_expression
     META
     IDENT
     STRING
@@ -7412,7 +7517,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 116 -- postfix_expression
+-- 118 -- postfix_expression
     META
     IDENT
     STRING
@@ -7463,13 +7568,13 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 117 -- pretty::bidon
+-- 119 -- pretty::bidon
     META
     PLUS____TIRETIRETIRETIRETIRETIRE____
--- 118 -- pretty::parse_entry
+-- 120 -- pretty::parse_entry
     META
     PLUS____TIRETIRETIRETIRETIRETIRE____
--- 119 -- primary_expression
+-- 121 -- primary_expression
     META
     IDENT
     STRING
@@ -7506,14 +7611,14 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 120 -- program
+-- 122 -- program
     ALWAYS
--- 121 -- protect_declare
+-- 123 -- protect_declare
     META
     PRIVATE
     PROTECTED
     PUBLIC
--- 122 -- protected_array_declaration
+-- 124 -- protected_array_declaration
     META
     _PROTECTEDARRAY
     _PROTECTEDARRAY_S
@@ -7521,27 +7626,27 @@ int metachop::Lex ()
     _PROTECTEDPOINTER_S
     _TYPEDEF_PROTECTEDARRAY
     _TYPEDEF_PROTECTEDARRAY_S
--- 123 -- ptr_operator
+-- 125 -- ptr_operator
     META
     IDENT
     DPOIDPOI
     ETOI
     ETCO
--- 124 -- qualified_name
+-- 126 -- qualified_name
     META
     IDENT
     TILD
--- 125 -- qualified_name_elem
+-- 127 -- qualified_name_elem
     META
     DPOIDPOI
--- 126 -- quick_prog
+-- 128 -- quick_prog
     ALWAYS
--- 127 -- quick_prog_elem
+-- 129 -- quick_prog_elem
     ALWAYS
--- 128 -- range_in_liste
+-- 130 -- range_in_liste
     META
     IDENT
--- 129 -- range_modifier
+-- 131 -- range_modifier
     META
     IDENT
     REGISTER
@@ -7555,7 +7660,7 @@ int metachop::Lex ()
     CONSTEXPR
     CONSTEVAL
     NOEXCEPT
--- 130 -- range_modifier_function
+-- 132 -- range_modifier_function
     META
     __ATTRIBUTE__
     __ASM__
@@ -7566,12 +7671,12 @@ int metachop::Lex ()
     CONSTEXPR
     CONSTEVAL
     NOEXCEPT
--- 131 -- range_modifier_ident
+-- 133 -- range_modifier_ident
     ALWAYS
--- 132 -- range_pragma
+-- 134 -- range_pragma
     META
     PRAGMA_RANGE
--- 133 -- relational_expression
+-- 135 -- relational_expression
     META
     IDENT
     STRING
@@ -7632,9 +7737,9 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 134 -- sc_specifier
+-- 136 -- sc_specifier
     ALWAYS
--- 135 -- shift_expression
+-- 137 -- shift_expression
     META
     IDENT
     STRING
@@ -7695,7 +7800,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 136 -- short_long_int_char
+-- 138 -- short_long_int_char
     META
     INT
     CHAR
@@ -7703,30 +7808,13 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 137 -- signed_type
+-- 139 -- signed_type
     META
     SIGNED
--- 138 -- simple_ident
+-- 140 -- simple_ident
     META
     IDENT
--- 139 -- simple_type
-    META
-    IDENT
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
--- 140 -- simple_type_name
+-- 141 -- simple_type
     META
     IDENT
     AUTO
@@ -7743,12 +7831,29 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 141 -- sizeof_type
+-- 142 -- simple_type_name
+    META
+    IDENT
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 143 -- sizeof_type
     META
     POUV
--- 142 -- stat_all
+-- 144 -- stat_all
     ALWAYS
--- 143 -- stat_dir
+-- 145 -- stat_dir
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -7760,7 +7865,7 @@ int metachop::Lex ()
     DEFINE_DIR
     UNDEF_DIR
     LINE_REFERENCE_DIR
--- 144 -- stat_dir_switch
+-- 146 -- stat_dir_switch
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -7772,7 +7877,7 @@ int metachop::Lex ()
     DEFINE_DIR
     UNDEF_DIR
     LINE_REFERENCE_DIR
--- 145 -- stat_if_dir
+-- 147 -- stat_if_dir
     META
     IDENT
     STRING
@@ -7833,11 +7938,11 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 146 -- stat_ifdef_dir
+-- 148 -- stat_ifdef_dir
     META
     IFDEF_DIR
     IFNDEF_DIR
--- 147 -- statement
+-- 149 -- statement
     META
     GOTO
     IDENT
@@ -7920,7 +8025,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 148 -- statement_expression
+-- 150 -- statement_expression
     META
     IDENT
     STRING
@@ -7981,10 +8086,10 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 149 -- string_list
+-- 151 -- string_list
     META
     STRING
--- 150 -- switch_elem
+-- 152 -- switch_elem
     META
     INCLUDE_DIR
     IFDEF_DIR
@@ -7998,13 +8103,13 @@ int metachop::Lex ()
     LINE_REFERENCE_DIR
     CASE
     DEFAULT
--- 151 -- switch_list
+-- 153 -- switch_list
     META
     AOUV
--- 152 -- template_type
+-- 154 -- template_type
     META
     INFE
--- 153 -- type_and_declarator
+-- 155 -- type_and_declarator
     META
     IDENT
     AUTO
@@ -8037,41 +8142,10 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 154 -- type_descr
+-- 156 -- type_descr
     META
     IDENT
--- 155 -- type_name
-    META
-    IDENT
-    AUTO
-    REGISTER
-    VOLATILE
-    __ATTRIBUTE__
-    __ASM__
-    INLINE
-    VIRTUAL
-    FRIEND
-    CONST
-    CONSTEXPR
-    CONSTEVAL
-    NOEXCEPT
-    ENUM
-    STRUCT
-    UNION
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
--- 156 -- type_specifier
+-- 157 -- type_name
     META
     IDENT
     AUTO
@@ -8102,7 +8176,7 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 157 -- type_specifier_without_param
+-- 158 -- type_specifier
     META
     IDENT
     AUTO
@@ -8133,7 +8207,7 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 158 -- typedef_and_declarator
+-- 159 -- type_specifier_without_param
     META
     IDENT
     AUTO
@@ -8164,7 +8238,38 @@ int metachop::Lex ()
     SHORT
     SIGNED
     UNSIGNED
--- 159 -- unary_expression
+-- 160 -- typedef_and_declarator
+    META
+    IDENT
+    AUTO
+    REGISTER
+    VOLATILE
+    __ATTRIBUTE__
+    __ASM__
+    INLINE
+    VIRTUAL
+    FRIEND
+    CONST
+    CONSTEXPR
+    CONSTEVAL
+    NOEXCEPT
+    ENUM
+    STRUCT
+    UNION
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+-- 161 -- unary_expression
     META
     IDENT
     STRING
@@ -8225,10 +8330,10 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 160 -- unsigned_type
+-- 162 -- unsigned_type
     META
     UNSIGNED
--- 161 -- cplus::assignment_expression
+-- 163 -- cplus::assignment_expression
     META
     IDENT
     STRING
@@ -8289,71 +8394,10 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 162 -- cplus::cast_expression_value
+-- 164 -- cplus::cast_expression_value
     META
     POUV
--- 163 -- cplus::exclusive_or_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 164 -- cplus::expression
+-- 165 -- cplus::exclusive_or_expression
     META
     IDENT
     STRING
@@ -8414,9 +8458,70 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 165 -- cplus::main_entry
+-- 166 -- cplus::expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 167 -- cplus::main_entry
     ALWAYS
--- 166 -- cplus::multiplicative_expression
+-- 168 -- cplus::multiplicative_expression
     META
     IDENT
     STRING
@@ -8477,7 +8582,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 167 -- cplus::postfix_expression
+-- 169 -- cplus::postfix_expression
     META
     IDENT
     STRING
@@ -8528,7 +8633,7 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 168 -- cplus::primary_expression
+-- 170 -- cplus::primary_expression
     META
     IDENT
     STRING
@@ -8558,69 +8663,9 @@ int metachop::Lex ()
     TILD
     OPERATOR
     VA_ARG
+    _GENERIC
     COUV
--- 169 -- cplus::relational_expression
-    META
-    IDENT
-    STRING
-    CHARACT
-    INTEGER
-    ULINTEGER
-    ULLINTEGER
-    LLINTEGER
-    LINTEGER
-    UINTEGER
-    FLOATVAL
-    ULHEXA
-    ULLHEXA
-    LLHEXA
-    LHEXA
-    UHEXA
-    HEXA
-    BINARY
-    ULLOCTAL
-    LLOCTAL
-    ULOCTAL
-    LOCTAL
-    UOCTAL
-    OCTAL
-    AUTO
-    CLASS
-    TYPENAME
-    DECLTYPE
-    DOUBLE
-    FLOAT
-    VOID
-    DPOIDPOI
-    INT
-    CHAR
-    LONG
-    SHORT
-    SIGNED
-    UNSIGNED
-    POUV
-    ETOI
-    POINPOINPOIN
-    ETCO
-    TILD
-    OPERATOR
-    TIRE
-    PLUS
-    EXCL
-    PLUSPLUS
-    TIRETIRE
-    SIZEOF
-    NEW
-    DELETE
-    VA_ARG
-    COUV
-    INFE
-    INFESUPE
-    VALUE
-    NEXTL
-    PARSE
-    IN
--- 170 -- cplus::shift_expression
+-- 171 -- cplus::relational_expression
     META
     IDENT
     STRING
@@ -8681,7 +8726,68 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 171 -- cplus::statement
+-- 172 -- cplus::shift_expression
+    META
+    IDENT
+    STRING
+    CHARACT
+    INTEGER
+    ULINTEGER
+    ULLINTEGER
+    LLINTEGER
+    LINTEGER
+    UINTEGER
+    FLOATVAL
+    ULHEXA
+    ULLHEXA
+    LLHEXA
+    LHEXA
+    UHEXA
+    HEXA
+    BINARY
+    ULLOCTAL
+    LLOCTAL
+    ULOCTAL
+    LOCTAL
+    UOCTAL
+    OCTAL
+    AUTO
+    CLASS
+    TYPENAME
+    DECLTYPE
+    DOUBLE
+    FLOAT
+    VOID
+    DPOIDPOI
+    INT
+    CHAR
+    LONG
+    SHORT
+    SIGNED
+    UNSIGNED
+    POUV
+    ETOI
+    POINPOINPOIN
+    ETCO
+    TILD
+    OPERATOR
+    TIRE
+    PLUS
+    EXCL
+    PLUSPLUS
+    TIRETIRE
+    SIZEOF
+    NEW
+    DELETE
+    VA_ARG
+    COUV
+    INFE
+    INFESUPE
+    VALUE
+    NEXTL
+    PARSE
+    IN
+-- 173 -- cplus::statement
     META
     GOTO
     IDENT
@@ -8758,18 +8864,18 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 172 -- old
+-- 174 -- old
     ALWAYS
--- 173 -- prog
+-- 175 -- prog
     META
     LANGUAGE
--- 174 -- take_follow
+-- 176 -- take_follow
     META
     INFE
     INFESUPE
--- 175 -- take_follow_list
+-- 177 -- take_follow_list
     ALWAYS
--- 176 -- take_follow_super
+-- 178 -- take_follow_super
     META
     IDENT
     STRING
@@ -8830,10 +8936,10 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 177 -- chopb::main_entry
+-- 179 -- chopb::main_entry
     META
     LANGUAGE
--- 178 -- chopb::primary_expression
+-- 180 -- chopb::primary_expression
     META
     IDENT
     STRING
@@ -8870,47 +8976,47 @@ int metachop::Lex ()
     NEXTL
     PARSE
     IN
--- 179 -- chopb::prog
+-- 181 -- chopb::prog
     META
     LANGUAGE
 */
 
-signed char *metachop::_tokenArray [180] = {
+signed char *metachop::_tokenArray [182] = {
     (signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\200\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\377\377\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\017\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\033\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\177\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\300\377\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\040\000\020\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\300\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\160\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\202\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\370\377\377\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -8938,13 +9044,13 @@ signed char *metachop::_tokenArray [180] = {
     ,(signed char *) "\020\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\100\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -8954,33 +9060,35 @@ signed char *metachop::_tokenArray [180] = {
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\340\377\377\377\377\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\377\007\000\370\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\300\377\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\060\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\140\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\017\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
@@ -8991,14 +9099,14 @@ signed char *metachop::_tokenArray [180] = {
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\002\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\120\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\120\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\003\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\300\017\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\020\220\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
@@ -9009,9 +9117,9 @@ signed char *metachop::_tokenArray [180] = {
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\374\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\000\000\000\200\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\002\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
@@ -9021,43 +9129,43 @@ signed char *metachop::_tokenArray [180] = {
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\360\177\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\200\377\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\217\037\000\000\000\000\000\000\000\000\000\000\000\000\200\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\340\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
     ,(signed char *) "\020\000\001\000\000\000\000\000\000\000\000\000\000\040\377\377\377\007\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\006\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\117\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\016\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\100\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\377\377\377\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\004\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\040\000\000\000"
     ,(signed char *) "\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\007\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
-    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\006\000\000\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\174\000\000\000"
-    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\001\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\040\000\300\377\337\003\000\376\013\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
+    ,(signed char *) "\020\000\375\377\377\000\000\000\000\000\000\000\000\000\000\000\000\110\003\000\000\012\000\000\040\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\340\003\000\000"
+    ,(signed char *) "\020\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\010\000\000\000\000\000\000\000\000\000"
 };
-typedef int (metachop::*(DEF_FUNC_TOKEN_ARRAY [180]))() ;
+typedef int (metachop::*(DEF_FUNC_TOKEN_ARRAY [182]))() ;
 DEF_FUNC_TOKEN_ARRAY metachop::_tokenFuncArray = {
     /*bidon                          */0,
     /*parse_entry                    */0,
@@ -9142,6 +9250,8 @@ DEF_FUNC_TOKEN_ARRAY metachop::_tokenFuncArray = {
     /*for_statement                  */0,
     /*func_declaration               */(&metachop::Lex),
     /*func_declarator                */(&metachop::Lex),
+    /*generic                        */(&metachop::Lex),
+    /*generic_entry                  */(&metachop::Lex),
     /*ident_mul                      */(&metachop::Lex),
     /*include_dir                    */(&metachop::Lex),
     /*inclusive_or_expression        */(&metachop::Lex),
@@ -9240,7 +9350,7 @@ DEF_FUNC_TOKEN_ARRAY metachop::_tokenFuncArray = {
     /*chopb::primary_expression      */(&metachop::Lex),
     /*chopb::prog                    */(&metachop::Lex)
 };
-int metachop::_tokenNbFuncArray [180] = {
+int metachop::_tokenNbFuncArray [182] = {
     /*bidon                          */0,
     /*parse_entry                    */0,
     /*abstract_declarator            */0,
@@ -9324,6 +9434,8 @@ int metachop::_tokenNbFuncArray [180] = {
     /*for_statement                  */0,
     /*func_declaration               */1,
     /*func_declarator                */1,
+    /*generic                        */1,
+    /*generic_entry                  */1,
     /*ident_mul                      */1,
     /*include_dir                    */1,
     /*inclusive_or_expression        */1,
@@ -9437,29 +9549,30 @@ int _arityNode_metachop[] = {   2 , 1 , 1 , 1 , 1 , 2 , -1 , 3 , 1 , 1 , 1 , 0
                               , -1 , 1 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1
                               , -1 , 1 , 1 , 1 , 2 , -1 , 4 , 3 , -1 , 1 , 2
                               , 2 , 2 , -1 , -1 , 2 , 1 , -1 , 2 , -1 , -1 , -1
-                              , -1 , 4 , 2 , 2 , -1 , -1 , 1 , -1 , -1 , -1 , -1
-                              , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 2
-                              , 3 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 1 , 1
-                              , 1 , 1 , 1 , -1 , 1 , 2 , 2 , -1 , 1 , 2 , 2
-                              , 2 , 2 , 4 , 0 , 2 , 1 , 2 , 2 , 2 , 2 , 2
-                              , 2 , 2 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 2 , 2
-                              , 0 , 2 , -1 , 1 , 1 , -1 , 3 , 2 , 1 , 1 , 1
-                              , 1 , 1 , 1 , 3 , 0 , 1 , 3 , 3 , 2 , 2 , 2
-                              , 2 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
+                              , -1 , 4 , 2 , 2 , -1 , -1 , -1 , 1 , -1 , -1 , -1
+                              , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , -1
+                              , 2 , 3 , 1 , -1 , -1 , -1 , -1 , -1 , -1 , -1 , 1
+                              , 1 , 1 , 1 , 1 , -1 , 1 , 2 , 2 , -1 , 1 , 2
+                              , 2 , 2 , 2 , 4 , 0 , 2 , 1 , 2 , 2 , 2 , 2
+                              , 2 , 2 , 2 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 2
+                              , 2 , 0 , 2 , -1 , 1 , 1 , -1 , 3 , 2 , 1 , 1
+                              , 1 , 1 , 1 , 1 , 3 , 0 , 1 , 3 , 3 , 2 , 2
+                              , 2 , 2 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
                               , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1
-                              , 1 , 1 , 0 , -1 , -1 , 2 , 2 , 2 , 2 , 1 , -1
-                              , 2 , 1 , -1 , 1 , -1 , 2 , 2 , 0 , -1 , 1 , 2
-                              , 11 , 0 , -1 , 2 , 1 , 1 , 5 , 0 , -1 , 0 , 2
-                              , 1 , 2 , -1 , 2 , 1 , 0 , 0 , 2 , 1 , -1 , 2
-                              , 2 , 2 , 2 , 2 , 2 , 2 , 0 , -1 , -1 , -1 , -1
-                              , -1 , -1 , 2 , 2 , 2 , 2 , 1 , 2 , 2 , 1 , 1
-                              , 1 , 0 , 1 , 2 , 5 , 4 , 5 , 4 , 1 , 1 , 1
-                              , 1 , 2 , 2 , 2 , 2 , 2 , 2 , 0 , 0 , 1 , 1
-                              , 1 , 1 , 1 , -1 , 1 , 2 , 1 , 2 , 1 , 1 , 1
-                              , 1 , 1 , 1 , 1 , 1 , -1 , -1 , 1 , -1 , -1 , -1
-                              , -1 , -1 , 1 , -1 , -1 , -1 , -1 , 3 , -1 , 1 , -1
-                              , 1 , -1 , -1 , 2 , 2 , 1 , 0 , 1 , 2 , 0 , 2
-                              , 1 , -1 , 0 , 0 , 0 , 1 , 1 , 1 };
+                              , 1 , 1 , 1 , 0 , -1 , -1 , 2 , 2 , 2 , 2 , 1
+                              , -1 , 2 , 1 , -1 , 1 , -1 , 2 , 2 , 0 , -1 , 1
+                              , 2 , 11 , 0 , 2 , 2 , -1 , 2 , 1 , 1 , 5 , 0
+                              , -1 , 0 , 2 , 1 , 2 , -1 , 2 , 1 , 0 , 0 , 2
+                              , 1 , -1 , 2 , 2 , 2 , 2 , 2 , 2 , 2 , 0 , -1
+                              , -1 , -1 , -1 , -1 , -1 , 2 , 2 , 2 , 2 , 1 , 2
+                              , 2 , 1 , 1 , 1 , 0 , 1 , 2 , 5 , 4 , 5 , 4
+                              , 1 , 1 , 1 , 1 , 2 , 2 , 2 , 2 , 2 , 2 , 0
+                              , 0 , 1 , 1 , 1 , 1 , 1 , -1 , 1 , 2 , 1 , 2
+                              , 1 , 1 , 1 , 1 , 1 , 1 , 1 , 1 , -1 , -1 , 1
+                              , -1 , -1 , -1 , -1 , -1 , 1 , -1 , -1 , -1 , -1 , 3
+                              , -1 , 1 , -1 , 1 , -1 , -1 , 2 , 2 , 1 , 0 , 1
+                              , 2 , 0 , 2 , 1 , -1 , 0 , 0 , 0 , 1 , 1 , 1
+ };
 
     
 STRINGELEM * listConst_metachop;
@@ -9476,252 +9589,255 @@ void metachop::InitConst()
         
         STRINGELEM * inter = listConst;
         listConst = (STRINGELEM *) 0;
-        AddConstVal("metachop::NODE_LIST", 415);
-        AddConstVal("metachop::NODE_TREE", 414);
-        AddConstVal("metachop::SPACE", 413);
-        AddConstVal("metachop::SEP_OMIT", 412);
-        AddConstVal("metachop::SEP_BEFORE", 411);
-        AddConstVal("metachop::SEP_AFTER", 410);
-        AddConstVal("metachop::AFERAFER", 409);
-        AddConstVal("metachop::ALINEA", 408);
-        AddConstVal("metachop::CHOP_DEF", 407);
-        AddConstVal("metachop::NIL", 406);
-        AddConstVal("metachop::IN_LANG", 405);
-        AddConstVal("metachop::NEXT", 404);
-        AddConstVal("metachop::DEF_IDENT", 403);
-        AddConstVal("metachop::BOX", 402);
-        AddConstVal("metachop::EXPO", 401);
-        AddConstVal("metachop::EXPO_AFF", 400);
-        AddConstVal("metachop::ETOIETOIEGAL", 399);
-        AddConstVal("metachop::IN", 398);
-        AddConstVal("metachop::PARSE", 397);
-        AddConstVal("metachop::NEXTL", 396);
-        AddConstVal("metachop::VALUE", 395);
-        AddConstVal("metachop::INFESUPE", 394);
-        AddConstVal("metachop::FOREACH", 393);
-        AddConstVal("metachop::INFESEPOSUPE", 392);
-        AddConstVal("metachop::INFESEPBSUPE", 391);
-        AddConstVal("metachop::INFESEPASUPE", 390);
-        AddConstVal("metachop::AOUVAOUV", 389);
-        AddConstVal("metachop::ARRO", 388);
-        AddConstVal("metachop::NL_BEG", 387);
-        AddConstVal("metachop::TAB_BEG", 386);
-        AddConstVal("metachop::SPACE_BEG", 385);
-        AddConstVal("metachop::MAKETREE_SUP", 384);
-        AddConstVal("metachop::MAKETREE_INF", 383);
-        AddConstVal("metachop::PARSE_ELEM", 382);
-        AddConstVal("metachop::SIMP_ETOI", 381);
-        AddConstVal("metachop::ETOI_ETOI", 380);
-        AddConstVal("metachop::TUNSIGNED", 379);
-        AddConstVal("metachop::BDECR", 378);
-        AddConstVal("metachop::BINCR", 377);
-        AddConstVal("metachop::ADDR", 376);
-        AddConstVal("metachop::NOT", 375);
-        AddConstVal("metachop::LNEG", 374);
-        AddConstVal("metachop::POS", 373);
-        AddConstVal("metachop::NEG", 372);
-        AddConstVal("metachop::PARAM_TYPE", 371);
-        AddConstVal("metachop::STRING_LIST", 370);
-        AddConstVal("metachop::LABEL", 369);
-        AddConstVal("metachop::THROW_ANSI", 368);
-        AddConstVal("metachop::ELSE", 367);
-        AddConstVal("metachop::DECL_TYPE", 366);
-        AddConstVal("metachop::CLASSNAME", 365);
-        AddConstVal("metachop::TIDENT", 364);
-        AddConstVal("metachop::TSIGNED", 363);
-        AddConstVal("metachop::TSHORT", 362);
-        AddConstVal("metachop::TCHAR", 361);
-        AddConstVal("metachop::TINT", 360);
-        AddConstVal("metachop::RSHI", 359);
-        AddConstVal("metachop::LSHI", 358);
-        AddConstVal("metachop::LT", 357);
-        AddConstVal("metachop::GT", 356);
-        AddConstVal("metachop::GEQU", 355);
-        AddConstVal("metachop::LEQU", 354);
-        AddConstVal("metachop::SPACE_ARROW", 353);
-        AddConstVal("metachop::TAB_DIRECTIVE", 352);
-        AddConstVal("metachop::ENUM_PARAMETERS_UNDER", 351);
-        AddConstVal("metachop::ENUM_VERT_VALUE", 350);
-        AddConstVal("metachop::PROTECTED_ARRAY_S_TYPEDEF", 349);
-        AddConstVal("metachop::PROTECTED_ARRAY_TYPEDEF", 348);
-        AddConstVal("metachop::PROTECTED_ARRAY_S", 347);
-        AddConstVal("metachop::PROTECTED_ARRAY", 346);
-        AddConstVal("metachop::PROTECT_MEMB", 345);
-        AddConstVal("metachop::LANGUAGE", 344);
-        AddConstVal("metachop::ELIPSIS_EXPRESSION", 343);
-        AddConstVal("metachop::EXP", 342);
-        AddConstVal("metachop::ADECR", 341);
-        AddConstVal("metachop::AINCR", 340);
-        AddConstVal("metachop::ARROW", 339);
-        AddConstVal("metachop::REF", 338);
-        AddConstVal("metachop::VARIADIC_EXPRESSION", 337);
-        AddConstVal("metachop::EXP_BRA", 336);
-        AddConstVal("metachop::EXP_LIST", 335);
-        AddConstVal("metachop::ARROW_MEMB", 334);
-        AddConstVal("metachop::DOT_MEMB", 333);
-        AddConstVal("metachop::POINETOI", 332);
-        AddConstVal("metachop::TIRESUPEETOI", 331);
-        AddConstVal("metachop::SUPESUPE", 330);
-        AddConstVal("metachop::INFEINFE", 329);
-        AddConstVal("metachop::SUPEEGAL", 328);
-        AddConstVal("metachop::INFEEGAL", 327);
-        AddConstVal("metachop::NONE", 326);
-        AddConstVal("metachop::NEW_DECLARATOR", 325);
-        AddConstVal("metachop::USING_TYPE", 324);
-        AddConstVal("metachop::USING_NAMESPACE", 323);
-        AddConstVal("metachop::NAMESPACE_ALIAS", 322);
-        AddConstVal("metachop::REM", 321);
-        AddConstVal("metachop::DIV", 320);
-        AddConstVal("metachop::MUL", 319);
-        AddConstVal("metachop::POURC", 318);
-        AddConstVal("metachop::MESSAGE_MAP", 317);
-        AddConstVal("metachop::MACRO", 316);
-        AddConstVal("metachop::TDOUBLE", 315);
-        AddConstVal("metachop::TFLOAT", 314);
-        AddConstVal("metachop::TLONG", 313);
-        AddConstVal("metachop::OR", 312);
-        AddConstVal("metachop::VBARVBAR", 311);
-        AddConstVal("metachop::AND", 310);
-        AddConstVal("metachop::COMPOUND_EXT", 309);
-        AddConstVal("metachop::EXTERNAL", 308);
-        AddConstVal("metachop::MUTABLE", 307);
-        AddConstVal("metachop::TIRESUPE", 306);
-        AddConstVal("metachop::CAPTURE_ALL", 305);
-        AddConstVal("metachop::LAMBDA", 304);
-        AddConstVal("metachop::INLINE_NAMESPACE", 303);
-        AddConstVal("metachop::INITIALIZER", 302);
-        AddConstVal("metachop::LOR", 301);
-        AddConstVal("metachop::VBAR", 300);
-        AddConstVal("metachop::DELETE_FUNCTION", 299);
-        AddConstVal("metachop::FUNC", 298);
-        AddConstVal("metachop::ALL_OF", 297);
-        AddConstVal("metachop::EXTENSION", 296);
-        AddConstVal("metachop::__EXTENSION__", 295);
-        AddConstVal("metachop::STAT_VOID", 294);
-        AddConstVal("metachop::TYPEDEF", 293);
-        AddConstVal("metachop::TEMPLATE_DECL", 292);
-        AddConstVal("metachop::SUPE", 291);
-        AddConstVal("metachop::CLASS_PARAM", 290);
-        AddConstVal("metachop::TEMPLATE", 289);
-        AddConstVal("metachop::EXP_SEQ", 288);
-        AddConstVal("metachop::LXOR", 287);
-        AddConstVal("metachop::CHAP", 286);
-        AddConstVal("metachop::EXCEPTION_LIST", 285);
-        AddConstVal("metachop::EXCEPTION_ANSI", 284);
-        AddConstVal("metachop::EXCEPTION", 283);
-        AddConstVal("metachop::NEQU", 282);
-        AddConstVal("metachop::EQU", 281);
-        AddConstVal("metachop::EXCLEGAL", 280);
-        AddConstVal("metachop::EGALEGAL", 279);
-        AddConstVal("metachop::ENUM_CLASS", 278);
-        AddConstVal("metachop::PRAGMA", 277);
-        AddConstVal("metachop::PARAMETERS", 276);
-        AddConstVal("metachop::FUNC_HEADER", 275);
-        AddConstVal("metachop::INDENT_FUNCTION_TYPE", 274);
-        AddConstVal("metachop::COMMENT_PLUS", 273);
-        AddConstVal("metachop::COMMENT_END", 272);
-        AddConstVal("metachop::COMMENT_MIDDLE", 271);
-        AddConstVal("metachop::COMMENT_START", 270);
-        AddConstVal("metachop::MARGIN_VALUE", 269);
-        AddConstVal("metachop::BRACE_ALIGN_VALUE", 268);
-        AddConstVal("metachop::DECL_ALIGN", 267);
-        AddConstVal("metachop::ASSIGN_ALIGN", 266);
-        AddConstVal("metachop::SINGLE_SWITCH_INDENT_VALUE", 265);
-        AddConstVal("metachop::SIMPLIFY_VALUE", 264);
-        AddConstVal("metachop::SIMPLIFY", 263);
-        AddConstVal("metachop::MODE_VALUE", 262);
-        AddConstVal("metachop::TAB_VALUE", 261);
-        AddConstVal("metachop::CONFIG", 260);
-        AddConstVal("metachop::NOT_MANAGED", 259);
-        AddConstVal("metachop::NO_PRETTY", 258);
-        AddConstVal("metachop::ALINE", 257);
-        AddConstVal("metachop::ERROR", 256);
-        AddConstVal("metachop::UNDEF", 255);
-        AddConstVal("metachop::TYP_AFF_BRA", 254);
-        AddConstVal("metachop::TYP_AFF_CALL", 253);
-        AddConstVal("metachop::MEMBER_DECLARATOR", 252);
-        AddConstVal("metachop::TYP_ARRAY", 251);
-        AddConstVal("metachop::FOR_DECLARATION", 250);
-        AddConstVal("metachop::DECLARATION", 249);
-        AddConstVal("metachop::CTOR_INITIALIZER", 248);
-        AddConstVal("metachop::BRACE_MARKER", 247);
-        AddConstVal("metachop::CTOR_INIT", 246);
-        AddConstVal("metachop::LONGLONG", 245);
-        AddConstVal("metachop::IUNLONGLONG", 244);
-        AddConstVal("metachop::IUNLONG", 243);
-        AddConstVal("metachop::IUN", 242);
-        AddConstVal("metachop::ILONGLONG", 241);
-        AddConstVal("metachop::ILONG", 240);
-        AddConstVal("metachop::RANGE_MODIFIER", 239);
-        AddConstVal("metachop::COND_AFF", 238);
-        AddConstVal("metachop::INTE", 237);
-        AddConstVal("metachop::COMPOUND", 236);
-        AddConstVal("metachop::CLASS_DECL", 235);
-        AddConstVal("metachop::AFER", 234);
-        AddConstVal("metachop::CATCH_ANSI", 233);
-        AddConstVal("metachop::EXCEPT_ANSI_ALL", 232);
-        AddConstVal("metachop::CAST", 231);
-        AddConstVal("metachop::TYP_BIT", 230);
-        AddConstVal("metachop::PROTECT", 229);
-        AddConstVal("metachop::BASE_LIST", 228);
-        AddConstVal("metachop::ATTRIBUTE_CALL", 227);
-        AddConstVal("metachop::XOR_AFF", 226);
-        AddConstVal("metachop::OR_AFF", 225);
-        AddConstVal("metachop::AND_AFF", 224);
-        AddConstVal("metachop::RSH_AFF", 223);
-        AddConstVal("metachop::LSH_AFF", 222);
-        AddConstVal("metachop::MIN_AFF", 221);
-        AddConstVal("metachop::PLU_AFF", 220);
-        AddConstVal("metachop::REM_AFF", 219);
-        AddConstVal("metachop::DIV_AFF", 218);
-        AddConstVal("metachop::MUL_AFF", 217);
-        AddConstVal("metachop::AFF", 216);
-        AddConstVal("metachop::ASM_CALL", 215);
-        AddConstVal("metachop::EXP_ARRAY", 214);
-        AddConstVal("metachop::VAR_LIST", 213);
-        AddConstVal("metachop::TYP_LIST", 212);
-        AddConstVal("metachop::TYP_AFF", 211);
-        AddConstVal("metachop::ABST_DECLARATOR", 210);
-        AddConstVal("metachop::DECLARATOR", 209);
-        AddConstVal("metachop::LAND", 208);
-        AddConstVal("metachop::INIT_NEW", 207);
-        AddConstVal("metachop::VIRG", 206);
-        AddConstVal("metachop::QUALIFIED", 205);
-        AddConstVal("metachop::MINUS", 204);
-        AddConstVal("metachop::TYP", 203);
-        AddConstVal("metachop::PFER", 202);
-        AddConstVal("metachop::DESTRUCT", 201);
-        AddConstVal("metachop::TYP_REF", 200);
-        AddConstVal("metachop::TYP_VARIADIC", 199);
-        AddConstVal("metachop::TYP_MOV", 198);
-        AddConstVal("metachop::TYP_ADDR", 197);
-        AddConstVal("metachop::INFE", 196);
-        AddConstVal("metachop::_TYPEDEF_PROTECTEDARRAY_S", 195);
-        AddConstVal("metachop::_TYPEDEF_PROTECTEDARRAY", 194);
-        AddConstVal("metachop::_PROTECTEDPOINTER_S", 193);
-        AddConstVal("metachop::_PROTECTEDPOINTER", 192);
-        AddConstVal("metachop::_PROTECTEDARRAY_S", 191);
-        AddConstVal("metachop::_PROTECTEDARRAY", 190);
-        AddConstVal("metachop::USING", 189);
-        AddConstVal("metachop::NAMESPACE", 188);
-        AddConstVal("metachop::CATCH", 187);
-        AddConstVal("metachop::DPOI", 186);
-        AddConstVal("metachop::PUBLIC", 185);
-        AddConstVal("metachop::PROTECTED", 184);
-        AddConstVal("metachop::PRIVATE", 183);
-        AddConstVal("metachop::CHAPEGAL", 182);
-        AddConstVal("metachop::VBAREGAL", 181);
-        AddConstVal("metachop::ETCOEGAL", 180);
-        AddConstVal("metachop::SUPESUPEEGAL", 179);
-        AddConstVal("metachop::INFEINFEEGAL", 178);
-        AddConstVal("metachop::TIREEGAL", 177);
-        AddConstVal("metachop::PLUSEGAL", 176);
-        AddConstVal("metachop::POURCEGAL", 175);
-        AddConstVal("metachop::ETOIEGAL", 174);
-        AddConstVal("metachop::EGAL", 173);
-        AddConstVal("metachop::ASM", 172);
-        AddConstVal("metachop::CFER", 171);
-        AddConstVal("metachop::COUV", 170);
+        AddConstVal("metachop::NODE_LIST", 418);
+        AddConstVal("metachop::NODE_TREE", 417);
+        AddConstVal("metachop::SPACE", 416);
+        AddConstVal("metachop::SEP_OMIT", 415);
+        AddConstVal("metachop::SEP_BEFORE", 414);
+        AddConstVal("metachop::SEP_AFTER", 413);
+        AddConstVal("metachop::AFERAFER", 412);
+        AddConstVal("metachop::ALINEA", 411);
+        AddConstVal("metachop::CHOP_DEF", 410);
+        AddConstVal("metachop::NIL", 409);
+        AddConstVal("metachop::IN_LANG", 408);
+        AddConstVal("metachop::NEXT", 407);
+        AddConstVal("metachop::DEF_IDENT", 406);
+        AddConstVal("metachop::BOX", 405);
+        AddConstVal("metachop::EXPO", 404);
+        AddConstVal("metachop::EXPO_AFF", 403);
+        AddConstVal("metachop::ETOIETOIEGAL", 402);
+        AddConstVal("metachop::IN", 401);
+        AddConstVal("metachop::PARSE", 400);
+        AddConstVal("metachop::NEXTL", 399);
+        AddConstVal("metachop::VALUE", 398);
+        AddConstVal("metachop::INFESUPE", 397);
+        AddConstVal("metachop::FOREACH", 396);
+        AddConstVal("metachop::INFESEPOSUPE", 395);
+        AddConstVal("metachop::INFESEPBSUPE", 394);
+        AddConstVal("metachop::INFESEPASUPE", 393);
+        AddConstVal("metachop::AOUVAOUV", 392);
+        AddConstVal("metachop::ARRO", 391);
+        AddConstVal("metachop::NL_BEG", 390);
+        AddConstVal("metachop::TAB_BEG", 389);
+        AddConstVal("metachop::SPACE_BEG", 388);
+        AddConstVal("metachop::MAKETREE_SUP", 387);
+        AddConstVal("metachop::MAKETREE_INF", 386);
+        AddConstVal("metachop::PARSE_ELEM", 385);
+        AddConstVal("metachop::SIMP_ETOI", 384);
+        AddConstVal("metachop::ETOI_ETOI", 383);
+        AddConstVal("metachop::TUNSIGNED", 382);
+        AddConstVal("metachop::BDECR", 381);
+        AddConstVal("metachop::BINCR", 380);
+        AddConstVal("metachop::ADDR", 379);
+        AddConstVal("metachop::NOT", 378);
+        AddConstVal("metachop::LNEG", 377);
+        AddConstVal("metachop::POS", 376);
+        AddConstVal("metachop::NEG", 375);
+        AddConstVal("metachop::PARAM_TYPE", 374);
+        AddConstVal("metachop::STRING_LIST", 373);
+        AddConstVal("metachop::LABEL", 372);
+        AddConstVal("metachop::THROW_ANSI", 371);
+        AddConstVal("metachop::ELSE", 370);
+        AddConstVal("metachop::DECL_TYPE", 369);
+        AddConstVal("metachop::CLASSNAME", 368);
+        AddConstVal("metachop::TIDENT", 367);
+        AddConstVal("metachop::TSIGNED", 366);
+        AddConstVal("metachop::TSHORT", 365);
+        AddConstVal("metachop::TCHAR", 364);
+        AddConstVal("metachop::TINT", 363);
+        AddConstVal("metachop::RSHI", 362);
+        AddConstVal("metachop::LSHI", 361);
+        AddConstVal("metachop::LT", 360);
+        AddConstVal("metachop::GT", 359);
+        AddConstVal("metachop::GEQU", 358);
+        AddConstVal("metachop::LEQU", 357);
+        AddConstVal("metachop::SPACE_ARROW", 356);
+        AddConstVal("metachop::TAB_DIRECTIVE", 355);
+        AddConstVal("metachop::ENUM_PARAMETERS_UNDER", 354);
+        AddConstVal("metachop::ENUM_VERT_VALUE", 353);
+        AddConstVal("metachop::PROTECTED_ARRAY_S_TYPEDEF", 352);
+        AddConstVal("metachop::PROTECTED_ARRAY_TYPEDEF", 351);
+        AddConstVal("metachop::PROTECTED_ARRAY_S", 350);
+        AddConstVal("metachop::PROTECTED_ARRAY", 349);
+        AddConstVal("metachop::PROTECT_MEMB", 348);
+        AddConstVal("metachop::LANGUAGE", 347);
+        AddConstVal("metachop::ELIPSIS_EXPRESSION", 346);
+        AddConstVal("metachop::EXP", 345);
+        AddConstVal("metachop::ADECR", 344);
+        AddConstVal("metachop::AINCR", 343);
+        AddConstVal("metachop::ARROW", 342);
+        AddConstVal("metachop::REF", 341);
+        AddConstVal("metachop::VARIADIC_EXPRESSION", 340);
+        AddConstVal("metachop::EXP_BRA", 339);
+        AddConstVal("metachop::EXP_LIST", 338);
+        AddConstVal("metachop::ARROW_MEMB", 337);
+        AddConstVal("metachop::DOT_MEMB", 336);
+        AddConstVal("metachop::POINETOI", 335);
+        AddConstVal("metachop::TIRESUPEETOI", 334);
+        AddConstVal("metachop::SUPESUPE", 333);
+        AddConstVal("metachop::INFEINFE", 332);
+        AddConstVal("metachop::SUPEEGAL", 331);
+        AddConstVal("metachop::INFEEGAL", 330);
+        AddConstVal("metachop::NONE", 329);
+        AddConstVal("metachop::NEW_DECLARATOR", 328);
+        AddConstVal("metachop::USING_TYPE", 327);
+        AddConstVal("metachop::USING_NAMESPACE", 326);
+        AddConstVal("metachop::NAMESPACE_ALIAS", 325);
+        AddConstVal("metachop::REM", 324);
+        AddConstVal("metachop::DIV", 323);
+        AddConstVal("metachop::MUL", 322);
+        AddConstVal("metachop::POURC", 321);
+        AddConstVal("metachop::MESSAGE_MAP", 320);
+        AddConstVal("metachop::MACRO", 319);
+        AddConstVal("metachop::TDOUBLE", 318);
+        AddConstVal("metachop::TFLOAT", 317);
+        AddConstVal("metachop::TLONG", 316);
+        AddConstVal("metachop::OR", 315);
+        AddConstVal("metachop::VBARVBAR", 314);
+        AddConstVal("metachop::AND", 313);
+        AddConstVal("metachop::COMPOUND_EXT", 312);
+        AddConstVal("metachop::EXTERNAL", 311);
+        AddConstVal("metachop::MUTABLE", 310);
+        AddConstVal("metachop::TIRESUPE", 309);
+        AddConstVal("metachop::CAPTURE_ALL", 308);
+        AddConstVal("metachop::LAMBDA", 307);
+        AddConstVal("metachop::INLINE_NAMESPACE", 306);
+        AddConstVal("metachop::INITIALIZER", 305);
+        AddConstVal("metachop::LOR", 304);
+        AddConstVal("metachop::VBAR", 303);
+        AddConstVal("metachop::GENERIC_ENTRY", 302);
+        AddConstVal("metachop::GENERIC", 301);
+        AddConstVal("metachop::DELETE_FUNCTION", 300);
+        AddConstVal("metachop::FUNC", 299);
+        AddConstVal("metachop::ALL_OF", 298);
+        AddConstVal("metachop::EXTENSION", 297);
+        AddConstVal("metachop::__EXTENSION__", 296);
+        AddConstVal("metachop::STAT_VOID", 295);
+        AddConstVal("metachop::TYPEDEF", 294);
+        AddConstVal("metachop::TEMPLATE_DECL", 293);
+        AddConstVal("metachop::SUPE", 292);
+        AddConstVal("metachop::CLASS_PARAM", 291);
+        AddConstVal("metachop::TEMPLATE", 290);
+        AddConstVal("metachop::EXP_SEQ", 289);
+        AddConstVal("metachop::LXOR", 288);
+        AddConstVal("metachop::CHAP", 287);
+        AddConstVal("metachop::EXCEPTION_LIST", 286);
+        AddConstVal("metachop::EXCEPTION_ANSI", 285);
+        AddConstVal("metachop::EXCEPTION", 284);
+        AddConstVal("metachop::NEQU", 283);
+        AddConstVal("metachop::EQU", 282);
+        AddConstVal("metachop::EXCLEGAL", 281);
+        AddConstVal("metachop::EGALEGAL", 280);
+        AddConstVal("metachop::ENUM_CLASS", 279);
+        AddConstVal("metachop::PRAGMA", 278);
+        AddConstVal("metachop::PARAMETERS", 277);
+        AddConstVal("metachop::FUNC_HEADER", 276);
+        AddConstVal("metachop::INDENT_FUNCTION_TYPE", 275);
+        AddConstVal("metachop::COMMENT_PLUS", 274);
+        AddConstVal("metachop::COMMENT_END", 273);
+        AddConstVal("metachop::COMMENT_MIDDLE", 272);
+        AddConstVal("metachop::COMMENT_START", 271);
+        AddConstVal("metachop::MARGIN_VALUE", 270);
+        AddConstVal("metachop::BRACE_ALIGN_VALUE", 269);
+        AddConstVal("metachop::DECL_ALIGN", 268);
+        AddConstVal("metachop::ASSIGN_ALIGN", 267);
+        AddConstVal("metachop::SINGLE_SWITCH_INDENT_VALUE", 266);
+        AddConstVal("metachop::SIMPLIFY_VALUE", 265);
+        AddConstVal("metachop::SIMPLIFY", 264);
+        AddConstVal("metachop::MODE_VALUE", 263);
+        AddConstVal("metachop::TAB_VALUE", 262);
+        AddConstVal("metachop::CONFIG", 261);
+        AddConstVal("metachop::NOT_MANAGED", 260);
+        AddConstVal("metachop::NO_PRETTY", 259);
+        AddConstVal("metachop::ALINE", 258);
+        AddConstVal("metachop::ERROR", 257);
+        AddConstVal("metachop::UNDEF", 256);
+        AddConstVal("metachop::TYP_AFF_BRA", 255);
+        AddConstVal("metachop::TYP_AFF_CALL", 254);
+        AddConstVal("metachop::MEMBER_DECLARATOR", 253);
+        AddConstVal("metachop::TYP_ARRAY", 252);
+        AddConstVal("metachop::FOR_DECLARATION", 251);
+        AddConstVal("metachop::DECLARATION", 250);
+        AddConstVal("metachop::CTOR_INITIALIZER", 249);
+        AddConstVal("metachop::BRACE_MARKER", 248);
+        AddConstVal("metachop::CTOR_INIT", 247);
+        AddConstVal("metachop::LONGLONG", 246);
+        AddConstVal("metachop::IUNLONGLONG", 245);
+        AddConstVal("metachop::IUNLONG", 244);
+        AddConstVal("metachop::IUN", 243);
+        AddConstVal("metachop::ILONGLONG", 242);
+        AddConstVal("metachop::ILONG", 241);
+        AddConstVal("metachop::RANGE_MODIFIER", 240);
+        AddConstVal("metachop::COND_AFF", 239);
+        AddConstVal("metachop::INTE", 238);
+        AddConstVal("metachop::COMPOUND", 237);
+        AddConstVal("metachop::CLASS_DECL", 236);
+        AddConstVal("metachop::AFER", 235);
+        AddConstVal("metachop::CATCH_ANSI", 234);
+        AddConstVal("metachop::EXCEPT_ANSI_ALL", 233);
+        AddConstVal("metachop::CAST", 232);
+        AddConstVal("metachop::TYP_BIT", 231);
+        AddConstVal("metachop::PROTECT", 230);
+        AddConstVal("metachop::BASE_LIST", 229);
+        AddConstVal("metachop::ATTRIBUTE_CALL", 228);
+        AddConstVal("metachop::XOR_AFF", 227);
+        AddConstVal("metachop::OR_AFF", 226);
+        AddConstVal("metachop::AND_AFF", 225);
+        AddConstVal("metachop::RSH_AFF", 224);
+        AddConstVal("metachop::LSH_AFF", 223);
+        AddConstVal("metachop::MIN_AFF", 222);
+        AddConstVal("metachop::PLU_AFF", 221);
+        AddConstVal("metachop::REM_AFF", 220);
+        AddConstVal("metachop::DIV_AFF", 219);
+        AddConstVal("metachop::MUL_AFF", 218);
+        AddConstVal("metachop::AFF", 217);
+        AddConstVal("metachop::ASM_CALL", 216);
+        AddConstVal("metachop::EXP_ARRAY", 215);
+        AddConstVal("metachop::VAR_LIST", 214);
+        AddConstVal("metachop::TYP_LIST", 213);
+        AddConstVal("metachop::TYP_AFF", 212);
+        AddConstVal("metachop::ABST_DECLARATOR", 211);
+        AddConstVal("metachop::DECLARATOR", 210);
+        AddConstVal("metachop::LAND", 209);
+        AddConstVal("metachop::INIT_NEW", 208);
+        AddConstVal("metachop::VIRG", 207);
+        AddConstVal("metachop::QUALIFIED", 206);
+        AddConstVal("metachop::MINUS", 205);
+        AddConstVal("metachop::TYP", 204);
+        AddConstVal("metachop::PFER", 203);
+        AddConstVal("metachop::DESTRUCT", 202);
+        AddConstVal("metachop::TYP_REF", 201);
+        AddConstVal("metachop::TYP_VARIADIC", 200);
+        AddConstVal("metachop::TYP_MOV", 199);
+        AddConstVal("metachop::TYP_ADDR", 198);
+        AddConstVal("metachop::INFE", 197);
+        AddConstVal("metachop::_TYPEDEF_PROTECTEDARRAY_S", 196);
+        AddConstVal("metachop::_TYPEDEF_PROTECTEDARRAY", 195);
+        AddConstVal("metachop::_PROTECTEDPOINTER_S", 194);
+        AddConstVal("metachop::_PROTECTEDPOINTER", 193);
+        AddConstVal("metachop::_PROTECTEDARRAY_S", 192);
+        AddConstVal("metachop::_PROTECTEDARRAY", 191);
+        AddConstVal("metachop::USING", 190);
+        AddConstVal("metachop::NAMESPACE", 189);
+        AddConstVal("metachop::CATCH", 188);
+        AddConstVal("metachop::DPOI", 187);
+        AddConstVal("metachop::PUBLIC", 186);
+        AddConstVal("metachop::PROTECTED", 185);
+        AddConstVal("metachop::PRIVATE", 184);
+        AddConstVal("metachop::CHAPEGAL", 183);
+        AddConstVal("metachop::VBAREGAL", 182);
+        AddConstVal("metachop::ETCOEGAL", 181);
+        AddConstVal("metachop::SUPESUPEEGAL", 180);
+        AddConstVal("metachop::INFEINFEEGAL", 179);
+        AddConstVal("metachop::TIREEGAL", 178);
+        AddConstVal("metachop::PLUSEGAL", 177);
+        AddConstVal("metachop::POURCEGAL", 176);
+        AddConstVal("metachop::ETOIEGAL", 175);
+        AddConstVal("metachop::EGAL", 174);
+        AddConstVal("metachop::ASM", 173);
+        AddConstVal("metachop::CFER", 172);
+        AddConstVal("metachop::COUV", 171);
+        AddConstVal("metachop::_GENERIC", 170);
         AddConstVal("metachop::VA_ARG", 169);
         AddConstVal("metachop::DELETE", 168);
         AddConstVal("metachop::NEW", 167);
@@ -9894,7 +10010,7 @@ void metachop::InitConst()
         AddConstVal("LIST",0);
         listConst_metachop = listConst;
         listConst = inter;
-        AddLang("metachop",_arityNode_metachop,listConst_metachop,bri_parse_entry_metachop,415,(OVER_LANG *) 0);
+        AddLang("metachop",_arityNode_metachop,listConst_metachop,bri_parse_entry_metachop,418,(OVER_LANG *) 0);
         }
 }
 

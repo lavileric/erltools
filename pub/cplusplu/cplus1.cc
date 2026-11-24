@@ -10,1523 +10,1523 @@
 #include "cplus.h"
 
 
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
 PPTREE cplus::constan ( int error_free)
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
 {
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
     int _Debug = TRACE_RULE("constan",TRACE_ENTER,(PPTREE)0);
-#line 3390 "cplus.met"
+#line 3423 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 3390 "cplus.met"
-#line 3391 "cplus.met"
+#line 3423 "cplus.met"
+#line 3424 "cplus.met"
     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3391 "cplus.met"
+#line 3424 "cplus.met"
     switch( lexEl.Value) {
-#line 3391 "cplus.met"
-#line 3392 "cplus.met"
+#line 3424 "cplus.met"
+#line 3425 "cplus.met"
         case META : 
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
         case INTEGER : 
-#line 3392 "cplus.met"
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
+#line 3425 "cplus.met"
             {
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                 {
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     _ptRes1= MakeTree(INTEGER, 1);
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     if ( ! TERM_OR_META(INTEGER,"INTEGER") || !(BUILD_TERM_META(_ptTree1))) {
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         TOKEN_EXIT(constan_exit,"INTEGER")
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     } else {
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                         tokenAhead = 0 ;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     }
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                 }
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                 _retValue =_ptTree0;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
                 goto constan_ret;
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
             }
-#line 3392 "cplus.met"
+#line 3425 "cplus.met"
             break;
-#line 3392 "cplus.met"
-#line 3393 "cplus.met"
+#line 3425 "cplus.met"
+#line 3426 "cplus.met"
         case LINTEGER : 
-#line 3393 "cplus.met"
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
+#line 3426 "cplus.met"
             {
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                 {
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     _ptRes1= MakeTree(ILONG, 1);
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     {
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         if ( ! TERM_OR_META(LINTEGER,"LINTEGER") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"LINTEGER")
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         } else {
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                             tokenAhead = 0 ;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         }
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     }
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                 }
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                 _retValue =_ptTree0;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
                 goto constan_ret;
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
             }
-#line 3393 "cplus.met"
+#line 3426 "cplus.met"
             break;
-#line 3393 "cplus.met"
-#line 3394 "cplus.met"
+#line 3426 "cplus.met"
+#line 3427 "cplus.met"
         case LLINTEGER : 
-#line 3394 "cplus.met"
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
+#line 3427 "cplus.met"
             {
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                 {
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     _ptRes1= MakeTree(ILONGLONG, 1);
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     {
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         if ( ! TERM_OR_META(LINTEGER,"LINTEGER") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"LINTEGER")
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         } else {
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                             tokenAhead = 0 ;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         }
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     }
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                 }
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                 _retValue =_ptTree0;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
                 goto constan_ret;
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
             }
-#line 3394 "cplus.met"
+#line 3427 "cplus.met"
             break;
-#line 3394 "cplus.met"
-#line 3395 "cplus.met"
+#line 3427 "cplus.met"
+#line 3428 "cplus.met"
         case UINTEGER : 
-#line 3395 "cplus.met"
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
+#line 3428 "cplus.met"
             {
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                 {
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     _ptRes1= MakeTree(IUN, 1);
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     {
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         if ( ! TERM_OR_META(UINTEGER,"UINTEGER") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"UINTEGER")
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         } else {
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                             tokenAhead = 0 ;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         }
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     }
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                 }
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                 _retValue =_ptTree0;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
                 goto constan_ret;
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
             }
-#line 3395 "cplus.met"
+#line 3428 "cplus.met"
             break;
-#line 3395 "cplus.met"
-#line 3396 "cplus.met"
+#line 3428 "cplus.met"
+#line 3429 "cplus.met"
         case ULINTEGER : 
-#line 3396 "cplus.met"
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
+#line 3429 "cplus.met"
             {
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                 {
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     _ptRes1= MakeTree(IUNLONG, 1);
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     {
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         if ( ! TERM_OR_META(ULINTEGER,"ULINTEGER") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"ULINTEGER")
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         } else {
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                             tokenAhead = 0 ;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         }
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     }
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                 }
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                 _retValue =_ptTree0;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
                 goto constan_ret;
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
             }
-#line 3396 "cplus.met"
+#line 3429 "cplus.met"
             break;
-#line 3396 "cplus.met"
-#line 3397 "cplus.met"
+#line 3429 "cplus.met"
+#line 3430 "cplus.met"
         case ULLINTEGER : 
-#line 3397 "cplus.met"
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
+#line 3430 "cplus.met"
             {
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                 {
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     _ptRes1= MakeTree(IUNLONGLONG, 1);
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     {
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         if ( ! TERM_OR_META(ULINTEGER,"ULINTEGER") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"ULINTEGER")
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         } else {
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                             tokenAhead = 0 ;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         }
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     }
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                 }
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                 _retValue =_ptTree0;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
                 goto constan_ret;
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
             }
-#line 3397 "cplus.met"
+#line 3430 "cplus.met"
             break;
-#line 3397 "cplus.met"
-#line 3398 "cplus.met"
+#line 3430 "cplus.met"
+#line 3431 "cplus.met"
         case HEXA : 
-#line 3398 "cplus.met"
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
+#line 3431 "cplus.met"
             {
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                 {
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     _ptRes1= MakeTree(HEXA, 1);
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     {
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         if ( ! TERM_OR_META(HEXA,"HEXA") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"HEXA")
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         } else {
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                             tokenAhead = 0 ;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         }
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     }
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                 }
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                 _retValue =_ptTree0;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
                 goto constan_ret;
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
             }
-#line 3398 "cplus.met"
+#line 3431 "cplus.met"
             break;
-#line 3398 "cplus.met"
-#line 3399 "cplus.met"
+#line 3431 "cplus.met"
+#line 3432 "cplus.met"
         case BINARY : 
-#line 3399 "cplus.met"
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
+#line 3432 "cplus.met"
             {
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                 {
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     _ptRes1= MakeTree(BINARY, 1);
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     {
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         if ( ! TERM_OR_META(BINARY,"BINARY") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"BINARY")
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         } else {
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                             tokenAhead = 0 ;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         }
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     }
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                 }
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                 _retValue =_ptTree0;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
                 goto constan_ret;
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
             }
-#line 3399 "cplus.met"
+#line 3432 "cplus.met"
             break;
-#line 3399 "cplus.met"
-#line 3400 "cplus.met"
+#line 3432 "cplus.met"
+#line 3433 "cplus.met"
         case LHEXA : 
-#line 3400 "cplus.met"
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
+#line 3433 "cplus.met"
             {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                 {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     _ptRes1= MakeTree(LONG, 1);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         _ptRes2= MakeTree(HEXA, 1);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             if ( ! TERM_OR_META(LHEXA,"LHEXA") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"LHEXA")
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             } else {
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             }
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         }
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     }
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                 }
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                 _retValue =_ptTree0;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
                 goto constan_ret;
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
             }
-#line 3400 "cplus.met"
+#line 3433 "cplus.met"
             break;
-#line 3400 "cplus.met"
-#line 3401 "cplus.met"
+#line 3433 "cplus.met"
+#line 3434 "cplus.met"
         case LLHEXA : 
-#line 3401 "cplus.met"
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
+#line 3434 "cplus.met"
             {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                 {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     _ptRes1= MakeTree(LONGLONG, 1);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         _ptRes2= MakeTree(HEXA, 1);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             if ( ! TERM_OR_META(LLHEXA,"LLHEXA") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"LLHEXA")
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             } else {
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             }
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         }
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     }
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                 }
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                 _retValue =_ptTree0;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
                 goto constan_ret;
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
             }
-#line 3401 "cplus.met"
+#line 3434 "cplus.met"
             break;
-#line 3401 "cplus.met"
-#line 3402 "cplus.met"
+#line 3434 "cplus.met"
+#line 3435 "cplus.met"
         case UHEXA : 
-#line 3402 "cplus.met"
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
+#line 3435 "cplus.met"
             {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                 {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     _ptRes1= MakeTree(IUN, 1);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         _ptRes2= MakeTree(HEXA, 1);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             if ( ! TERM_OR_META(UHEXA,"UHEXA") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"UHEXA")
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             } else {
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             }
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         }
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     }
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                 }
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                 _retValue =_ptTree0;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
                 goto constan_ret;
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
             }
-#line 3402 "cplus.met"
+#line 3435 "cplus.met"
             break;
-#line 3402 "cplus.met"
-#line 3403 "cplus.met"
+#line 3435 "cplus.met"
+#line 3436 "cplus.met"
         case ULHEXA : 
-#line 3403 "cplus.met"
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
+#line 3436 "cplus.met"
             {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                 {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     _ptRes1= MakeTree(IUNLONG, 1);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         _ptRes2= MakeTree(HEXA, 1);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             if ( ! TERM_OR_META(ULHEXA,"ULHEXA") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"ULHEXA")
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             } else {
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             }
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         }
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     }
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                 }
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                 _retValue =_ptTree0;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
                 goto constan_ret;
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
             }
-#line 3403 "cplus.met"
+#line 3436 "cplus.met"
             break;
-#line 3403 "cplus.met"
-#line 3404 "cplus.met"
+#line 3436 "cplus.met"
+#line 3437 "cplus.met"
         case ULLHEXA : 
-#line 3404 "cplus.met"
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
+#line 3437 "cplus.met"
             {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                 {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     _ptRes1= MakeTree(IUNLONGLONG, 1);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         _ptRes2= MakeTree(HEXA, 1);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             if ( ! TERM_OR_META(ULLHEXA,"ULLHEXA") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"ULLHEXA")
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             } else {
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             }
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         }
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     }
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                 }
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                 _retValue =_ptTree0;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
                 goto constan_ret;
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
             }
-#line 3404 "cplus.met"
+#line 3437 "cplus.met"
             break;
-#line 3404 "cplus.met"
-#line 3405 "cplus.met"
+#line 3437 "cplus.met"
+#line 3438 "cplus.met"
         case OCTAL : 
-#line 3405 "cplus.met"
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
+#line 3438 "cplus.met"
             {
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                 {
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     _ptRes1= MakeTree(OCTAL, 1);
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     {
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         _ptRes2= MakeTree(INTEGER, 1);
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         if ( ! TERM_OR_META(OCTAL,"OCTAL") || !(BUILD_TERM_META(_ptTree2))) {
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                             MulFreeTree(5,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                             TOKEN_EXIT(constan_exit,"OCTAL")
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         } else {
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                             tokenAhead = 0 ;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         }
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     }
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                 }
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                 _retValue =_ptTree0;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
                 goto constan_ret;
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
             }
-#line 3405 "cplus.met"
+#line 3438 "cplus.met"
             break;
-#line 3405 "cplus.met"
-#line 3406 "cplus.met"
+#line 3438 "cplus.met"
+#line 3439 "cplus.met"
         case LOCTAL : 
-#line 3406 "cplus.met"
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
+#line 3439 "cplus.met"
             {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                 {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     _ptRes1= MakeTree(ILONG, 1);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         _ptRes2= MakeTree(OCTAL, 1);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             if ( ! TERM_OR_META(LOCTAL,"LOCTAL") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"LOCTAL")
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             } else {
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             }
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         }
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     }
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                 }
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                 _retValue =_ptTree0;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
                 goto constan_ret;
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
             }
-#line 3406 "cplus.met"
+#line 3439 "cplus.met"
             break;
-#line 3406 "cplus.met"
-#line 3407 "cplus.met"
+#line 3439 "cplus.met"
+#line 3440 "cplus.met"
         case LLOCTAL : 
-#line 3407 "cplus.met"
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
+#line 3440 "cplus.met"
             {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                 {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     _ptRes1= MakeTree(ILONGLONG, 1);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         _ptRes2= MakeTree(OCTAL, 1);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             if ( ! TERM_OR_META(LLOCTAL,"LLOCTAL") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"LLOCTAL")
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             } else {
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             }
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         }
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     }
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                 }
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                 _retValue =_ptTree0;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
                 goto constan_ret;
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
             }
-#line 3407 "cplus.met"
+#line 3440 "cplus.met"
             break;
-#line 3407 "cplus.met"
-#line 3408 "cplus.met"
+#line 3440 "cplus.met"
+#line 3441 "cplus.met"
         case UOCTAL : 
-#line 3408 "cplus.met"
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
+#line 3441 "cplus.met"
             {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                 {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     _ptRes1= MakeTree(IUN, 1);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         _ptRes2= MakeTree(OCTAL, 1);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             if ( ! TERM_OR_META(UOCTAL,"UOCTAL") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"UOCTAL")
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             } else {
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             }
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         }
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     }
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                 }
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                 _retValue =_ptTree0;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
                 goto constan_ret;
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
             }
-#line 3408 "cplus.met"
+#line 3441 "cplus.met"
             break;
-#line 3408 "cplus.met"
-#line 3409 "cplus.met"
+#line 3441 "cplus.met"
+#line 3442 "cplus.met"
         case ULOCTAL : 
-#line 3409 "cplus.met"
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
+#line 3442 "cplus.met"
             {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                 {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     _ptRes1= MakeTree(IUNLONG, 1);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         _ptRes2= MakeTree(OCTAL, 1);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             if ( ! TERM_OR_META(ULOCTAL,"ULOCTAL") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"ULOCTAL")
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             } else {
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             }
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         }
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     }
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                 }
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                 _retValue =_ptTree0;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
                 goto constan_ret;
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
             }
-#line 3409 "cplus.met"
+#line 3442 "cplus.met"
             break;
-#line 3409 "cplus.met"
-#line 3410 "cplus.met"
+#line 3442 "cplus.met"
+#line 3443 "cplus.met"
         case ULLOCTAL : 
-#line 3410 "cplus.met"
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
+#line 3443 "cplus.met"
             {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                 {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     _ptRes1= MakeTree(IUNLONGLONG, 1);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         PPTREE _ptTree2=0,_ptRes2=0;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         _ptRes2= MakeTree(OCTAL, 1);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             PPTREE _ptTree3=0,_ptRes3=0;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             _ptRes3= MakeTree(INTEGER, 1);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             if ( ! TERM_OR_META(ULLOCTAL,"ULLOCTAL") || !(BUILD_TERM_META(_ptTree3))) {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                                 MulFreeTree(7,_ptRes3,_ptTree3,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0);
                                 TOKEN_EXIT(constan_exit,"ULLOCTAL")
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             } else {
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                                 tokenAhead = 0 ;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             }
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             ReplaceTree(_ptRes3, 1, _ptTree3);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                             _ptTree2=_ptRes3;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         }
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         ReplaceTree(_ptRes2, 1, _ptTree2);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                         _ptTree1=_ptRes2;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     }
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                 }
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                 _retValue =_ptTree0;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
                 goto constan_ret;
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
             }
-#line 3410 "cplus.met"
+#line 3443 "cplus.met"
             break;
-#line 3410 "cplus.met"
-#line 3411 "cplus.met"
+#line 3443 "cplus.met"
+#line 3444 "cplus.met"
         case FLOATVAL : 
-#line 3411 "cplus.met"
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
+#line 3444 "cplus.met"
             {
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                 {
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     _ptRes1= MakeTree(FLOAT, 1);
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     if ( ! TERM_OR_META(FLOATVAL,"FLOATVAL") || !(BUILD_TERM_META(_ptTree1))) {
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         TOKEN_EXIT(constan_exit,"FLOATVAL")
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     } else {
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                         tokenAhead = 0 ;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     }
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                 }
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                 _retValue =_ptTree0;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
                 goto constan_ret;
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
             }
-#line 3411 "cplus.met"
+#line 3444 "cplus.met"
             break;
-#line 3411 "cplus.met"
-#line 3412 "cplus.met"
+#line 3444 "cplus.met"
+#line 3445 "cplus.met"
         case CHARACT : 
-#line 3412 "cplus.met"
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
+#line 3445 "cplus.met"
             {
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                 {
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     _ptRes1= MakeTree(CHAR, 1);
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     if ( ! TERM_OR_META(CHARACT,"CHARACT") || !(BUILD_TERM_META(_ptTree1))) {
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         TOKEN_EXIT(constan_exit,"CHARACT")
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     } else {
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                         tokenAhead = 0 ;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     }
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                 }
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                 _retValue =_ptTree0;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
                 goto constan_ret;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
             }
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
             break;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
         default :
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
             CASE_EXIT(constan_exit,"either INTEGER or LINTEGER or LLINTEGER or UINTEGER or ULINTEGER or ULLINTEGER or HEXA or BINARY or LHEXA or LLHEXA or UHEXA or ULHEXA or ULLHEXA or OCTAL or LOCTAL or LLOCTAL or UOCTAL or ULOCTAL or ULLOCTAL or FLOATVAL or CHARACT")
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
             break;
-#line 3412 "cplus.met"
+#line 3445 "cplus.met"
     }
-#line 3412 "cplus.met"
-#line 3412 "cplus.met"
-#line 3413 "cplus.met"
+#line 3445 "cplus.met"
+#line 3445 "cplus.met"
+#line 3446 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 return((PPTREE) 0);
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 constan_exit :
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     _Debug = TRACE_RULE("constan",TRACE_EXIT,(PPTREE)0);
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     _funcLevel--;
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     return((PPTREE) -1) ;
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 constan_ret :
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     _Debug = TRACE_RULE("constan",TRACE_RETURN,_retValue);
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
     return _retValue ;
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 }
-#line 3413 "cplus.met"
+#line 3446 "cplus.met"
 
-#line 3413 "cplus.met"
-#line 3526 "cplus.met"
+#line 3446 "cplus.met"
+#line 3559 "cplus.met"
 PPTREE cplus::ctor_initializer ( int error_free)
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
 {
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
     int _Debug = TRACE_RULE("ctor_initializer",TRACE_ENTER,(PPTREE)0);
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 3526 "cplus.met"
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
+#line 3559 "cplus.met"
     PPTREE _addlist1 = (PPTREE) 0;
-#line 3526 "cplus.met"
-#line 3526 "cplus.met"
+#line 3559 "cplus.met"
+#line 3559 "cplus.met"
     PPTREE retTree = (PPTREE) 0,list = (PPTREE) 0,val = (PPTREE) 0;
-#line 3526 "cplus.met"
-#line 3528 "cplus.met"
+#line 3559 "cplus.met"
+#line 3561 "cplus.met"
     if ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN(DPOI,":") && (tokenAhead = 0,CommTerm(),1)){
-#line 3528 "cplus.met"
-#line 3529 "cplus.met"
-#line 3529 "cplus.met"
+#line 3561 "cplus.met"
+#line 3562 "cplus.met"
+#line 3562 "cplus.met"
         _addlist1 = list ;
-#line 3529 "cplus.met"
-#line 3530 "cplus.met"
+#line 3562 "cplus.met"
+#line 3563 "cplus.met"
         do {
-#line 3530 "cplus.met"
-#line 3531 "cplus.met"
+#line 3563 "cplus.met"
+#line 3564 "cplus.met"
             {
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 PPTREE _ptTree0=0,_ptRes0=0;
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 _ptRes0= MakeTree(CTOR_INIT, 3);
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(complete_class_name)(error_free), 32, cplus))== (PPTREE) -1 ) {
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                     MulFreeTree(6,_ptRes0,_ptTree0,_addlist1,list,retTree,val);
                     PROG_EXIT(ctor_initializer_exit,"ctor_initializer")
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 }
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 ReplaceTree(_ptRes0, 1, _ptTree0);
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
                 retTree=_ptRes0;
-#line 3531 "cplus.met"
+#line 3564 "cplus.met"
             }
-#line 3531 "cplus.met"
-#line 3532 "cplus.met"
+#line 3564 "cplus.met"
+#line 3565 "cplus.met"
             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3532 "cplus.met"
+#line 3565 "cplus.met"
             switch( lexEl.Value) {
-#line 3532 "cplus.met"
-#line 3535 "cplus.met"
+#line 3565 "cplus.met"
+#line 3568 "cplus.met"
                 case POUV : 
-#line 3535 "cplus.met"
-#line 3534 "cplus.met"
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
+#line 3567 "cplus.met"
+#line 3568 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
                     if (  !SEE_TOKEN( POUV,"(") || !(CommTerm(),1)) {
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
                         MulFreeTree(4,_addlist1,list,retTree,val);
                         TOKEN_EXIT(ctor_initializer_exit,"(")
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
                     } else {
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
                         tokenAhead = 0 ;
-#line 3535 "cplus.met"
+#line 3568 "cplus.met"
                     }
-#line 3535 "cplus.met"
-#line 3536 "cplus.met"
+#line 3568 "cplus.met"
+#line 3569 "cplus.met"
                     if (NPUSH_CALL_AFF_VERIF(val = ,_Tak(expression), 67, cplus)){
-#line 3536 "cplus.met"
-#line 3537 "cplus.met"
+#line 3569 "cplus.met"
+#line 3570 "cplus.met"
                         ReplaceTree(retTree ,2 ,val );
-#line 3537 "cplus.met"
-#line 3537 "cplus.met"
+#line 3570 "cplus.met"
+#line 3570 "cplus.met"
                     }
-#line 3537 "cplus.met"
-#line 3538 "cplus.met"
+#line 3570 "cplus.met"
+#line 3571 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
                     if (  !SEE_TOKEN( PFER,")") || !(CommTerm(),1)) {
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
                         MulFreeTree(4,_addlist1,list,retTree,val);
                         TOKEN_EXIT(ctor_initializer_exit,")")
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
                     } else {
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
                         tokenAhead = 0 ;
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
                     }
-#line 3538 "cplus.met"
-#line 3538 "cplus.met"
+#line 3571 "cplus.met"
+#line 3571 "cplus.met"
                     break;
-#line 3538 "cplus.met"
-#line 3542 "cplus.met"
+#line 3571 "cplus.met"
+#line 3575 "cplus.met"
                 default : 
-#line 3542 "cplus.met"
-#line 3541 "cplus.met"
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
+#line 3574 "cplus.met"
+#line 3575 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
                     if (  !SEE_TOKEN( AOUV,"{") || !(CommTerm(),1)) {
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
                         MulFreeTree(4,_addlist1,list,retTree,val);
                         TOKEN_EXIT(ctor_initializer_exit,"{")
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
                     } else {
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
                         tokenAhead = 0 ;
-#line 3542 "cplus.met"
+#line 3575 "cplus.met"
                     }
-#line 3542 "cplus.met"
-#line 3543 "cplus.met"
+#line 3575 "cplus.met"
+#line 3576 "cplus.met"
                     if (NPUSH_CALL_AFF_VERIF(val = ,_Tak(expression), 67, cplus)){
-#line 3543 "cplus.met"
-#line 3544 "cplus.met"
+#line 3576 "cplus.met"
+#line 3577 "cplus.met"
                         ReplaceTree(retTree ,2 ,val );
-#line 3544 "cplus.met"
-#line 3544 "cplus.met"
+#line 3577 "cplus.met"
+#line 3577 "cplus.met"
                     }
-#line 3544 "cplus.met"
-#line 3545 "cplus.met"
+#line 3577 "cplus.met"
+#line 3578 "cplus.met"
                     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3545 "cplus.met"
+#line 3578 "cplus.met"
                     if (  !SEE_TOKEN( AFER,"}") || !(CommTerm(),1)) {
-#line 3545 "cplus.met"
+#line 3578 "cplus.met"
                         MulFreeTree(4,_addlist1,list,retTree,val);
                         TOKEN_EXIT(ctor_initializer_exit,"}")
-#line 3545 "cplus.met"
+#line 3578 "cplus.met"
                     } else {
-#line 3545 "cplus.met"
+#line 3578 "cplus.met"
                         tokenAhead = 0 ;
-#line 3545 "cplus.met"
+#line 3578 "cplus.met"
                     }
-#line 3545 "cplus.met"
-#line 3546 "cplus.met"
+#line 3578 "cplus.met"
+#line 3579 "cplus.met"
                     {
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                         PPTREE _ptTree0=0;
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                         {
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                             PPTREE _ptRes1=0;
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                             _ptRes1= MakeTree(BRACE_MARKER, 0);
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                             _ptTree0=_ptRes1;
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                         }
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                         ReplaceTree(retTree , 3 , _ptTree0);
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
                     }
-#line 3546 "cplus.met"
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
+#line 3579 "cplus.met"
                     break;
-#line 3546 "cplus.met"
+#line 3579 "cplus.met"
             }
-#line 3546 "cplus.met"
-#line 3549 "cplus.met"
+#line 3579 "cplus.met"
+#line 3582 "cplus.met"
             _addlist1 =AddList(_addlist1 ,retTree );
-#line 3549 "cplus.met"
-#line 3549 "cplus.met"
+#line 3582 "cplus.met"
+#line 3582 "cplus.met"
             if (list){
-#line 3549 "cplus.met"
-#line 3549 "cplus.met"
+#line 3582 "cplus.met"
+#line 3582 "cplus.met"
                 _addlist1 = SonTree (_addlist1 ,2 );
-#line 3549 "cplus.met"
+#line 3582 "cplus.met"
             } else {
-#line 3549 "cplus.met"
-#line 3549 "cplus.met"
+#line 3582 "cplus.met"
+#line 3582 "cplus.met"
                 list = _addlist1 ;
-#line 3549 "cplus.met"
+#line 3582 "cplus.met"
             }
-#line 3549 "cplus.met"
-#line 3549 "cplus.met"
-#line 3550 "cplus.met"
+#line 3582 "cplus.met"
+#line 3582 "cplus.met"
+#line 3583 "cplus.met"
         } while ( !(! ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN(VIRG,",") && (tokenAhead = 0,CommTerm(),1)))) ;
-#line 3550 "cplus.met"
-#line 3551 "cplus.met"
+#line 3583 "cplus.met"
+#line 3584 "cplus.met"
         {
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
             PPTREE _ptTree0=0;
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
             {
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
                 PPTREE _ptRes1=0;
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
                 _ptRes1= MakeTree(CTOR_INITIALIZER, 1);
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
                 ReplaceTree(_ptRes1, 1, list );
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
                 _ptTree0=_ptRes1;
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
             }
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
             _retValue =_ptTree0;
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
             goto ctor_initializer_ret;
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
         }
-#line 3551 "cplus.met"
-#line 3551 "cplus.met"
-#line 3551 "cplus.met"
+#line 3584 "cplus.met"
+#line 3584 "cplus.met"
+#line 3584 "cplus.met"
     }
-#line 3551 "cplus.met"
-#line 3551 "cplus.met"
-#line 3552 "cplus.met"
+#line 3584 "cplus.met"
+#line 3584 "cplus.met"
+#line 3585 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 return((PPTREE) 0);
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 ctor_initializer_exit :
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     _Debug = TRACE_RULE("ctor_initializer",TRACE_EXIT,(PPTREE)0);
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     _funcLevel--;
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     return((PPTREE) -1) ;
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 ctor_initializer_ret :
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     _Debug = TRACE_RULE("ctor_initializer",TRACE_RETURN,_retValue);
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
     return _retValue ;
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 }
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 
-#line 3552 "cplus.met"
+#line 3585 "cplus.met"
 #line 1887 "cplus.met"
 PPTREE cplus::data_decl_exotic ( int error_free)
 #line 1887 "cplus.met"
@@ -1547,10 +1547,10 @@ PPTREE cplus::data_decl_exotic ( int error_free)
     PPTREE retTree = (PPTREE) 0;
 #line 1887 "cplus.met"
 #line 1890 "cplus.met"
-    if (! (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(message_map), 102, cplus))){
+    if (! (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(message_map), 104, cplus))){
 #line 1890 "cplus.met"
 #line 1892 "cplus.met"
-        if ( (retTree=NQUICK_CALL(_Tak(macro)(error_free), 98, cplus))== (PPTREE) -1 ) {
+        if ( (retTree=NQUICK_CALL(_Tak(macro)(error_free), 100, cplus))== (PPTREE) -1 ) {
 #line 1892 "cplus.met"
             MulFreeTree(1,retTree);
             PROG_EXIT(data_decl_exotic_exit,"data_decl_exotic")
@@ -1728,7 +1728,7 @@ PPTREE cplus::data_decl_sc_decl_full ( int error_free)
 #line 1826 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1826 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 134, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 136, cplus))== (PPTREE) -1 ) {
 #line 1826 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_decl_sc_decl_full_exit,"data_decl_sc_decl_full")
@@ -2049,7 +2049,7 @@ PPTREE cplus::data_decl_sc_ty_decl_full ( int error_free)
 #line 1862 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1862 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 134, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 136, cplus))== (PPTREE) -1 ) {
 #line 1862 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_decl_sc_ty_decl_full_exit,"data_decl_sc_ty_decl_full")
@@ -2065,7 +2065,7 @@ PPTREE cplus::data_decl_sc_ty_decl_full ( int error_free)
 #line 1863 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1863 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 1863 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_decl_sc_ty_decl_full_exit,"data_decl_sc_ty_decl_full")
@@ -2192,7 +2192,7 @@ PPTREE cplus::data_decl_sc_ty_decl_short ( int error_free)
 #line 1874 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1874 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 1874 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_decl_sc_ty_decl_short_exit,"data_decl_sc_ty_decl_short")
@@ -2485,7 +2485,7 @@ PPTREE cplus::data_declaration_for_full ( int error_free)
 #line 1907 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1907 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 134, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(sc_specifier)(error_free), 136, cplus))== (PPTREE) -1 ) {
 #line 1907 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_declaration_for_full_exit,"data_declaration_for_full")
@@ -2501,7 +2501,7 @@ PPTREE cplus::data_declaration_for_full ( int error_free)
 #line 1908 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1908 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 1908 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_declaration_for_full_exit,"data_declaration_for_full")
@@ -2614,7 +2614,7 @@ PPTREE cplus::data_declaration_for_short ( int error_free)
 #line 1916 "cplus.met"
         PPTREE _ptTree0=0;
 #line 1916 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+        if ( (_ptTree0=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 1916 "cplus.met"
             MulFreeTree(2,_ptTree0,retTree);
             PROG_EXIT(data_declaration_for_short_exit,"data_declaration_for_short")
@@ -2957,7 +2957,7 @@ PPTREE cplus::declarator ( int error_free)
     PPTREE retTree = (PPTREE) 0,valTree = (PPTREE) 0;
 #line 2532 "cplus.met"
 #line 2534 "cplus.met"
-    if (NPUSH_CALL_AFF_VERIF(valTree = ,_Tak(range_modifier), 129, cplus)){
+    if (NPUSH_CALL_AFF_VERIF(valTree = ,_Tak(range_modifier), 131, cplus)){
 #line 2534 "cplus.met"
 #line 2535 "cplus.met"
         {
@@ -3275,7 +3275,7 @@ PPTREE cplus::declarator ( int error_free)
 #line 2565 "cplus.met"
 #line 2566 "cplus.met"
 #line 2567 "cplus.met"
-                if ( (retTree=NQUICK_CALL(_Tak(qualified_name)(error_free), 124, cplus))== (PPTREE) -1 ) {
+                if ( (retTree=NQUICK_CALL(_Tak(qualified_name)(error_free), 126, cplus))== (PPTREE) -1 ) {
 #line 2567 "cplus.met"
                     MulFreeTree(2,retTree,valTree);
                     PROG_EXIT(declarator_exit,"declarator")
@@ -3365,7 +3365,7 @@ PPTREE cplus::declarator ( int error_free)
 #line 2588 "cplus.met"
 #line 2589 "cplus.met"
 #line 2590 "cplus.met"
-                if ( (retTree=NQUICK_CALL(_Tak(operator_function_name)(error_free), 111, cplus))== (PPTREE) -1 ) {
+                if ( (retTree=NQUICK_CALL(_Tak(operator_function_name)(error_free), 113, cplus))== (PPTREE) -1 ) {
 #line 2590 "cplus.met"
                     MulFreeTree(2,retTree,valTree);
                     PROG_EXIT(declarator_exit,"declarator")

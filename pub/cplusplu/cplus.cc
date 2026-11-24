@@ -30,7 +30,7 @@ PPTREE cplus::abstract_declarator ( int error_free)
     PPTREE valTree = (PPTREE) 0,retTree = (PPTREE) 0;
 #line 2637 "cplus.met"
 #line 2639 "cplus.met"
-    if (NPUSH_CALL_AFF_VERIF(valTree = ,_Tak(range_modifier), 129, cplus)){
+    if (NPUSH_CALL_AFF_VERIF(valTree = ,_Tak(range_modifier), 131, cplus)){
 #line 2639 "cplus.met"
 #line 2640 "cplus.met"
         {
@@ -365,7 +365,7 @@ PPTREE cplus::abstract_declarator ( int error_free)
 #line 2672 "cplus.met"
 #line 2673 "cplus.met"
 #line 2674 "cplus.met"
-            if ( (valTree=NQUICK_CALL(_Tak(member_declarator)(error_free), 101, cplus))== (PPTREE) -1 ) {
+            if ( (valTree=NQUICK_CALL(_Tak(member_declarator)(error_free), 103, cplus))== (PPTREE) -1 ) {
 #line 2674 "cplus.met"
                 MulFreeTree(2,retTree,valTree);
                 PROG_EXIT(abstract_declarator_exit,"abstract_declarator")
@@ -488,7 +488,7 @@ PPTREE cplus::additive_expression ( int error_free)
     PPTREE expTree = (PPTREE) 0;
 #line 3024 "cplus.met"
 #line 3026 "cplus.met"
-    if ( (expTree=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 103, cplus))== (PPTREE) -1 ) {
+    if ( (expTree=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 105, cplus))== (PPTREE) -1 ) {
 #line 3026 "cplus.met"
         MulFreeTree(1,expTree);
         PROG_EXIT(additive_expression_exit,"additive_expression")
@@ -521,7 +521,7 @@ PPTREE cplus::additive_expression ( int error_free)
 #line 3029 "cplus.met"
                     ReplaceTree(_ptRes0, 1, expTree );
 #line 3029 "cplus.met"
-                    if ( (_ptTree0=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 103, cplus))== (PPTREE) -1 ) {
+                    if ( (_ptTree0=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 105, cplus))== (PPTREE) -1 ) {
 #line 3029 "cplus.met"
                         MulFreeTree(3,_ptRes0,_ptTree0,expTree);
                         PROG_EXIT(additive_expression_exit,"additive_expression")
@@ -552,7 +552,7 @@ PPTREE cplus::additive_expression ( int error_free)
 #line 3030 "cplus.met"
                     ReplaceTree(_ptRes0, 1, expTree );
 #line 3030 "cplus.met"
-                    if ( (_ptTree0=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 103, cplus))== (PPTREE) -1 ) {
+                    if ( (_ptTree0=NQUICK_CALL(_Tak(multiplicative_expression)(error_free), 105, cplus))== (PPTREE) -1 ) {
 #line 3030 "cplus.met"
                         MulFreeTree(3,_ptRes0,_ptTree0,expTree);
                         PROG_EXIT(additive_expression_exit,"additive_expression")
@@ -844,10 +844,10 @@ PPTREE cplus::allocation_expression ( int error_free)
     }
 #line 3176 "cplus.met"
 #line 3177 "cplus.met"
-    if (! (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(new_1), 105, cplus))){
+    if (! (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(new_1), 107, cplus))){
 #line 3177 "cplus.met"
 #line 3178 "cplus.met"
-        if ( (retTree=NQUICK_CALL(_Tak(new_2)(error_free), 106, cplus))== (PPTREE) -1 ) {
+        if ( (retTree=NQUICK_CALL(_Tak(new_2)(error_free), 108, cplus))== (PPTREE) -1 ) {
 #line 3178 "cplus.met"
             MulFreeTree(3,_addlist1,list,retTree);
             PROG_EXIT(allocation_expression_exit,"allocation_expression")
@@ -875,7 +875,7 @@ PPTREE cplus::allocation_expression ( int error_free)
 #line 3183 "cplus.met"
                     PPTREE _ptTree0=0;
 #line 3183 "cplus.met"
-                    if ( (_ptTree0=NQUICK_CALL(_Tak(initializer)(error_free), 86, cplus))== (PPTREE) -1 ) {
+                    if ( (_ptTree0=NQUICK_CALL(_Tak(initializer)(error_free), 88, cplus))== (PPTREE) -1 ) {
 #line 3183 "cplus.met"
                         MulFreeTree(4,_ptTree0,_addlist1,list,retTree);
                         PROG_EXIT(allocation_expression_exit,"allocation_expression")
@@ -1307,7 +1307,7 @@ PPTREE cplus::arg_declarator_base_type ( int error_free)
     PPTREE retTree = (PPTREE) 0,valTree = (PPTREE) 0;
 #line 2774 "cplus.met"
 #line 2776 "cplus.met"
-    if ( (retTree=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+    if ( (retTree=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 2776 "cplus.met"
         MulFreeTree(2,retTree,valTree);
         PROG_EXIT(arg_declarator_base_type_exit,"arg_declarator_base_type")
@@ -1843,7 +1843,7 @@ PPTREE cplus::arg_declarator_type ( int error_free)
     PPTREE retTree = (PPTREE) 0,valTree = (PPTREE) 0;
 #line 2840 "cplus.met"
 #line 2842 "cplus.met"
-    if ( (retTree=NQUICK_CALL(_Tak(type_specifier)(error_free), 156, cplus))== (PPTREE) -1 ) {
+    if ( (retTree=NQUICK_CALL(_Tak(type_specifier)(error_free), 158, cplus))== (PPTREE) -1 ) {
 #line 2842 "cplus.met"
         MulFreeTree(2,retTree,valTree);
         PROG_EXIT(arg_declarator_type_exit,"arg_declarator_type")
@@ -1902,7 +1902,7 @@ PPTREE cplus::arg_declarator_type ( int error_free)
 #line 2850 "cplus.met"
 #line 2851 "cplus.met"
 #line 2852 "cplus.met"
-        if (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(type_name), 155, cplus)){
+        if (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(type_name), 157, cplus)){
 #line 2852 "cplus.met"
 #line 2853 "cplus.met"
             {

@@ -3276,6 +3276,38 @@ define string_list;
     return retTree;
 end;
 
+define generic_entry;
+    declare retTree,condition;
+    if condition = take type_name then
+        begin
+        take ":";
+        retTree = maketree(GENERIC_ENTRY,condition,take assignment_expression);
+        end
+    else
+        begin
+        take "default";
+        take ":";
+        retTree = maketree(GENERIC_DEFAULT,take assignment_expression);
+        end;
+    return retTree;
+end;
+
+define generic;
+    declare retTree,listGeneric,entry;
+    take "_Generic";
+    take "(";
+    retTree = maketree(GENERIC,take assignment_expression,());
+    take ",";
+    while entry = take generic_entry do
+        begin
+        addlist(listGeneric,entry);
+        if take "," then
+            ;
+        end;
+    take ")";
+    return replacetree(retTree,2,listGeneric);
+end;
+
 define primary_expression;
     declare result,expTree,list;
     case
@@ -3315,6 +3347,7 @@ define primary_expression;
             take ")";
             return expTree;
             end
+        see "_Generic" : return take generic
         see "[" : return take lambda
         default : return take constan
     end;

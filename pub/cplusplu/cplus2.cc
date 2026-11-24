@@ -131,7 +131,7 @@ PPTREE cplus::declarator_follow ( int error_free)
 #line 2522 "cplus.met"
                         PPTREE _ptTree0=0;
 #line 2522 "cplus.met"
-                        if ( (_ptTree0=NQUICK_CALL(_Tak(range_modifier_ident)(error_free), 131, cplus))== (PPTREE) -1 ) {
+                        if ( (_ptTree0=NQUICK_CALL(_Tak(range_modifier_ident)(error_free), 133, cplus))== (PPTREE) -1 ) {
 #line 2522 "cplus.met"
                             MulFreeTree(4,_ptTree0,expList,retTree,valTree);
                             PROG_EXIT(declarator_follow_exit,"declarator_follow")
@@ -499,7 +499,7 @@ PPTREE cplus::declarator_value ( int error_free)
 #line 1720 "cplus.met"
                 ReplaceTree(_ptRes0, 1, valTree );
 #line 1720 "cplus.met"
-                if ( (_ptTree0=NQUICK_CALL(_Tak(initializer)(error_free), 86, cplus))== (PPTREE) -1 ) {
+                if ( (_ptTree0=NQUICK_CALL(_Tak(initializer)(error_free), 88, cplus))== (PPTREE) -1 ) {
 #line 1720 "cplus.met"
                     MulFreeTree(4,_ptRes0,_ptTree0,express,valTree);
                     PROG_EXIT(declarator_value_exit,"declarator_value")
@@ -772,7 +772,7 @@ PPTREE cplus::define_dir ( int error_free)
 #line 1678 "cplus.met"
                 PPTREE _ptTree0=0;
 #line 1678 "cplus.met"
-                if ( (_ptTree0=NQUICK_CALL(_Tak(parameter_list)(error_free), 113, cplus))== (PPTREE) -1 ) {
+                if ( (_ptTree0=NQUICK_CALL(_Tak(parameter_list)(error_free), 115, cplus))== (PPTREE) -1 ) {
 #line 1678 "cplus.met"
                     MulFreeTree(5,_ptTree0,_addlist1,defineContent,listDefine,retTree);
                     PROG_EXIT(define_dir_exit,"define_dir")
@@ -999,7 +999,7 @@ PPTREE cplus::directive ( int error_free)
 #line 1497 "cplus.met"
                 PPTREE _ptTree0=0;
 #line 1497 "cplus.met"
-                if ( (_ptTree0=NQUICK_CALL(_Tak(include_dir)(error_free), 84, cplus))== (PPTREE) -1 ) {
+                if ( (_ptTree0=NQUICK_CALL(_Tak(include_dir)(error_free), 86, cplus))== (PPTREE) -1 ) {
 #line 1497 "cplus.met"
                     MulFreeTree(8,_ptTree0,_addlist1,_addlist2,_addlist3,exp,interTree,list,retTree);
                     PROG_EXIT(directive_exit,"directive")
@@ -2559,7 +2559,7 @@ PPTREE cplus::directive ( int error_free)
 #line 1655 "cplus.met"
                             PPTREE _ptTree0=0;
 #line 1655 "cplus.met"
-                            if ( (_ptTree0=NQUICK_CALL(_Tak(other_config)(error_free), 112, cplus))== (PPTREE) -1 ) {
+                            if ( (_ptTree0=NQUICK_CALL(_Tak(other_config)(error_free), 114, cplus))== (PPTREE) -1 ) {
 #line 1655 "cplus.met"
                                 MulFreeTree(8,_ptTree0,_addlist1,_addlist2,_addlist3,exp,interTree,list,retTree);
                                 PROG_EXIT(directive_exit,"directive")
@@ -2580,7 +2580,7 @@ PPTREE cplus::directive ( int error_free)
             } else 
 #line 1655 "cplus.met"
 #line 1660 "cplus.met"
-            if((NPUSH_CALL_VERIF(_Tak(range_pragma), 132, cplus))){
+            if((NPUSH_CALL_VERIF(_Tak(range_pragma), 134, cplus))){
 #line 1660 "cplus.met"
 #line 1659 "cplus.met"
 #line 1660 "cplus.met"
@@ -2631,7 +2631,7 @@ PPTREE cplus::directive ( int error_free)
 #line 1664 "cplus.met"
                     PPTREE _ptTree0=0;
 #line 1664 "cplus.met"
-                    if ( (_ptTree0=NQUICK_CALL(_Tak(other_config)(error_free), 112, cplus))== (PPTREE) -1 ) {
+                    if ( (_ptTree0=NQUICK_CALL(_Tak(other_config)(error_free), 114, cplus))== (PPTREE) -1 ) {
 #line 1664 "cplus.met"
                         MulFreeTree(8,_ptTree0,_addlist1,_addlist2,_addlist3,exp,interTree,list,retTree);
                         PROG_EXIT(directive_exit,"directive")
@@ -2999,7 +2999,7 @@ PPTREE cplus::enum_declarator ( int error_free)
 #line 1979 "cplus.met"
             PPTREE _ptTree0=0;
 #line 1979 "cplus.met"
-            if ( (_ptTree0=NQUICK_CALL(_Tak(simple_type)(error_free), 139, cplus))== (PPTREE) -1 ) {
+            if ( (_ptTree0=NQUICK_CALL(_Tak(simple_type)(error_free), 141, cplus))== (PPTREE) -1 ) {
 #line 1979 "cplus.met"
                 MulFreeTree(6,_ptTree0,_addlist1,classMarker,list,retTree,valTree);
                 PROG_EXIT(enum_declarator_exit,"enum_declarator")

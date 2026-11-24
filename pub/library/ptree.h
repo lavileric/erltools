@@ -103,8 +103,7 @@
                     AddRef(pt);
             }
             
-            PTREE ( int addr )
-            {
+            PTREE ( int addr )            {
                 char    *ptAux = 0 ;
                 
                 pt =  (PPTREE)(ptAux + addr);

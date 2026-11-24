@@ -473,6 +473,7 @@ int DecompCplus::OpPriority ( PTREE &tree )
             else 
                 return -1 ;
             break ;
+        case <GENERIC_ENTRY> : return -1 ;
         case <VA_ARG> : return -1 ;
         case <BASE_LIST> : 
         case <NEW> : return 12 ;
