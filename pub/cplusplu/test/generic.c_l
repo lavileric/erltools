@@ -1,0 +1,16 @@
+void function () 
+{
+    int f = _Generic ((exp),
+        int: 1,
+        float: 2,
+        unsigned char * : 3,
+        default: 0
+    );
+    if ( _Generic ((exp),
+        int: 1,
+        float: 2,
+        unsigned char * : 3,
+        default: 0
+    )) {}
+
+}

@@ -70,122 +70,123 @@ class chopb: public cplus,public virtual Parser {
     virtual void InitConst ();
     
     enum constants {
-        NODE_LIST =     418 ,
-        NODE_TREE =     417 ,
-        SPACE =     416 ,
-        SEP_OMIT =  415 ,
-        SEP_BEFORE =    414 ,
-        SEP_AFTER =     413 ,
-        AFERAFER =  412 ,
-        ALINEA =    411 ,
-        CHOP_DEF =  410 ,
-        NIL =   409 ,
-        IN_LANG =   408 ,
-        NEXT =  407 ,
-        DEF_IDENT =     406 ,
-        BOX =   405 ,
-        EXPO =  404 ,
-        EXPO_AFF =  403 ,
-        ETOIETOIEGAL =  402 ,
-        IN =    401 ,
-        PARSE =     400 ,
-        NEXTL =     399 ,
-        VALUE =     398 ,
-        INFESUPE =  397 ,
-        FOREACH =   396 ,
-        INFESEPOSUPE =  395 ,
-        INFESEPBSUPE =  394 ,
-        INFESEPASUPE =  393 ,
-        AOUVAOUV =  392 ,
-        ARRO =  391 ,
-        NL_BEG =    390 ,
-        TAB_BEG =   389 ,
-        SPACE_BEG =     388 ,
-        MAKETREE_SUP =  387 ,
-        MAKETREE_INF =  386 ,
-        PARSE_ELEM =    385 ,
-        SIMP_ETOI =     384 ,
-        ETOI_ETOI =     383 ,
-        TUNSIGNED =     382 ,
-        BDECR =     381 ,
-        BINCR =     380 ,
-        ADDR =  379 ,
-        NOT =   378 ,
-        LNEG =  377 ,
-        POS =   376 ,
-        NEG =   375 ,
-        PARAM_TYPE =    374 ,
-        STRING_LIST =   373 ,
-        LABEL =     372 ,
-        THROW_ANSI =    371 ,
-        ELSE =  370 ,
-        DECL_TYPE =     369 ,
-        CLASSNAME =     368 ,
-        TIDENT =    367 ,
-        TSIGNED =   366 ,
-        TSHORT =    365 ,
-        TCHAR =     364 ,
-        TINT =  363 ,
-        RSHI =  362 ,
-        LSHI =  361 ,
-        LT =    360 ,
-        GT =    359 ,
-        GEQU =  358 ,
-        LEQU =  357 ,
-        SPACE_ARROW =   356 ,
-        TAB_DIRECTIVE =     355 ,
-        ENUM_PARAMETERS_UNDER =     354 ,
-        ENUM_VERT_VALUE =   353 ,
-        PROTECTED_ARRAY_S_TYPEDEF =     352 ,
-        PROTECTED_ARRAY_TYPEDEF =   351 ,
-        PROTECTED_ARRAY_S =     350 ,
-        PROTECTED_ARRAY =   349 ,
-        PROTECT_MEMB =  348 ,
-        LANGUAGE =  347 ,
-        ELIPSIS_EXPRESSION =    346 ,
-        EXP =   345 ,
-        ADECR =     344 ,
-        AINCR =     343 ,
-        ARROW =     342 ,
-        REF =   341 ,
-        VARIADIC_EXPRESSION =   340 ,
-        EXP_BRA =   339 ,
-        EXP_LIST =  338 ,
-        ARROW_MEMB =    337 ,
-        DOT_MEMB =  336 ,
-        POINETOI =  335 ,
-        TIRESUPEETOI =  334 ,
-        SUPESUPE =  333 ,
-        INFEINFE =  332 ,
-        SUPEEGAL =  331 ,
-        INFEEGAL =  330 ,
-        NONE =  329 ,
-        NEW_DECLARATOR =    328 ,
-        USING_TYPE =    327 ,
-        USING_NAMESPACE =   326 ,
-        NAMESPACE_ALIAS =   325 ,
-        REM =   324 ,
-        DIV =   323 ,
-        MUL =   322 ,
-        POURC =     321 ,
-        MESSAGE_MAP =   320 ,
-        MACRO =     319 ,
-        TDOUBLE =   318 ,
-        TFLOAT =    317 ,
-        TLONG =     316 ,
-        OR =    315 ,
-        VBARVBAR =  314 ,
-        AND =   313 ,
-        COMPOUND_EXT =  312 ,
-        EXTERNAL =  311 ,
-        MUTABLE =   310 ,
-        TIRESUPE =  309 ,
-        CAPTURE_ALL =   308 ,
-        LAMBDA =    307 ,
-        INLINE_NAMESPACE =  306 ,
-        INITIALIZER =   305 ,
-        LOR =   304 ,
-        VBAR =  303 ,
+        NODE_LIST =     419 ,
+        NODE_TREE =     418 ,
+        SPACE =     417 ,
+        SEP_OMIT =  416 ,
+        SEP_BEFORE =    415 ,
+        SEP_AFTER =     414 ,
+        AFERAFER =  413 ,
+        ALINEA =    412 ,
+        CHOP_DEF =  411 ,
+        NIL =   410 ,
+        IN_LANG =   409 ,
+        NEXT =  408 ,
+        DEF_IDENT =     407 ,
+        BOX =   406 ,
+        EXPO =  405 ,
+        EXPO_AFF =  404 ,
+        ETOIETOIEGAL =  403 ,
+        IN =    402 ,
+        PARSE =     401 ,
+        NEXTL =     400 ,
+        VALUE =     399 ,
+        INFESUPE =  398 ,
+        FOREACH =   397 ,
+        INFESEPOSUPE =  396 ,
+        INFESEPBSUPE =  395 ,
+        INFESEPASUPE =  394 ,
+        AOUVAOUV =  393 ,
+        ARRO =  392 ,
+        NL_BEG =    391 ,
+        TAB_BEG =   390 ,
+        SPACE_BEG =     389 ,
+        MAKETREE_SUP =  388 ,
+        MAKETREE_INF =  387 ,
+        PARSE_ELEM =    386 ,
+        SIMP_ETOI =     385 ,
+        ETOI_ETOI =     384 ,
+        TUNSIGNED =     383 ,
+        BDECR =     382 ,
+        BINCR =     381 ,
+        ADDR =  380 ,
+        NOT =   379 ,
+        LNEG =  378 ,
+        POS =   377 ,
+        NEG =   376 ,
+        PARAM_TYPE =    375 ,
+        STRING_LIST =   374 ,
+        LABEL =     373 ,
+        THROW_ANSI =    372 ,
+        ELSE =  371 ,
+        DECL_TYPE =     370 ,
+        CLASSNAME =     369 ,
+        TIDENT =    368 ,
+        TSIGNED =   367 ,
+        TSHORT =    366 ,
+        TCHAR =     365 ,
+        TINT =  364 ,
+        RSHI =  363 ,
+        LSHI =  362 ,
+        LT =    361 ,
+        GT =    360 ,
+        GEQU =  359 ,
+        LEQU =  358 ,
+        SPACE_ARROW =   357 ,
+        TAB_DIRECTIVE =     356 ,
+        ENUM_PARAMETERS_UNDER =     355 ,
+        ENUM_VERT_VALUE =   354 ,
+        PROTECTED_ARRAY_S_TYPEDEF =     353 ,
+        PROTECTED_ARRAY_TYPEDEF =   352 ,
+        PROTECTED_ARRAY_S =     351 ,
+        PROTECTED_ARRAY =   350 ,
+        PROTECT_MEMB =  349 ,
+        LANGUAGE =  348 ,
+        ELIPSIS_EXPRESSION =    347 ,
+        EXP =   346 ,
+        ADECR =     345 ,
+        AINCR =     344 ,
+        ARROW =     343 ,
+        REF =   342 ,
+        VARIADIC_EXPRESSION =   341 ,
+        EXP_BRA =   340 ,
+        EXP_LIST =  339 ,
+        ARROW_MEMB =    338 ,
+        DOT_MEMB =  337 ,
+        POINETOI =  336 ,
+        TIRESUPEETOI =  335 ,
+        SUPESUPE =  334 ,
+        INFEINFE =  333 ,
+        SUPEEGAL =  332 ,
+        INFEEGAL =  331 ,
+        NONE =  330 ,
+        NEW_DECLARATOR =    329 ,
+        USING_TYPE =    328 ,
+        USING_NAMESPACE =   327 ,
+        NAMESPACE_ALIAS =   326 ,
+        REM =   325 ,
+        DIV =   324 ,
+        MUL =   323 ,
+        POURC =     322 ,
+        MESSAGE_MAP =   321 ,
+        MACRO =     320 ,
+        TDOUBLE =   319 ,
+        TFLOAT =    318 ,
+        TLONG =     317 ,
+        OR =    316 ,
+        VBARVBAR =  315 ,
+        AND =   314 ,
+        COMPOUND_EXT =  313 ,
+        EXTERNAL =  312 ,
+        MUTABLE =   311 ,
+        TIRESUPE =  310 ,
+        CAPTURE_ALL =   309 ,
+        LAMBDA =    308 ,
+        INLINE_NAMESPACE =  307 ,
+        INITIALIZER =   306 ,
+        LOR =   305 ,
+        VBAR =  304 ,
+        GENERIC_DEFAULT =   303 ,
         GENERIC_ENTRY =     302 ,
         GENERIC =   301 ,
         DELETE_FUNCTION =   300 ,
@@ -490,122 +491,123 @@ class chopb: public cplus,public virtual Parser {
 extern chopb * parser_chopb;
 
 #endif
-#define NODE_LIST_chopb     418
-#define NODE_TREE_chopb     417
-#define SPACE_chopb     416
-#define SEP_OMIT_chopb  415
-#define SEP_BEFORE_chopb    414
-#define SEP_AFTER_chopb     413
-#define AFERAFER_chopb  412
-#define ALINEA_chopb    411
-#define CHOP_DEF_chopb  410
-#define NIL_chopb   409
-#define IN_LANG_chopb   408
-#define NEXT_chopb  407
-#define DEF_IDENT_chopb     406
-#define BOX_chopb   405
-#define EXPO_chopb  404
-#define EXPO_AFF_chopb  403
-#define ETOIETOIEGAL_chopb  402
-#define IN_chopb    401
-#define PARSE_chopb     400
-#define NEXTL_chopb     399
-#define VALUE_chopb     398
-#define INFESUPE_chopb  397
-#define FOREACH_chopb   396
-#define INFESEPOSUPE_chopb  395
-#define INFESEPBSUPE_chopb  394
-#define INFESEPASUPE_chopb  393
-#define AOUVAOUV_chopb  392
-#define ARRO_chopb  391
-#define NL_BEG_chopb    390
-#define TAB_BEG_chopb   389
-#define SPACE_BEG_chopb     388
-#define MAKETREE_SUP_chopb  387
-#define MAKETREE_INF_chopb  386
-#define PARSE_ELEM_chopb    385
-#define SIMP_ETOI_chopb     384
-#define ETOI_ETOI_chopb     383
-#define TUNSIGNED_chopb     382
-#define BDECR_chopb     381
-#define BINCR_chopb     380
-#define ADDR_chopb  379
-#define NOT_chopb   378
-#define LNEG_chopb  377
-#define POS_chopb   376
-#define NEG_chopb   375
-#define PARAM_TYPE_chopb    374
-#define STRING_LIST_chopb   373
-#define LABEL_chopb     372
-#define THROW_ANSI_chopb    371
-#define ELSE_chopb  370
-#define DECL_TYPE_chopb     369
-#define CLASSNAME_chopb     368
-#define TIDENT_chopb    367
-#define TSIGNED_chopb   366
-#define TSHORT_chopb    365
-#define TCHAR_chopb     364
-#define TINT_chopb  363
-#define RSHI_chopb  362
-#define LSHI_chopb  361
-#define LT_chopb    360
-#define GT_chopb    359
-#define GEQU_chopb  358
-#define LEQU_chopb  357
-#define SPACE_ARROW_chopb   356
-#define TAB_DIRECTIVE_chopb     355
-#define ENUM_PARAMETERS_UNDER_chopb     354
-#define ENUM_VERT_VALUE_chopb   353
-#define PROTECTED_ARRAY_S_TYPEDEF_chopb     352
-#define PROTECTED_ARRAY_TYPEDEF_chopb   351
-#define PROTECTED_ARRAY_S_chopb     350
-#define PROTECTED_ARRAY_chopb   349
-#define PROTECT_MEMB_chopb  348
-#define LANGUAGE_chopb  347
-#define ELIPSIS_EXPRESSION_chopb    346
-#define EXP_chopb   345
-#define ADECR_chopb     344
-#define AINCR_chopb     343
-#define ARROW_chopb     342
-#define REF_chopb   341
-#define VARIADIC_EXPRESSION_chopb   340
-#define EXP_BRA_chopb   339
-#define EXP_LIST_chopb  338
-#define ARROW_MEMB_chopb    337
-#define DOT_MEMB_chopb  336
-#define POINETOI_chopb  335
-#define TIRESUPEETOI_chopb  334
-#define SUPESUPE_chopb  333
-#define INFEINFE_chopb  332
-#define SUPEEGAL_chopb  331
-#define INFEEGAL_chopb  330
-#define NONE_chopb  329
-#define NEW_DECLARATOR_chopb    328
-#define USING_TYPE_chopb    327
-#define USING_NAMESPACE_chopb   326
-#define NAMESPACE_ALIAS_chopb   325
-#define REM_chopb   324
-#define DIV_chopb   323
-#define MUL_chopb   322
-#define POURC_chopb     321
-#define MESSAGE_MAP_chopb   320
-#define MACRO_chopb     319
-#define TDOUBLE_chopb   318
-#define TFLOAT_chopb    317
-#define TLONG_chopb     316
-#define OR_chopb    315
-#define VBARVBAR_chopb  314
-#define AND_chopb   313
-#define COMPOUND_EXT_chopb  312
-#define EXTERNAL_chopb  311
-#define MUTABLE_chopb   310
-#define TIRESUPE_chopb  309
-#define CAPTURE_ALL_chopb   308
-#define LAMBDA_chopb    307
-#define INLINE_NAMESPACE_chopb  306
-#define INITIALIZER_chopb   305
-#define LOR_chopb   304
-#define VBAR_chopb  303
+#define NODE_LIST_chopb     419
+#define NODE_TREE_chopb     418
+#define SPACE_chopb     417
+#define SEP_OMIT_chopb  416
+#define SEP_BEFORE_chopb    415
+#define SEP_AFTER_chopb     414
+#define AFERAFER_chopb  413
+#define ALINEA_chopb    412
+#define CHOP_DEF_chopb  411
+#define NIL_chopb   410
+#define IN_LANG_chopb   409
+#define NEXT_chopb  408
+#define DEF_IDENT_chopb     407
+#define BOX_chopb   406
+#define EXPO_chopb  405
+#define EXPO_AFF_chopb  404
+#define ETOIETOIEGAL_chopb  403
+#define IN_chopb    402
+#define PARSE_chopb     401
+#define NEXTL_chopb     400
+#define VALUE_chopb     399
+#define INFESUPE_chopb  398
+#define FOREACH_chopb   397
+#define INFESEPOSUPE_chopb  396
+#define INFESEPBSUPE_chopb  395
+#define INFESEPASUPE_chopb  394
+#define AOUVAOUV_chopb  393
+#define ARRO_chopb  392
+#define NL_BEG_chopb    391
+#define TAB_BEG_chopb   390
+#define SPACE_BEG_chopb     389
+#define MAKETREE_SUP_chopb  388
+#define MAKETREE_INF_chopb  387
+#define PARSE_ELEM_chopb    386
+#define SIMP_ETOI_chopb     385
+#define ETOI_ETOI_chopb     384
+#define TUNSIGNED_chopb     383
+#define BDECR_chopb     382
+#define BINCR_chopb     381
+#define ADDR_chopb  380
+#define NOT_chopb   379
+#define LNEG_chopb  378
+#define POS_chopb   377
+#define NEG_chopb   376
+#define PARAM_TYPE_chopb    375
+#define STRING_LIST_chopb   374
+#define LABEL_chopb     373
+#define THROW_ANSI_chopb    372
+#define ELSE_chopb  371
+#define DECL_TYPE_chopb     370
+#define CLASSNAME_chopb     369
+#define TIDENT_chopb    368
+#define TSIGNED_chopb   367
+#define TSHORT_chopb    366
+#define TCHAR_chopb     365
+#define TINT_chopb  364
+#define RSHI_chopb  363
+#define LSHI_chopb  362
+#define LT_chopb    361
+#define GT_chopb    360
+#define GEQU_chopb  359
+#define LEQU_chopb  358
+#define SPACE_ARROW_chopb   357
+#define TAB_DIRECTIVE_chopb     356
+#define ENUM_PARAMETERS_UNDER_chopb     355
+#define ENUM_VERT_VALUE_chopb   354
+#define PROTECTED_ARRAY_S_TYPEDEF_chopb     353
+#define PROTECTED_ARRAY_TYPEDEF_chopb   352
+#define PROTECTED_ARRAY_S_chopb     351
+#define PROTECTED_ARRAY_chopb   350
+#define PROTECT_MEMB_chopb  349
+#define LANGUAGE_chopb  348
+#define ELIPSIS_EXPRESSION_chopb    347
+#define EXP_chopb   346
+#define ADECR_chopb     345
+#define AINCR_chopb     344
+#define ARROW_chopb     343
+#define REF_chopb   342
+#define VARIADIC_EXPRESSION_chopb   341
+#define EXP_BRA_chopb   340
+#define EXP_LIST_chopb  339
+#define ARROW_MEMB_chopb    338
+#define DOT_MEMB_chopb  337
+#define POINETOI_chopb  336
+#define TIRESUPEETOI_chopb  335
+#define SUPESUPE_chopb  334
+#define INFEINFE_chopb  333
+#define SUPEEGAL_chopb  332
+#define INFEEGAL_chopb  331
+#define NONE_chopb  330
+#define NEW_DECLARATOR_chopb    329
+#define USING_TYPE_chopb    328
+#define USING_NAMESPACE_chopb   327
+#define NAMESPACE_ALIAS_chopb   326
+#define REM_chopb   325
+#define DIV_chopb   324
+#define MUL_chopb   323
+#define POURC_chopb     322
+#define MESSAGE_MAP_chopb   321
+#define MACRO_chopb     320
+#define TDOUBLE_chopb   319
+#define TFLOAT_chopb    318
+#define TLONG_chopb     317
+#define OR_chopb    316
+#define VBARVBAR_chopb  315
+#define AND_chopb   314
+#define COMPOUND_EXT_chopb  313
+#define EXTERNAL_chopb  312
+#define MUTABLE_chopb   311
+#define TIRESUPE_chopb  310
+#define CAPTURE_ALL_chopb   309
+#define LAMBDA_chopb    308
+#define INLINE_NAMESPACE_chopb  307
+#define INITIALIZER_chopb   306
+#define LOR_chopb   305
+#define VBAR_chopb  304
+#define GENERIC_DEFAULT_chopb   303
 #define GENERIC_ENTRY_chopb     302
 #define GENERIC_chopb   301
 #define DELETE_FUNCTION_chopb   300

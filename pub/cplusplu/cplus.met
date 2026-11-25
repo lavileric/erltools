@@ -3285,7 +3285,7 @@ define generic_entry;
         end
     else
         begin
-        take "default";
+        take #"default";
         take ":";
         retTree = maketree(GENERIC_DEFAULT,take assignment_expression);
         end;
@@ -3294,7 +3294,7 @@ end;
 
 define generic;
     declare retTree,listGeneric,entry;
-    take "_Generic";
+    take #"_Generic";
     take "(";
     retTree = maketree(GENERIC,take assignment_expression,());
     take ",";

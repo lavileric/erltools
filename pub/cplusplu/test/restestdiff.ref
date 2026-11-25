@@ -1,4 +1,4 @@
-aligndec.c_l araz.c_l auto.c_l bit_example.c_l bug.c_l call_funct.c_l case.c_l class.c_l commentafterif.c_l concert.c_l cpluspre.c_l crcCode.c_l dec1.c_l dec2.c_l dec.c_l declar.c_l decl.c_l decl_cond_aff.c_l define.c_l definecomment.c_l elessai.c_l eless.c_l elmain.c_l enum.c_l equalcon.c_l er1.c_l er.c_l essai.c_l ess.c_l except.c_l exception.c_l exp_cast.c_l fa.c_l ff.c_l ffu.c_l fi.c_l fifi.c_l filecommentend.c_l fo.c_l fofo.c_l for.c_l formin.c_l fu.c_l func.c_l funchead.c_l fy.c_l lambda.c_l namespace.c_l newc++.c_l newfeatures.c_l nexcept.c_l oo.c_l parametersunder.c_l re.c_l reer.c_l ref.c_l rfu.c_l rifi.c_l rref.c_l ru.c_l ta.c_l tans1.c_l te.c_l temparg.c_l template.c_l test1.c_l test.c_l testcommentend.c_l testfloat.c_l teststat.c_l testthrow.c_l toto.c_l tref.c_l try.c_l tstruct.c_l ttttest.c_l tu.c_l tw.c_l twi.c_l ty.c_l typedef.c_l tz.c_l uusimStruct.c_l yy.c_l yyy.c_l zz.c_l zzz.c_l
+aligndec.c_l araz.c_l auto.c_l bit_example.c_l bug.c_l call_funct.c_l case.c_l class.c_l commentafterif.c_l concert.c_l cpluspre.c_l crcCode.c_l dec1.c_l dec2.c_l dec.c_l declar.c_l decl.c_l decl_cond_aff.c_l define.c_l definecomment.c_l elessai.c_l eless.c_l elmain.c_l enum.c_l equalcon.c_l er1.c_l er.c_l essai.c_l ess.c_l except.c_l exception.c_l exp_cast.c_l fa.c_l ff.c_l ffu.c_l fi.c_l fifi.c_l filecommentend.c_l fo.c_l fofo.c_l for.c_l formin.c_l fu.c_l func.c_l funchead.c_l fy.c_l generic.c_l lambda.c_l namespace.c_l newc++.c_l newfeatures.c_l nexcept.c_l oo.c_l parametersunder.c_l re.c_l reer.c_l ref.c_l rfu.c_l rifi.c_l rref.c_l ru.c_l ta.c_l tans1.c_l te.c_l temparg.c_l template.c_l test1.c_l test.c_l testcommentend.c_l testfloat.c_l teststat.c_l testthrow.c_l toto.c_l tref.c_l try.c_l tstruct.c_l ttttest.c_l tu.c_l tw.c_l twi.c_l ty.c_l typedef.c_l tz.c_l uusimStruct.c_l yy.c_l yyy.c_l zz.c_l zzz.c_l
 aligndec.c_l
 
 Reading ./c.set ...
@@ -638,6 +638,20 @@ fy.c_l
 Reading ./c.set ...
  Done
 Reading fy.c_l ...
+ Done
+
+ C++ prettyPrinter version 7.0.2, CopyRight(C) 1989-2026 Eric Lavillonniere 
+ C++ prettyPrinter comes with ABSOLUTELY NO WARRANTY.
+ This is free software, and you are welcome to redistribute it 
+ under certain conditions.
+ For details see file COPYING.LESSER in C++ prettyPrinter directory.
+
+
+generic.c_l
+
+Reading ./c.set ...
+ Done
+Reading generic.c_l ...
  Done
 
  C++ prettyPrinter version 7.0.2, CopyRight(C) 1989-2026 Eric Lavillonniere 

@@ -20,11 +20,11 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
     register int Value;
 #line 2343 "cplus.met"
-    Value = strcmp(lexEl.string(),"if");
+    Value = strcmp(lexEl.string(),"goto");
 #line 2343 "cplus.met"
     if (Value > 0) {
 #line 2343 "cplus.met"
-        Value = strcmp(lexEl.string(),"static");
+        Value = strcmp(lexEl.string(),"sizeof");
 #line 2343 "cplus.met"
         if (Value > 0) {
 #line 2343 "cplus.met"
@@ -128,11 +128,23 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"struct")) {
+                        Value = strcmp(lexEl.string(),"struct");
 #line 2343 "cplus.met"
-                            return(STRUCT) ;
+                        if (Value > 0) {
 #line 2343 "cplus.met"
-                        }
+                            return(defaultValue);
+#line 2343 "cplus.met"
+                        } else if (Value < 0) {
+#line 2343 "cplus.met"
+                            if(!strcmp(lexEl.string(),"static")) {
+#line 2343 "cplus.met"
+                                return(STATIC) ;
+#line 2343 "cplus.met"
+                            }
+#line 2343 "cplus.met"
+                        } else 
+#line 2343 "cplus.met"
+                            return(STRUCT);
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
@@ -148,107 +160,107 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
         } else if (Value < 0) {
 #line 2343 "cplus.met"
-            Value = strcmp(lexEl.string(),"private");
+            Value = strcmp(lexEl.string(),"operator");
 #line 2343 "cplus.met"
             if (Value > 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"return");
+                Value = strcmp(lexEl.string(),"register");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"signed");
+                    Value = strcmp(lexEl.string(),"short");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"sizeof")) {
+                        if(!strcmp(lexEl.string(),"signed")) {
 #line 2343 "cplus.met"
-                            return(SIZEOF) ;
+                            return(SIGNED) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"short")) {
+                        if(!strcmp(lexEl.string(),"return")) {
 #line 2343 "cplus.met"
-                            return(SHORT) ;
+                            return(RETURN) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(SIGNED);
+                        return(SHORT);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"public");
+                    Value = strcmp(lexEl.string(),"protected");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"register")) {
+                        if(!strcmp(lexEl.string(),"public")) {
 #line 2343 "cplus.met"
-                            return(REGISTER) ;
+                            return(PUBLIC) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"protected")) {
+                        if(!strcmp(lexEl.string(),"private")) {
 #line 2343 "cplus.met"
-                            return(PROTECTED) ;
+                            return(PRIVATE) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(PUBLIC);
+                        return(PROTECTED);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(RETURN);
+                    return(REGISTER);
 #line 2343 "cplus.met"
             } else if (Value < 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"namespace");
+                Value = strcmp(lexEl.string(),"mutable");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"noexcept");
+                    Value = strcmp(lexEl.string(),"new");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"operator")) {
+                        if(!strcmp(lexEl.string(),"noexcept")) {
 #line 2343 "cplus.met"
-                            return(OPERATOR) ;
+                            return(NOEXCEPT) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"new")) {
+                        if(!strcmp(lexEl.string(),"namespace")) {
 #line 2343 "cplus.met"
-                            return(NEW) ;
+                            return(NAMESPACE) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(NOEXCEPT);
+                        return(NEW);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"long");
+                    Value = strcmp(lexEl.string(),"int");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"mutable")) {
+                        if(!strcmp(lexEl.string(),"long")) {
 #line 2343 "cplus.met"
-                            return(MUTABLE) ;
+                            return(LONG) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        Value = strcmp(lexEl.string(),"int");
+                        Value = strcmp(lexEl.string(),"inline");
 #line 2343 "cplus.met"
                         if (Value > 0) {
 #line 2343 "cplus.met"
@@ -256,139 +268,139 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
                         } else if (Value < 0) {
 #line 2343 "cplus.met"
-                            if(!strcmp(lexEl.string(),"inline")) {
+                            if(!strcmp(lexEl.string(),"if")) {
 #line 2343 "cplus.met"
-                                return(INLINE) ;
+                                return(IF) ;
 #line 2343 "cplus.met"
                             }
 #line 2343 "cplus.met"
                         } else 
 #line 2343 "cplus.met"
-                            return(INT);
+                            return(INLINE);
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(LONG);
+                        return(INT);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(NAMESPACE);
+                    return(MUTABLE);
 #line 2343 "cplus.met"
             } else 
 #line 2343 "cplus.met"
-                return(PRIVATE);
+                return(OPERATOR);
 #line 2343 "cplus.met"
         } else 
 #line 2343 "cplus.met"
-            return(STATIC);
+            return(SIZEOF);
 #line 2343 "cplus.met"
     } else if (Value < 0) {
 #line 2343 "cplus.met"
-        Value = strcmp(lexEl.string(),"const");
+        Value = strcmp(lexEl.string(),"class");
 #line 2343 "cplus.met"
         if (Value > 0) {
 #line 2343 "cplus.met"
-            Value = strcmp(lexEl.string(),"else");
+            Value = strcmp(lexEl.string(),"double");
 #line 2343 "cplus.met"
             if (Value > 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"for");
+                Value = strcmp(lexEl.string(),"float");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"friend");
+                    Value = strcmp(lexEl.string(),"forallsons");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"goto")) {
+                        if(!strcmp(lexEl.string(),"friend")) {
 #line 2343 "cplus.met"
-                            return(GOTO) ;
+                            return(FRIEND) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"forallsons")) {
+                        if(!strcmp(lexEl.string(),"for")) {
 #line 2343 "cplus.met"
-                            return(FORALLSONS) ;
+                            return(FOR) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(FRIEND);
+                        return(FORALLSONS);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"extern");
+                    Value = strcmp(lexEl.string(),"enum");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"float")) {
+                        if(!strcmp(lexEl.string(),"extern")) {
 #line 2343 "cplus.met"
-                            return(FLOAT) ;
+                            return(EXTERN) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"enum")) {
+                        if(!strcmp(lexEl.string(),"else")) {
 #line 2343 "cplus.met"
-                            return(ENUM) ;
+                            return(ELSE) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(EXTERN);
+                        return(ENUM);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(FOR);
+                    return(FLOAT);
 #line 2343 "cplus.met"
             } else if (Value < 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"default");
+                Value = strcmp(lexEl.string(),"decltype");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"do");
+                    Value = strcmp(lexEl.string(),"delete");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"double")) {
+                        if(!strcmp(lexEl.string(),"do")) {
 #line 2343 "cplus.met"
-                            return(DOUBLE) ;
+                            return(DO) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"delete")) {
+                        if(!strcmp(lexEl.string(),"default")) {
 #line 2343 "cplus.met"
-                            return(DELETE) ;
+                            return(DEFAULT) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(DO);
+                        return(DELETE);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"continue");
+                    Value = strcmp(lexEl.string(),"constexpr");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"decltype")) {
+                        if(!strcmp(lexEl.string(),"continue")) {
 #line 2343 "cplus.met"
-                            return(DECLTYPE) ;
+                            return(CONTINUE) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        Value = strcmp(lexEl.string(),"constexpr");
+                        Value = strcmp(lexEl.string(),"consteval");
 #line 2343 "cplus.met"
                         if (Value > 0) {
 #line 2343 "cplus.met"
@@ -396,131 +408,131 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
                         } else if (Value < 0) {
 #line 2343 "cplus.met"
-                            if(!strcmp(lexEl.string(),"consteval")) {
+                            if(!strcmp(lexEl.string(),"const")) {
 #line 2343 "cplus.met"
-                                return(CONSTEVAL) ;
+                                return(CONST) ;
 #line 2343 "cplus.met"
                             }
 #line 2343 "cplus.met"
                         } else 
 #line 2343 "cplus.met"
-                            return(CONSTEXPR);
+                            return(CONSTEVAL);
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(CONTINUE);
+                        return(CONSTEXPR);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(DEFAULT);
+                    return(DECLTYPE);
 #line 2343 "cplus.met"
             } else 
 #line 2343 "cplus.met"
-                return(ELSE);
+                return(DOUBLE);
 #line 2343 "cplus.met"
         } else if (Value < 0) {
 #line 2343 "cplus.met"
-            Value = strcmp(lexEl.string(),"_typedef_protectedArray_s");
+            Value = strcmp(lexEl.string(),"_typedef_protectedArray");
 #line 2343 "cplus.met"
             if (Value > 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"case");
+                Value = strcmp(lexEl.string(),"break");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"char");
+                    Value = strcmp(lexEl.string(),"catch");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"class")) {
+                        if(!strcmp(lexEl.string(),"char")) {
 #line 2343 "cplus.met"
-                            return(CLASS) ;
+                            return(CHAR) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"catch")) {
+                        if(!strcmp(lexEl.string(),"case")) {
 #line 2343 "cplus.met"
-                            return(CATCH) ;
+                            return(CASE) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(CHAR);
+                        return(CATCH);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"auto");
+                    Value = strcmp(lexEl.string(),"asm");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"break")) {
+                        if(!strcmp(lexEl.string(),"auto")) {
 #line 2343 "cplus.met"
-                            return(BREAK) ;
+                            return(AUTO) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"asm")) {
+                        if(!strcmp(lexEl.string(),"_typedef_protectedArray_s")) {
 #line 2343 "cplus.met"
-                            return(ASM) ;
+                            return(_TYPEDEF_PROTECTEDARRAY_S) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(AUTO);
+                        return(ASM);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(CASE);
+                    return(BREAK);
 #line 2343 "cplus.met"
             } else if (Value < 0) {
 #line 2343 "cplus.met"
-                Value = strcmp(lexEl.string(),"_protectedArray_s");
+                Value = strcmp(lexEl.string(),"_protectedArray");
 #line 2343 "cplus.met"
                 if (Value > 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"_protectedPointer_s");
+                    Value = strcmp(lexEl.string(),"_protectedPointer");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"_typedef_protectedArray")) {
+                        if(!strcmp(lexEl.string(),"_protectedPointer_s")) {
 #line 2343 "cplus.met"
-                            return(_TYPEDEF_PROTECTEDARRAY) ;
+                            return(_PROTECTEDPOINTER_S) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"_protectedPointer")) {
+                        if(!strcmp(lexEl.string(),"_protectedArray_s")) {
 #line 2343 "cplus.met"
-                            return(_PROTECTEDPOINTER) ;
+                            return(_PROTECTEDARRAY_S) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(_PROTECTEDPOINTER_S);
+                        return(_PROTECTEDPOINTER);
 #line 2343 "cplus.met"
                 } else if (Value < 0) {
 #line 2343 "cplus.met"
-                    Value = strcmp(lexEl.string(),"__attribute__");
+                    Value = strcmp(lexEl.string(),"__asm__");
 #line 2343 "cplus.met"
                     if (Value > 0) {
 #line 2343 "cplus.met"
-                        if(!strcmp(lexEl.string(),"_protectedArray")) {
+                        if(!strcmp(lexEl.string(),"__attribute__")) {
 #line 2343 "cplus.met"
-                            return(_PROTECTEDARRAY) ;
+                            return(__ATTRIBUTE__) ;
 #line 2343 "cplus.met"
                         }
 #line 2343 "cplus.met"
                     } else if (Value < 0) {
 #line 2343 "cplus.met"
-                        Value = strcmp(lexEl.string(),"__asm__");
+                        Value = strcmp(lexEl.string(),"_Generic");
 #line 2343 "cplus.met"
                         if (Value > 0) {
 #line 2343 "cplus.met"
@@ -536,27 +548,27 @@ int cplus::SortKeyWord (int defaultValue)
 #line 2343 "cplus.met"
                         } else 
 #line 2343 "cplus.met"
-                            return(__ASM__);
+                            return(_GENERIC);
 #line 2343 "cplus.met"
                     } else 
 #line 2343 "cplus.met"
-                        return(__ATTRIBUTE__);
+                        return(__ASM__);
 #line 2343 "cplus.met"
                 } else 
 #line 2343 "cplus.met"
-                    return(_PROTECTEDARRAY_S);
+                    return(_PROTECTEDARRAY);
 #line 2343 "cplus.met"
             } else 
 #line 2343 "cplus.met"
-                return(_TYPEDEF_PROTECTEDARRAY_S);
+                return(_TYPEDEF_PROTECTEDARRAY);
 #line 2343 "cplus.met"
         } else 
 #line 2343 "cplus.met"
-            return(CONST);
+            return(CLASS);
 #line 2343 "cplus.met"
     } else 
 #line 2343 "cplus.met"
-        return(IF);
+        return(GOTO);
 #line 2343 "cplus.met"
     return(defaultValue);
 #line 2343 "cplus.met"
@@ -1662,32 +1674,6 @@ int cplus::Lex ()
                 default :
 #line 317 "cplus.met"
                     UnputChar(1);
-#line 317 "cplus.met"
-                goto _exitDumpToken0;
-#line 317 "cplus.met"
-            }
-#line 317 "cplus.met"
-            break;
-#line 317 "cplus.met"
-        case 'd' :
-#line 317 "cplus.met"
-            NextChar();
-#line 317 "cplus.met"
-            if (GetStringS("efault",1)) {
-#line 317 "cplus.met"
-                lexEl.Value = cplus::DEFAULT;
-#line 317 "cplus.met"
-                firstOnLine = 0;
-#line 317 "cplus.met"
-                tokenAhead = 1;
-#line 317 "cplus.met"
-                PUT_COORD_CALL;
-#line 317 "cplus.met"
-                return(1);
-#line 317 "cplus.met"
-            } else {
-#line 317 "cplus.met"
-                UnputChar(1);
 #line 317 "cplus.met"
                 goto _exitDumpToken0;
 #line 317 "cplus.met"
