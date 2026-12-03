@@ -855,7 +855,7 @@ PTREE DecompCplus::IntDecomp ( const PTREE &paramTree, int funcAlone )
                         "," <S>
                     }
                 }
-                <SEPB> "}";
+                <SEPA> <SEPB> "}";
             } else 
                 @init 
             break ;
@@ -1112,7 +1112,10 @@ PTREE DecompCplus::IntDecomp ( const PTREE &paramTree, int funcAlone )
             @exp <SEPB> "{" @list "}";
             break ;
         case <REF,exp1,exp2> : 
-            @exp1 "." @exp2
+            if ( exp1 != () ) {
+                @exp1
+            }
+            "." @exp2
             break ;
         case <ARROW,exp1,exp2> : 
             @exp1

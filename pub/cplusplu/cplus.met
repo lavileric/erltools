@@ -2904,7 +2904,13 @@ end;
 
 define assignment_end;
     case
-        take "=" : return maketree(AFF,(),take assignment_expression)
+        take "=" :
+            begin
+            if see "{" then
+                return maketree(AFF,(),take initializer)
+            else
+                return maketree(AFF,(),take assignment_expression);
+            end
         take "*=" : return maketree(MUL_AFF,(),take assignment_expression)
         take !SLASEGAL : return maketree(DIV_AFF,(),take assignment_expression)
         take "%=" : return maketree(REM_AFF,(),take assignment_expression)
@@ -3323,6 +3329,10 @@ define primary_expression;
             begin
             return maketree(META,take !META);
             end
+        take !POINT :
+            begin
+            return maketree(REF,(),maketree(IDENT,take !IDENT));
+            end
         see !IDENT :
             if result = take !PUSH_FUNCTION then
                 begin
@@ -3602,7 +3612,7 @@ define exception_list;
 end;
 
 define func_declaration;
-    declare funcTree,opt,decList,range,exception,listRange;
+    declare funcTree,opt,decList,range,exception;
     
     /* pour eviter les pbs du a la confusion entre
       le nom de la fonction et un type */
@@ -3614,13 +3624,6 @@ define func_declaration;
     replacetree(funcTree,4,take parameter_list_extended);
     if range = take range_modifier_function then
         replacetree(funcTree,5,range);
-    
-    /*     begin
-      addlist(listRange,range);
-      while range = take range_modifier_function do
-          addlist(listRange,range);
-      replacetree(funcTree,5,listRange);
-      end;*/
     if exception = take exception_list then
         replacetree(funcTree,9,exception);
     if take "=" then

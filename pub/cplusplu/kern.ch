@@ -42,7 +42,7 @@ PTREE GetIdent ( const PTREE &elem, bool noAff = false, bool getTrailer = false 
     
     // search the name of the declared variable
     PTREE   name = elem ;
-    PTREE   trailer ;
+    PTREE   trailer, name1 ;
     
     while ( name && name != <IDENT> && name != <TIDENT> && name != <DESTRUCT> ) {
         trailer =  name ;
@@ -53,7 +53,14 @@ PTREE GetIdent ( const PTREE &elem, bool noAff = false, bool getTrailer = false 
             case <RANGE_MODIFIER,<>,name> : break ;
             case <EXP_ARRAY,name> : break ;
             case <EXP,name> : break ;
-            case <REF,name> : break ;
+            case <REF,name,name1> : 
+                {
+                    
+                    // in c++ 20 notation .name 
+                    if ( name == () ) 
+                        name =  name1 ;
+                }
+                break ;
             case <ARROW,name> : break ;
             case <ADDR,name> : break ;
             case <TYP_BIT,name> : break ;

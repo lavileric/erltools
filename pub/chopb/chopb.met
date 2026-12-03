@@ -450,6 +450,10 @@ define primary_expression;
             begin
             return maketree(META,take !META);
             end
+        take !POINT :
+            begin
+            return maketree(REF,(),maketree(IDENT,take !IDENT));
+            end
         see !IDENT :
             if result = take !PUSH_FUNCTION then
                 begin

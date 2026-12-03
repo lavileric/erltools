@@ -31,575 +31,614 @@ PPTREE cplus::assignment_end ( int error_free)
 #line 2906 "cplus.met"
     switch( lexEl.Value) {
 #line 2906 "cplus.met"
-#line 2907 "cplus.met"
+#line 2910 "cplus.met"
         case EGAL : 
-#line 2907 "cplus.met"
+#line 2910 "cplus.met"
             tokenAhead = 0 ;
-#line 2907 "cplus.met"
+#line 2910 "cplus.met"
             CommTerm();
-#line 2907 "cplus.met"
-#line 2907 "cplus.met"
-            {
-#line 2907 "cplus.met"
-                PPTREE _ptTree0=0;
-#line 2907 "cplus.met"
-                {
-#line 2907 "cplus.met"
-                    PPTREE _ptTree1=0,_ptRes1=0;
-#line 2907 "cplus.met"
-                    _ptRes1= MakeTree(AFF, 2);
-#line 2907 "cplus.met"
-                    if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2907 "cplus.met"
-                        MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
-                        PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2907 "cplus.met"
-                    }
-#line 2907 "cplus.met"
-                    ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2907 "cplus.met"
-                    _ptTree0=_ptRes1;
-#line 2907 "cplus.met"
-                }
-#line 2907 "cplus.met"
-                _retValue =_ptTree0;
-#line 2907 "cplus.met"
-                goto assignment_end_ret;
-#line 2907 "cplus.met"
-            }
-#line 2907 "cplus.met"
-            break;
-#line 2907 "cplus.met"
+#line 2910 "cplus.met"
 #line 2908 "cplus.met"
+#line 2909 "cplus.met"
+            if ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN( AOUV,"{")){
+#line 2909 "cplus.met"
+#line 2910 "cplus.met"
+                {
+#line 2910 "cplus.met"
+                    PPTREE _ptTree0=0;
+#line 2910 "cplus.met"
+                    {
+#line 2910 "cplus.met"
+                        PPTREE _ptTree1=0,_ptRes1=0;
+#line 2910 "cplus.met"
+                        _ptRes1= MakeTree(AFF, 2);
+#line 2910 "cplus.met"
+                        if ( (_ptTree1=NQUICK_CALL(_Tak(initializer)(error_free), 88, cplus))== (PPTREE) -1 ) {
+#line 2910 "cplus.met"
+                            MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
+                            PROG_EXIT(assignment_end_exit,"assignment_end")
+#line 2910 "cplus.met"
+                        }
+#line 2910 "cplus.met"
+                        ReplaceTree(_ptRes1, 2, _ptTree1);
+#line 2910 "cplus.met"
+                        _ptTree0=_ptRes1;
+#line 2910 "cplus.met"
+                    }
+#line 2910 "cplus.met"
+                    _retValue =_ptTree0;
+#line 2910 "cplus.met"
+                    goto assignment_end_ret;
+#line 2910 "cplus.met"
+                }
+#line 2910 "cplus.met"
+            } else {
+#line 2910 "cplus.met"
+#line 2912 "cplus.met"
+                {
+#line 2912 "cplus.met"
+                    PPTREE _ptTree0=0;
+#line 2912 "cplus.met"
+                    {
+#line 2912 "cplus.met"
+                        PPTREE _ptTree1=0,_ptRes1=0;
+#line 2912 "cplus.met"
+                        _ptRes1= MakeTree(AFF, 2);
+#line 2912 "cplus.met"
+                        if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
+#line 2912 "cplus.met"
+                            MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
+                            PROG_EXIT(assignment_end_exit,"assignment_end")
+#line 2912 "cplus.met"
+                        }
+#line 2912 "cplus.met"
+                        ReplaceTree(_ptRes1, 2, _ptTree1);
+#line 2912 "cplus.met"
+                        _ptTree0=_ptRes1;
+#line 2912 "cplus.met"
+                    }
+#line 2912 "cplus.met"
+                    _retValue =_ptTree0;
+#line 2912 "cplus.met"
+                    goto assignment_end_ret;
+#line 2912 "cplus.met"
+                }
+#line 2912 "cplus.met"
+            }
+#line 2912 "cplus.met"
+#line 2912 "cplus.met"
+            break;
+#line 2912 "cplus.met"
+#line 2914 "cplus.met"
         case ETOIEGAL : 
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
             tokenAhead = 0 ;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
             CommTerm();
-#line 2908 "cplus.met"
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
+#line 2914 "cplus.met"
             {
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                 {
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     _ptRes1= MakeTree(MUL_AFF, 2);
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     }
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                 }
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                 _retValue =_ptTree0;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
                 goto assignment_end_ret;
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
             }
-#line 2908 "cplus.met"
+#line 2914 "cplus.met"
             break;
-#line 2908 "cplus.met"
-#line 2909 "cplus.met"
+#line 2914 "cplus.met"
+#line 2915 "cplus.met"
         case META : 
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
         case SLASEGAL : 
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
             tokenAhead = 0 ;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
             CommTerm();
-#line 2909 "cplus.met"
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
+#line 2915 "cplus.met"
             {
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                 {
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     _ptRes1= MakeTree(DIV_AFF, 2);
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     }
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                 }
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                 _retValue =_ptTree0;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
                 goto assignment_end_ret;
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
             }
-#line 2909 "cplus.met"
+#line 2915 "cplus.met"
             break;
-#line 2909 "cplus.met"
-#line 2910 "cplus.met"
+#line 2915 "cplus.met"
+#line 2916 "cplus.met"
         case POURCEGAL : 
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
             tokenAhead = 0 ;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
             CommTerm();
-#line 2910 "cplus.met"
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
+#line 2916 "cplus.met"
             {
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                 {
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     _ptRes1= MakeTree(REM_AFF, 2);
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     }
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                 }
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                 _retValue =_ptTree0;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
                 goto assignment_end_ret;
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
             }
-#line 2910 "cplus.met"
+#line 2916 "cplus.met"
             break;
-#line 2910 "cplus.met"
-#line 2911 "cplus.met"
+#line 2916 "cplus.met"
+#line 2917 "cplus.met"
         case PLUSEGAL : 
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
             tokenAhead = 0 ;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
             CommTerm();
-#line 2911 "cplus.met"
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
+#line 2917 "cplus.met"
             {
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                 {
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     _ptRes1= MakeTree(PLU_AFF, 2);
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     }
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                 }
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                 _retValue =_ptTree0;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
                 goto assignment_end_ret;
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
             }
-#line 2911 "cplus.met"
+#line 2917 "cplus.met"
             break;
-#line 2911 "cplus.met"
-#line 2912 "cplus.met"
+#line 2917 "cplus.met"
+#line 2918 "cplus.met"
         case TIREEGAL : 
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
             tokenAhead = 0 ;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
             CommTerm();
-#line 2912 "cplus.met"
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
+#line 2918 "cplus.met"
             {
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                 {
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     _ptRes1= MakeTree(MIN_AFF, 2);
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     }
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                 }
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                 _retValue =_ptTree0;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
                 goto assignment_end_ret;
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
             }
-#line 2912 "cplus.met"
+#line 2918 "cplus.met"
             break;
-#line 2912 "cplus.met"
-#line 2913 "cplus.met"
+#line 2918 "cplus.met"
+#line 2919 "cplus.met"
         case INFEINFEEGAL : 
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
             tokenAhead = 0 ;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
             CommTerm();
-#line 2913 "cplus.met"
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
+#line 2919 "cplus.met"
             {
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                 {
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     _ptRes1= MakeTree(LSH_AFF, 2);
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     }
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                 }
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                 _retValue =_ptTree0;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
                 goto assignment_end_ret;
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
             }
-#line 2913 "cplus.met"
+#line 2919 "cplus.met"
             break;
-#line 2913 "cplus.met"
-#line 2914 "cplus.met"
+#line 2919 "cplus.met"
+#line 2920 "cplus.met"
         case SUPESUPEEGAL : 
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
             tokenAhead = 0 ;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
             CommTerm();
-#line 2914 "cplus.met"
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
+#line 2920 "cplus.met"
             {
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                 {
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     _ptRes1= MakeTree(RSH_AFF, 2);
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     }
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                 }
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                 _retValue =_ptTree0;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
                 goto assignment_end_ret;
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
             }
-#line 2914 "cplus.met"
+#line 2920 "cplus.met"
             break;
-#line 2914 "cplus.met"
-#line 2915 "cplus.met"
+#line 2920 "cplus.met"
+#line 2921 "cplus.met"
         case ETCOEGAL : 
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
             tokenAhead = 0 ;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
             CommTerm();
-#line 2915 "cplus.met"
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
+#line 2921 "cplus.met"
             {
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                 {
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     _ptRes1= MakeTree(AND_AFF, 2);
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     }
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                 }
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                 _retValue =_ptTree0;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
                 goto assignment_end_ret;
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
             }
-#line 2915 "cplus.met"
+#line 2921 "cplus.met"
             break;
-#line 2915 "cplus.met"
-#line 2916 "cplus.met"
+#line 2921 "cplus.met"
+#line 2922 "cplus.met"
         case VBAREGAL : 
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
             tokenAhead = 0 ;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
             CommTerm();
-#line 2916 "cplus.met"
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
+#line 2922 "cplus.met"
             {
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                 {
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     _ptRes1= MakeTree(OR_AFF, 2);
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     }
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                 }
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                 _retValue =_ptTree0;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
                 goto assignment_end_ret;
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
             }
-#line 2916 "cplus.met"
+#line 2922 "cplus.met"
             break;
-#line 2916 "cplus.met"
-#line 2917 "cplus.met"
+#line 2922 "cplus.met"
+#line 2923 "cplus.met"
         case CHAPEGAL : 
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             tokenAhead = 0 ;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             CommTerm();
-#line 2917 "cplus.met"
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
+#line 2923 "cplus.met"
             {
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                 PPTREE _ptTree0=0;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                 {
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     PPTREE _ptTree1=0,_ptRes1=0;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     _ptRes1= MakeTree(XOR_AFF, 2);
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     if ( (_ptTree1=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, cplus))== (PPTREE) -1 ) {
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                         MulFreeTree(3,_ptRes1,_ptTree1,_ptTree0);
                         PROG_EXIT(assignment_end_exit,"assignment_end")
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     }
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                     _ptTree0=_ptRes1;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                 }
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                 _retValue =_ptTree0;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
                 goto assignment_end_ret;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             }
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             break;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
         default :
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             CASE_EXIT(assignment_end_exit,"either = or *= or SLASEGAL or %= or += or -= or <<= or >>= or &= or |= or ^=")
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
             break;
-#line 2917 "cplus.met"
+#line 2923 "cplus.met"
     }
-#line 2917 "cplus.met"
-#line 2917 "cplus.met"
-#line 2918 "cplus.met"
+#line 2923 "cplus.met"
+#line 2923 "cplus.met"
+#line 2924 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 return((PPTREE) 0);
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 assignment_end_exit :
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     _Debug = TRACE_RULE("assignment_end",TRACE_EXIT,(PPTREE)0);
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     _funcLevel--;
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     return((PPTREE) -1) ;
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 assignment_end_ret :
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     _Debug = TRACE_RULE("assignment_end",TRACE_RETURN,_retValue);
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
     return _retValue ;
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 }
-#line 2918 "cplus.met"
+#line 2924 "cplus.met"
 
-#line 2918 "cplus.met"
-#line 2921 "cplus.met"
+#line 2924 "cplus.met"
+#line 2927 "cplus.met"
 PPTREE cplus::assignment_expression ( int error_free)
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
 {
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
     int _Debug = TRACE_RULE("assignment_expression",TRACE_ENTER,(PPTREE)0);
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 2921 "cplus.met"
-#line 2921 "cplus.met"
+#line 2927 "cplus.met"
+#line 2927 "cplus.met"
     PPTREE expTree = (PPTREE) 0,expFollow = (PPTREE) 0;
-#line 2921 "cplus.met"
-#line 2923 "cplus.met"
+#line 2927 "cplus.met"
+#line 2929 "cplus.met"
     if ( (expTree=NQUICK_CALL(_Tak(conditional_expression)(error_free), 34, cplus))== (PPTREE) -1 ) {
-#line 2923 "cplus.met"
+#line 2929 "cplus.met"
         MulFreeTree(2,expFollow,expTree);
         PROG_EXIT(assignment_expression_exit,"assignment_expression")
-#line 2923 "cplus.met"
+#line 2929 "cplus.met"
     }
-#line 2923 "cplus.met"
-#line 2924 "cplus.met"
+#line 2929 "cplus.met"
+#line 2930 "cplus.met"
     if (NPUSH_CALL_AFF_VERIF(expFollow = ,_Tak(assignment_end), 20, cplus)){
-#line 2924 "cplus.met"
-#line 2925 "cplus.met"
-#line 2926 "cplus.met"
+#line 2930 "cplus.met"
+#line 2931 "cplus.met"
+#line 2932 "cplus.met"
         ReplaceTree(expFollow ,1 ,expTree );
-#line 2926 "cplus.met"
-#line 2927 "cplus.met"
+#line 2932 "cplus.met"
+#line 2933 "cplus.met"
         expTree = expFollow ;
-#line 2927 "cplus.met"
-#line 2927 "cplus.met"
-#line 2927 "cplus.met"
+#line 2933 "cplus.met"
+#line 2933 "cplus.met"
+#line 2933 "cplus.met"
     }
-#line 2927 "cplus.met"
-#line 2929 "cplus.met"
+#line 2933 "cplus.met"
+#line 2935 "cplus.met"
     {
-#line 2929 "cplus.met"
+#line 2935 "cplus.met"
         _retValue = expTree ;
-#line 2929 "cplus.met"
+#line 2935 "cplus.met"
         goto assignment_expression_ret;
-#line 2929 "cplus.met"
+#line 2935 "cplus.met"
         
-#line 2929 "cplus.met"
+#line 2935 "cplus.met"
     }
-#line 2929 "cplus.met"
-#line 2929 "cplus.met"
-#line 2929 "cplus.met"
+#line 2935 "cplus.met"
+#line 2935 "cplus.met"
+#line 2935 "cplus.met"
 
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 return((PPTREE) 0);
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 assignment_expression_exit :
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     _Debug = TRACE_RULE("assignment_expression",TRACE_EXIT,(PPTREE)0);
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     _funcLevel--;
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     return((PPTREE) -1) ;
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 assignment_expression_ret :
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     _Debug = TRACE_RULE("assignment_expression",TRACE_RETURN,_retValue);
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
     return _retValue ;
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 }
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 
-#line 2930 "cplus.met"
+#line 2936 "cplus.met"
 #line 2419 "cplus.met"
 PPTREE cplus::attribute_call ( int error_free)
 #line 2419 "cplus.met"
@@ -1111,79 +1150,79 @@ base_specifier_elem_ret :
 #line 2099 "cplus.met"
 
 #line 2099 "cplus.met"
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
 PPTREE cplus::bidon ( int error_free)
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
 {
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     int  _oldnoString = noString;
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     int _Debug = TRACE_RULE("bidon",TRACE_ENTER,(PPTREE)0);
-#line 4037 "cplus.met"
+#line 4040 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 4037 "cplus.met"
-#line 4038 "cplus.met"
+#line 4040 "cplus.met"
+#line 4041 "cplus.met"
     {
-#line 4038 "cplus.met"
+#line 4041 "cplus.met"
         noString = 1 ;
-#line 4038 "cplus.met"
-#line 4039 "cplus.met"
-#line 4039 "cplus.met"
+#line 4041 "cplus.met"
+#line 4042 "cplus.met"
+#line 4042 "cplus.met"
         noString =  _oldnoString;
-#line 4039 "cplus.met"
+#line 4042 "cplus.met"
     }
-#line 4039 "cplus.met"
-#line 4039 "cplus.met"
-#line 4040 "cplus.met"
+#line 4042 "cplus.met"
+#line 4042 "cplus.met"
+#line 4043 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 noString =  _oldnoString;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 return((PPTREE) 0);
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 bidon_exit :
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     _Debug = TRACE_RULE("bidon",TRACE_EXIT,(PPTREE)0);
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     _funcLevel--;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     noString =  _oldnoString;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     return((PPTREE) -1) ;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 bidon_ret :
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     _Debug = TRACE_RULE("bidon",TRACE_RETURN,_retValue);
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     noString =  _oldnoString;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
     return _retValue ;
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 }
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 
-#line 4040 "cplus.met"
+#line 4043 "cplus.met"
 #line 2880 "cplus.met"
 PPTREE cplus::bit_field_decl ( int error_free)
 #line 2880 "cplus.met"
@@ -1334,228 +1373,228 @@ bit_field_decl_ret :
 #line 2889 "cplus.met"
 
 #line 2889 "cplus.met"
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
 PPTREE cplus::cast_expression ( int error_free)
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
 {
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
     int _Debug = TRACE_RULE("cast_expression",TRACE_ENTER,(PPTREE)0);
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 3066 "cplus.met"
-#line 3066 "cplus.met"
+#line 3072 "cplus.met"
+#line 3072 "cplus.met"
     PPTREE retTree = (PPTREE) 0;
-#line 3066 "cplus.met"
-#line 3068 "cplus.met"
+#line 3072 "cplus.met"
+#line 3074 "cplus.met"
     if (NPUSH_CALL_AFF_VERIF(retTree = ,_Tak(cast_expression_value), 27, cplus)){
-#line 3068 "cplus.met"
-#line 3069 "cplus.met"
+#line 3074 "cplus.met"
+#line 3075 "cplus.met"
         {
-#line 3069 "cplus.met"
+#line 3075 "cplus.met"
             _retValue = retTree ;
-#line 3069 "cplus.met"
+#line 3075 "cplus.met"
             goto cast_expression_ret;
-#line 3069 "cplus.met"
+#line 3075 "cplus.met"
             
-#line 3069 "cplus.met"
+#line 3075 "cplus.met"
         }
-#line 3069 "cplus.met"
+#line 3075 "cplus.met"
     } else {
-#line 3069 "cplus.met"
-#line 3071 "cplus.met"
+#line 3075 "cplus.met"
+#line 3077 "cplus.met"
         {
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
             PPTREE _ptTree0=0;
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
             if ( (_ptTree0=NQUICK_CALL(_Tak(unary_expression)(error_free), 161, cplus))== (PPTREE) -1 ) {
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
                 MulFreeTree(2,_ptTree0,retTree);
                 PROG_EXIT(cast_expression_exit,"cast_expression")
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
             }
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
             _retValue =_ptTree0;
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
             goto cast_expression_ret;
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
         }
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
     }
-#line 3071 "cplus.met"
-#line 3071 "cplus.met"
-#line 3071 "cplus.met"
+#line 3077 "cplus.met"
+#line 3077 "cplus.met"
+#line 3077 "cplus.met"
 
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 return((PPTREE) 0);
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 cast_expression_exit :
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     _Debug = TRACE_RULE("cast_expression",TRACE_EXIT,(PPTREE)0);
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     _funcLevel--;
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     return((PPTREE) -1) ;
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 cast_expression_ret :
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     _Debug = TRACE_RULE("cast_expression",TRACE_RETURN,_retValue);
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
     return _retValue ;
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 }
-#line 3072 "cplus.met"
+#line 3078 "cplus.met"
 
-#line 3072 "cplus.met"
-#line 3058 "cplus.met"
+#line 3078 "cplus.met"
+#line 3064 "cplus.met"
 PPTREE cplus::cast_expression_value ( int error_free)
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
 {
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
     int _Debug = TRACE_RULE("cast_expression_value",TRACE_ENTER,(PPTREE)0);
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 3058 "cplus.met"
-#line 3058 "cplus.met"
+#line 3064 "cplus.met"
+#line 3064 "cplus.met"
     PPTREE ret = (PPTREE) 0;
-#line 3058 "cplus.met"
-#line 3060 "cplus.met"
+#line 3064 "cplus.met"
+#line 3066 "cplus.met"
     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3060 "cplus.met"
+#line 3066 "cplus.met"
     if (  !SEE_TOKEN( POUV,"(") || !(CommTerm(),1)) {
-#line 3060 "cplus.met"
+#line 3066 "cplus.met"
         MulFreeTree(1,ret);
         TOKEN_EXIT(cast_expression_value_exit,"(")
-#line 3060 "cplus.met"
+#line 3066 "cplus.met"
     } else {
-#line 3060 "cplus.met"
+#line 3066 "cplus.met"
         tokenAhead = 0 ;
-#line 3060 "cplus.met"
+#line 3066 "cplus.met"
     }
-#line 3060 "cplus.met"
-#line 3061 "cplus.met"
+#line 3066 "cplus.met"
+#line 3067 "cplus.met"
     if ( (ret=NQUICK_CALL(_Tak(type_name)(error_free), 157, cplus))== (PPTREE) -1 ) {
-#line 3061 "cplus.met"
+#line 3067 "cplus.met"
         MulFreeTree(1,ret);
         PROG_EXIT(cast_expression_value_exit,"cast_expression_value")
-#line 3061 "cplus.met"
+#line 3067 "cplus.met"
     }
-#line 3061 "cplus.met"
-#line 3062 "cplus.met"
+#line 3067 "cplus.met"
+#line 3068 "cplus.met"
     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3062 "cplus.met"
+#line 3068 "cplus.met"
     if (  !SEE_TOKEN( PFER,")") || !(CommTerm(),1)) {
-#line 3062 "cplus.met"
+#line 3068 "cplus.met"
         MulFreeTree(1,ret);
         TOKEN_EXIT(cast_expression_value_exit,")")
-#line 3062 "cplus.met"
+#line 3068 "cplus.met"
     } else {
-#line 3062 "cplus.met"
+#line 3068 "cplus.met"
         tokenAhead = 0 ;
-#line 3062 "cplus.met"
+#line 3068 "cplus.met"
     }
-#line 3062 "cplus.met"
-#line 3063 "cplus.met"
+#line 3068 "cplus.met"
+#line 3069 "cplus.met"
     {
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
         PPTREE _ptTree0=0;
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
         {
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             PPTREE _ptTree1=0,_ptRes1=0;
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             _ptRes1= MakeTree(CAST, 2);
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             ReplaceTree(_ptRes1, 1, ret );
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             if ( (_ptTree1=NQUICK_CALL(_Tak(cast_expression)(error_free), 26, cplus))== (PPTREE) -1 ) {
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
                 MulFreeTree(4,_ptRes1,_ptTree1,_ptTree0,ret);
                 PROG_EXIT(cast_expression_value_exit,"cast_expression_value")
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             }
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             ReplaceTree(_ptRes1, 2, _ptTree1);
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
             _ptTree0=_ptRes1;
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
         }
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
         _retValue =_ptTree0;
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
         goto cast_expression_value_ret;
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
     }
-#line 3063 "cplus.met"
-#line 3063 "cplus.met"
-#line 3063 "cplus.met"
+#line 3069 "cplus.met"
+#line 3069 "cplus.met"
+#line 3069 "cplus.met"
 
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 return((PPTREE) 0);
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 cast_expression_value_exit :
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     _Debug = TRACE_RULE("cast_expression_value",TRACE_EXIT,(PPTREE)0);
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     _funcLevel--;
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     return((PPTREE) -1) ;
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 cast_expression_value_ret :
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     _Debug = TRACE_RULE("cast_expression_value",TRACE_RETURN,_retValue);
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
     return _retValue ;
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 }
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 
-#line 3064 "cplus.met"
+#line 3070 "cplus.met"
 #line 2185 "cplus.met"
 PPTREE cplus::catch_unit ( int error_free)
 #line 2185 "cplus.met"
@@ -2550,345 +2589,345 @@ complete_class_name_ret :
 #line 2086 "cplus.met"
 
 #line 2086 "cplus.met"
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
 PPTREE cplus::compound_statement ( int error_free)
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
 {
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
     int _Debug = TRACE_RULE("compound_statement",TRACE_ENTER,(PPTREE)0);
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 3691 "cplus.met"
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
+#line 3694 "cplus.met"
     PPTREE _addlist1 = (PPTREE) 0;
-#line 3691 "cplus.met"
-#line 3691 "cplus.met"
+#line 3694 "cplus.met"
+#line 3694 "cplus.met"
     PPTREE statList = (PPTREE) 0,stat = (PPTREE) 0;
-#line 3691 "cplus.met"
-#line 3693 "cplus.met"
+#line 3694 "cplus.met"
+#line 3696 "cplus.met"
     (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 3693 "cplus.met"
+#line 3696 "cplus.met"
     if (  !SEE_TOKEN( AOUV,"{") || !(CommTerm(),1)) {
-#line 3693 "cplus.met"
+#line 3696 "cplus.met"
         MulFreeTree(3,_addlist1,stat,statList);
         TOKEN_EXIT(compound_statement_exit,"{")
-#line 3693 "cplus.met"
+#line 3696 "cplus.met"
     } else {
-#line 3693 "cplus.met"
+#line 3696 "cplus.met"
         tokenAhead = 0 ;
-#line 3693 "cplus.met"
+#line 3696 "cplus.met"
     }
-#line 3693 "cplus.met"
-#line 3694 "cplus.met"
+#line 3696 "cplus.met"
+#line 3697 "cplus.met"
      debut :
-#line 3694 "cplus.met"
-#line 3694 "cplus.met"
+#line 3697 "cplus.met"
+#line 3697 "cplus.met"
     _addlist1 = statList ;
-#line 3694 "cplus.met"
-#line 3696 "cplus.met"
+#line 3697 "cplus.met"
+#line 3699 "cplus.met"
     while (((((NPUSH_CALL_AFF_VERIF(stat = ,_Tak(statement), 149, cplus)) || 
-#line 3696 "cplus.met"
+#line 3699 "cplus.met"
              (NPUSH_CALL_AFF_VERIF(stat = ,_Tak(data_declaration), 45, cplus))) || 
-#line 3696 "cplus.met"
+#line 3699 "cplus.met"
             (NPUSH_CALL_AFF_VERIF(stat = ,_Tak(stat_dir), 145, cplus))) || 
-#line 3696 "cplus.met"
+#line 3699 "cplus.met"
            (NPUSH_CALL_AFF_VERIF(stat = ,_Tak(exception), 63, cplus))) || 
-#line 3696 "cplus.met"
+#line 3699 "cplus.met"
           (NPUSH_CALL_AFF_VERIF(stat = ,_Tak(ext_data_declaration), 76, cplus))) { 
-#line 3696 "cplus.met"
-#line 3698 "cplus.met"
-#line 3698 "cplus.met"
+#line 3699 "cplus.met"
+#line 3701 "cplus.met"
+#line 3701 "cplus.met"
         _addlist1 =AddList(_addlist1 ,stat );
-#line 3698 "cplus.met"
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
+#line 3701 "cplus.met"
         if (statList){
-#line 3698 "cplus.met"
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
+#line 3701 "cplus.met"
             _addlist1 = SonTree (_addlist1 ,2 );
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
         } else {
-#line 3698 "cplus.met"
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
+#line 3701 "cplus.met"
             statList = _addlist1 ;
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
         }
-#line 3698 "cplus.met"
+#line 3701 "cplus.met"
     } 
-#line 3698 "cplus.met"
-#line 3699 "cplus.met"
-    {
-#line 3699 "cplus.met"
-        PPTREE _ptTree0=0;
-#line 3699 "cplus.met"
-        if ( (_ptTree0=NQUICK_CALL(_Tak(none_statement)(error_free), 112, cplus))== (PPTREE) -1 ) {
-#line 3699 "cplus.met"
-            MulFreeTree(4,_ptTree0,_addlist1,stat,statList);
-            PROG_EXIT(compound_statement_exit,"compound_statement")
-#line 3699 "cplus.met"
-        }
-#line 3699 "cplus.met"
-        statList =AddList(statList , _ptTree0);
-#line 3699 "cplus.met"
-    }
-#line 3699 "cplus.met"
-#line 3700 "cplus.met"
-    if (! ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN(AFER,"}") && (tokenAhead = 0,CommTerm(),1))){
-#line 3700 "cplus.met"
 #line 3701 "cplus.met"
 #line 3702 "cplus.met"
-        dumperror ();
+    {
+#line 3702 "cplus.met"
+        PPTREE _ptTree0=0;
+#line 3702 "cplus.met"
+        if ( (_ptTree0=NQUICK_CALL(_Tak(none_statement)(error_free), 112, cplus))== (PPTREE) -1 ) {
+#line 3702 "cplus.met"
+            MulFreeTree(4,_ptTree0,_addlist1,stat,statList);
+            PROG_EXIT(compound_statement_exit,"compound_statement")
+#line 3702 "cplus.met"
+        }
+#line 3702 "cplus.met"
+        statList =AddList(statList , _ptTree0);
+#line 3702 "cplus.met"
+    }
 #line 3702 "cplus.met"
 #line 3703 "cplus.met"
+    if (! ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN(AFER,"}") && (tokenAhead = 0,CommTerm(),1))){
+#line 3703 "cplus.met"
+#line 3704 "cplus.met"
+#line 3705 "cplus.met"
+        dumperror ();
+#line 3705 "cplus.met"
+#line 3706 "cplus.met"
         (tokenAhead == 5|| (LexEndLine(),TRACE_LEX(1)));
-#line 3703 "cplus.met"
+#line 3706 "cplus.met"
         if ( ! TERM_OR_META(END_LINE,"END_LINE") || !(CommTerm(),1)) {
-#line 3703 "cplus.met"
+#line 3706 "cplus.met"
             MulFreeTree(3,_addlist1,stat,statList);
             TOKEN_EXIT(compound_statement_exit,"END_LINE")
-#line 3703 "cplus.met"
+#line 3706 "cplus.met"
         } else {
-#line 3703 "cplus.met"
+#line 3706 "cplus.met"
             tokenAhead = 0 ;
-#line 3703 "cplus.met"
+#line 3706 "cplus.met"
         }
-#line 3703 "cplus.met"
-#line 3704 "cplus.met"
+#line 3706 "cplus.met"
+#line 3707 "cplus.met"
          hasGotError = 1 ;
-#line 3704 "cplus.met"
-#line 3705 "cplus.met"
+#line 3707 "cplus.met"
+#line 3708 "cplus.met"
          goto debut ;
-#line 3705 "cplus.met"
-#line 3705 "cplus.met"
-#line 3705 "cplus.met"
+#line 3708 "cplus.met"
+#line 3708 "cplus.met"
+#line 3708 "cplus.met"
     }
-#line 3705 "cplus.met"
-#line 3707 "cplus.met"
+#line 3708 "cplus.met"
+#line 3710 "cplus.met"
     {
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
         PPTREE _ptTree0=0;
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
         {
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
             PPTREE _ptRes1=0;
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
             _ptRes1= MakeTree(COMPOUND, 1);
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
             ReplaceTree(_ptRes1, 1, statList );
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
             _ptTree0=_ptRes1;
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
         }
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
         _retValue =_ptTree0;
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
         goto compound_statement_ret;
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
     }
-#line 3707 "cplus.met"
-#line 3707 "cplus.met"
-#line 3707 "cplus.met"
+#line 3710 "cplus.met"
+#line 3710 "cplus.met"
+#line 3710 "cplus.met"
 
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 return((PPTREE) 0);
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 compound_statement_exit :
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     _Debug = TRACE_RULE("compound_statement",TRACE_EXIT,(PPTREE)0);
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     _funcLevel--;
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     return((PPTREE) -1) ;
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 compound_statement_ret :
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     _Debug = TRACE_RULE("compound_statement",TRACE_RETURN,_retValue);
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
     return _retValue ;
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 }
-#line 3708 "cplus.met"
+#line 3711 "cplus.met"
 
-#line 3708 "cplus.met"
-#line 2932 "cplus.met"
+#line 3711 "cplus.met"
+#line 2938 "cplus.met"
 PPTREE cplus::conditional_expression ( int error_free)
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
 {
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
     int _value,_nbPre = 0 ;
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
     int _Debug = TRACE_RULE("conditional_expression",TRACE_ENTER,(PPTREE)0);
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 2932 "cplus.met"
-#line 2932 "cplus.met"
+#line 2938 "cplus.met"
+#line 2938 "cplus.met"
     PPTREE expTree = (PPTREE) 0,condTree = (PPTREE) 0;
-#line 2932 "cplus.met"
-#line 2934 "cplus.met"
+#line 2938 "cplus.met"
+#line 2940 "cplus.met"
     if ( (expTree=NQUICK_CALL(_Tak(logical_or_expression)(error_free), 98, cplus))== (PPTREE) -1 ) {
-#line 2934 "cplus.met"
+#line 2940 "cplus.met"
         MulFreeTree(2,condTree,expTree);
         PROG_EXIT(conditional_expression_exit,"conditional_expression")
-#line 2934 "cplus.met"
+#line 2940 "cplus.met"
     }
-#line 2934 "cplus.met"
-#line 2935 "cplus.met"
+#line 2940 "cplus.met"
+#line 2941 "cplus.met"
     if ((tokenAhead == 1|| (Lex(),TRACE_LEX(1)))&&SEE_TOKEN(INTE,"?") && (tokenAhead = 0,CommTerm(),1)){
-#line 2935 "cplus.met"
-#line 2936 "cplus.met"
-#line 2937 "cplus.met"
+#line 2941 "cplus.met"
+#line 2942 "cplus.met"
+#line 2943 "cplus.met"
         {
-#line 2937 "cplus.met"
+#line 2943 "cplus.met"
             PPTREE _ptRes0=0;
-#line 2937 "cplus.met"
+#line 2943 "cplus.met"
             _ptRes0= MakeTree(COND_AFF, 3);
-#line 2937 "cplus.met"
+#line 2943 "cplus.met"
             ReplaceTree(_ptRes0, 1, expTree );
-#line 2937 "cplus.met"
+#line 2943 "cplus.met"
             condTree=_ptRes0;
-#line 2937 "cplus.met"
+#line 2943 "cplus.met"
         }
-#line 2937 "cplus.met"
-#line 2938 "cplus.met"
+#line 2943 "cplus.met"
+#line 2944 "cplus.met"
         {
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
             PPTREE _ptTree0=0;
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
             if ( (_ptTree0=NQUICK_CALL(_Tak(expression)(error_free), 67, cplus))== (PPTREE) -1 ) {
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
                 MulFreeTree(3,_ptTree0,condTree,expTree);
                 PROG_EXIT(conditional_expression_exit,"conditional_expression")
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
             }
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
             ReplaceTree(condTree , 2 , _ptTree0);
-#line 2938 "cplus.met"
+#line 2944 "cplus.met"
         }
-#line 2938 "cplus.met"
-#line 2939 "cplus.met"
+#line 2944 "cplus.met"
+#line 2945 "cplus.met"
         (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 2939 "cplus.met"
+#line 2945 "cplus.met"
         if (  !SEE_TOKEN( DPOI,":") || !(CommTerm(),1)) {
-#line 2939 "cplus.met"
+#line 2945 "cplus.met"
             MulFreeTree(2,condTree,expTree);
             TOKEN_EXIT(conditional_expression_exit,":")
-#line 2939 "cplus.met"
+#line 2945 "cplus.met"
         } else {
-#line 2939 "cplus.met"
+#line 2945 "cplus.met"
             tokenAhead = 0 ;
-#line 2939 "cplus.met"
+#line 2945 "cplus.met"
         }
-#line 2939 "cplus.met"
-#line 2940 "cplus.met"
+#line 2945 "cplus.met"
+#line 2946 "cplus.met"
         {
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
             PPTREE _ptTree0=0;
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
             {
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
                 PPTREE _ptTree1=0;
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
                 if ( (_ptTree1=NQUICK_CALL(_Tak(conditional_expression)(error_free), 34, cplus))== (PPTREE) -1 ) {
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
                     MulFreeTree(4,_ptTree1,_ptTree0,condTree,expTree);
                     PROG_EXIT(conditional_expression_exit,"conditional_expression")
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
                 }
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
                 _ptTree0=ReplaceTree(condTree , 3 , _ptTree1);
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
             }
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
             _retValue =_ptTree0;
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
             goto conditional_expression_ret;
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
         }
-#line 2940 "cplus.met"
-#line 2940 "cplus.met"
-#line 2940 "cplus.met"
+#line 2946 "cplus.met"
+#line 2946 "cplus.met"
+#line 2946 "cplus.met"
     } else {
-#line 2940 "cplus.met"
-#line 2943 "cplus.met"
+#line 2946 "cplus.met"
+#line 2949 "cplus.met"
         {
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
             _retValue = expTree ;
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
             goto conditional_expression_ret;
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
             
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
         }
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
     }
-#line 2943 "cplus.met"
-#line 2943 "cplus.met"
-#line 2943 "cplus.met"
+#line 2949 "cplus.met"
+#line 2949 "cplus.met"
+#line 2949 "cplus.met"
 
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 return((PPTREE) 0);
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 conditional_expression_exit :
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     _Debug = TRACE_RULE("conditional_expression",TRACE_EXIT,(PPTREE)0);
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     _funcLevel--;
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     return((PPTREE) -1) ;
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 conditional_expression_ret :
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     _Debug = TRACE_RULE("conditional_expression",TRACE_RETURN,_retValue);
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
     return _retValue ;
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 }
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 
-#line 2944 "cplus.met"
+#line 2950 "cplus.met"
 #line 2386 "cplus.met"
 PPTREE cplus::const_or_volatile ( int error_free)
 #line 2386 "cplus.met"

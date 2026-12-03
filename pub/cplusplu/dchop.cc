@@ -1879,6 +1879,8 @@ PTREE DecompCplus::IntDecomp ( const PTREE &paramTree, int funcAlone )
                                                                     }
                                                 
                                              }
+                            SepAfter();
+                            
                             SepBefore();
                             
                             PrintString("}");
@@ -2939,8 +2941,11 @@ PTREE DecompCplus::IntDecomp ( const PTREE &paramTree, int funcAlone )
             
         _Case364 : 
             ;
-            decomp(exp1);
-            
+            if ( !((!exp1)) ) {
+                                    decomp(exp1);
+                                    
+                                    
+                                }
             PrintString(".");
             decomp(exp2);
             

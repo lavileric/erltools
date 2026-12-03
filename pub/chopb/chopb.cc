@@ -848,83 +848,83 @@ multiplicative_expression_ret :
 #line 368 "chopb.met"
 
 #line 368 "chopb.met"
-#line 644 "chopb.met"
+#line 648 "chopb.met"
 PPTREE chopb::old ( int error_free)
-#line 644 "chopb.met"
+#line 648 "chopb.met"
 {
-#line 644 "chopb.met"
+#line 648 "chopb.met"
     PFILE_POSITION _filePosition = (PFILE_POSITION) 0;
 
-#line 644 "chopb.met"
+#line 648 "chopb.met"
     int _value,_nbPre = 0 ;
-#line 644 "chopb.met"
+#line 648 "chopb.met"
     PCOMM_ELEM _ptPreComm = ((tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1))),listComm?LookComm(&_nbPre):(_funcLevel++,(PCOMM_ELEM)0));
-#line 644 "chopb.met"
+#line 648 "chopb.met"
     int _Debug = TRACE_RULE("old",TRACE_ENTER,(PPTREE)0);
-#line 644 "chopb.met"
+#line 648 "chopb.met"
     PPTREE lastTree = _lastTree,_retValue ;
-#line 644 "chopb.met"
-#line 645 "chopb.met"
+#line 648 "chopb.met"
+#line 649 "chopb.met"
     {
-#line 645 "chopb.met"
+#line 649 "chopb.met"
         PPTREE _ptTree0=0;
-#line 645 "chopb.met"
+#line 649 "chopb.met"
         {
-#line 645 "chopb.met"
+#line 649 "chopb.met"
             PPTREE _ptRes1=0;
-#line 645 "chopb.met"
+#line 649 "chopb.met"
             _ptRes1= MakeTree(BOX, 1);
-#line 645 "chopb.met"
+#line 649 "chopb.met"
             _ptTree0=_ptRes1;
-#line 645 "chopb.met"
+#line 649 "chopb.met"
         }
-#line 645 "chopb.met"
+#line 649 "chopb.met"
         _retValue =_ptTree0;
-#line 645 "chopb.met"
+#line 649 "chopb.met"
         goto old_ret;
-#line 645 "chopb.met"
+#line 649 "chopb.met"
     }
-#line 645 "chopb.met"
-#line 645 "chopb.met"
-#line 645 "chopb.met"
+#line 649 "chopb.met"
+#line 649 "chopb.met"
+#line 649 "chopb.met"
 
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 return((PPTREE) 0);
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 old_exit :
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     _Debug = TRACE_RULE("old",TRACE_EXIT,(PPTREE)0);
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     _funcLevel--;
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     return((PPTREE) -1) ;
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 old_ret :
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     _Debug = TRACE_RULE("old",TRACE_RETURN,_retValue);
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 646 "chopb.met"
+#line 650 "chopb.met"
     return _retValue ;
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 }
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 
-#line 646 "chopb.met"
+#line 650 "chopb.met"
 #line 322 "chopb.met"
 PPTREE chopb::postfix_expression ( int error_free)
 #line 322 "chopb.met"
@@ -2077,401 +2077,460 @@ PPTREE chopb::primary_expression ( int error_free)
             break;
 #line 451 "chopb.met"
 #line 453 "chopb.met"
-        case IDENT : 
+        case POINT : 
+#line 453 "chopb.met"
+            tokenAhead = 0 ;
+#line 453 "chopb.met"
+            CommTerm();
 #line 453 "chopb.met"
 #line 454 "chopb.met"
-            if ((tokenAhead == 12|| (PushFunction(),TRACE_LEX(1)))&&TERM_OR_META(PUSH_FUNCTION,"PUSH_FUNCTION") && !(tokenAhead = 0) && ( BUILD_TERM_META(result))) {
-#line 454 "chopb.met"
 #line 455 "chopb.met"
-#line 456 "chopb.met"
+            {
+#line 455 "chopb.met"
+                PPTREE _ptTree0=0;
+#line 455 "chopb.met"
+                {
+#line 455 "chopb.met"
+                    PPTREE _ptTree1=0,_ptRes1=0;
+#line 455 "chopb.met"
+                    _ptRes1= MakeTree(REF, 2);
+#line 455 "chopb.met"
+                    {
+#line 455 "chopb.met"
+                        PPTREE _ptTree2=0,_ptRes2=0;
+#line 455 "chopb.met"
+                        _ptRes2= MakeTree(IDENT, 1);
+#line 455 "chopb.met"
+                        (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
+#line 455 "chopb.met"
+                        if ( ! TERM_OR_META(IDENT,"IDENT") || !(BUILD_TERM_META(_ptTree2))) {
+#line 455 "chopb.met"
+                            MulFreeTree(10,_ptRes2,_ptTree2,_ptRes1,_ptTree1,_ptTree0,_addlist1,expTree,list,result,statTree);
+                            TOKEN_EXIT(primary_expression_exit,"IDENT")
+#line 455 "chopb.met"
+                        } else {
+#line 455 "chopb.met"
+                            tokenAhead = 0 ;
+#line 455 "chopb.met"
+                        }
+#line 455 "chopb.met"
+                        ReplaceTree(_ptRes2, 1, _ptTree2);
+#line 455 "chopb.met"
+                        _ptTree1=_ptRes2;
+#line 455 "chopb.met"
+                    }
+#line 455 "chopb.met"
+                    ReplaceTree(_ptRes1, 2, _ptTree1);
+#line 455 "chopb.met"
+                    _ptTree0=_ptRes1;
+#line 455 "chopb.met"
+                }
+#line 455 "chopb.met"
+                _retValue =_ptTree0;
+#line 455 "chopb.met"
+                goto primary_expression_ret;
+#line 455 "chopb.met"
+            }
+#line 455 "chopb.met"
+#line 455 "chopb.met"
+            break;
+#line 455 "chopb.met"
+#line 457 "chopb.met"
+        case IDENT : 
+#line 457 "chopb.met"
+#line 458 "chopb.met"
+            if ((tokenAhead == 12|| (PushFunction(),TRACE_LEX(1)))&&TERM_OR_META(PUSH_FUNCTION,"PUSH_FUNCTION") && !(tokenAhead = 0) && ( BUILD_TERM_META(result))) {
+#line 458 "chopb.met"
+#line 459 "chopb.met"
+#line 460 "chopb.met"
                 (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 456 "chopb.met"
+#line 460 "chopb.met"
                 if (  !SEE_TOKEN( POUV,"(") || !(CommTerm(),1)) {
-#line 456 "chopb.met"
+#line 460 "chopb.met"
                     MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                     TOKEN_EXIT(primary_expression_exit,"(")
-#line 456 "chopb.met"
+#line 460 "chopb.met"
                 } else {
-#line 456 "chopb.met"
+#line 460 "chopb.met"
                     tokenAhead = 0 ;
-#line 456 "chopb.met"
+#line 460 "chopb.met"
                 }
-#line 456 "chopb.met"
-#line 457 "chopb.met"
+#line 460 "chopb.met"
+#line 461 "chopb.met"
                 {
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                     PPTREE _ptTree0=0;
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                     {
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         PPTREE _ptTree1=0,_ptRes1=0;
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         _ptRes1= MakeTree(IDENT, 1);
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         (tokenAhead == 11|| (PushArgument(),TRACE_LEX(1)));
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         if ( ! TERM_OR_META(PUSH_ARGUMENT,"PUSH_ARGUMENT") || !(BUILD_TERM_META(_ptTree1))) {
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                             MulFreeTree(8,_ptRes1,_ptTree1,_ptTree0,_addlist1,expTree,list,result,statTree);
                             TOKEN_EXIT(primary_expression_exit,"PUSH_ARGUMENT")
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         } else {
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                             tokenAhead = 0 ;
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         }
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                         _ptTree0=_ptRes1;
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                     }
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                     list =AddList(list , _ptTree0);
-#line 457 "chopb.met"
+#line 461 "chopb.met"
                 }
-#line 457 "chopb.met"
-#line 458 "chopb.met"
+#line 461 "chopb.met"
+#line 462 "chopb.met"
                 (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 458 "chopb.met"
+#line 462 "chopb.met"
                 if (  !SEE_TOKEN( VIRG,",") || !(CommTerm(),1)) {
-#line 458 "chopb.met"
+#line 462 "chopb.met"
                     MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                     TOKEN_EXIT(primary_expression_exit,",")
-#line 458 "chopb.met"
+#line 462 "chopb.met"
                 } else {
-#line 458 "chopb.met"
+#line 462 "chopb.met"
                     tokenAhead = 0 ;
-#line 458 "chopb.met"
+#line 462 "chopb.met"
                 }
-#line 458 "chopb.met"
-#line 459 "chopb.met"
+#line 462 "chopb.met"
+#line 463 "chopb.met"
                 {
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                     PPTREE _ptTree0=0;
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                     if ( (_ptTree0=NQUICK_CALL(_Tak(expression)(error_free), 67, chopb))== (PPTREE) -1 ) {
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                         MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                         PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                     }
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                     list =AddList(list , _ptTree0);
-#line 459 "chopb.met"
+#line 463 "chopb.met"
                 }
-#line 459 "chopb.met"
-#line 460 "chopb.met"
+#line 463 "chopb.met"
+#line 464 "chopb.met"
                 {
-#line 460 "chopb.met"
+#line 464 "chopb.met"
                     PPTREE _ptRes0=0;
-#line 460 "chopb.met"
+#line 464 "chopb.met"
                     _ptRes0= MakeTree(EXP_SEQ, 1);
-#line 460 "chopb.met"
+#line 464 "chopb.met"
                     ReplaceTree(_ptRes0, 1, list );
-#line 460 "chopb.met"
+#line 464 "chopb.met"
                     expTree=_ptRes0;
-#line 460 "chopb.met"
+#line 464 "chopb.met"
                 }
-#line 460 "chopb.met"
-#line 461 "chopb.met"
+#line 464 "chopb.met"
+#line 465 "chopb.met"
                 (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 461 "chopb.met"
+#line 465 "chopb.met"
                 if (  !SEE_TOKEN( PFER,")") || !(CommTerm(),1)) {
-#line 461 "chopb.met"
+#line 465 "chopb.met"
                     MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                     TOKEN_EXIT(primary_expression_exit,")")
-#line 461 "chopb.met"
+#line 465 "chopb.met"
                 } else {
-#line 461 "chopb.met"
+#line 465 "chopb.met"
                     tokenAhead = 0 ;
-#line 461 "chopb.met"
+#line 465 "chopb.met"
                 }
-#line 461 "chopb.met"
-#line 462 "chopb.met"
+#line 465 "chopb.met"
+#line 466 "chopb.met"
                 {
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                     PPTREE _ptTree0=0;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                     {
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         PPTREE _ptTree1=0,_ptRes1=0;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         _ptRes1= MakeTree(EXP_LIST, 2);
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         {
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                             PPTREE _ptRes2=0;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                             _ptRes2= MakeTree(IDENT, 1);
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                             ReplaceTree(_ptRes2, 1, result );
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                             _ptTree1=_ptRes2;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         }
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         ReplaceTree(_ptRes1, 1, _ptTree1);
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         ReplaceTree(_ptRes1, 2, expTree );
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                         _ptTree0=_ptRes1;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                     }
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                     _retValue =_ptTree0;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                     goto primary_expression_ret;
-#line 462 "chopb.met"
+#line 466 "chopb.met"
                 }
-#line 462 "chopb.met"
-#line 462 "chopb.met"
-#line 462 "chopb.met"
+#line 466 "chopb.met"
+#line 466 "chopb.met"
+#line 466 "chopb.met"
             } else {
-#line 462 "chopb.met"
-#line 465 "chopb.met"
+#line 466 "chopb.met"
+#line 469 "chopb.met"
                 {
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                     PPTREE _ptTree0=0;
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                     if ( (_ptTree0=NQUICK_CALL(_Tak(qualified_name)(error_free), 126, chopb))== (PPTREE) -1 ) {
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                         MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                         PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                     }
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                     _retValue =_ptTree0;
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                     goto primary_expression_ret;
-#line 465 "chopb.met"
+#line 469 "chopb.met"
                 }
-#line 465 "chopb.met"
+#line 469 "chopb.met"
             }
-#line 465 "chopb.met"
+#line 469 "chopb.met"
             break;
-#line 465 "chopb.met"
-#line 466 "chopb.met"
+#line 469 "chopb.met"
+#line 470 "chopb.met"
         case STRING : 
-#line 466 "chopb.met"
-#line 466 "chopb.met"
+#line 470 "chopb.met"
+#line 470 "chopb.met"
             {
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                 PPTREE _ptTree0=0;
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(string_list)(error_free), 151, chopb))== (PPTREE) -1 ) {
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                     MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                     PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                 }
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                 _retValue =_ptTree0;
-#line 466 "chopb.met"
+#line 470 "chopb.met"
                 goto primary_expression_ret;
-#line 466 "chopb.met"
+#line 470 "chopb.met"
             }
-#line 466 "chopb.met"
+#line 470 "chopb.met"
             break;
-#line 466 "chopb.met"
-#line 467 "chopb.met"
+#line 470 "chopb.met"
+#line 471 "chopb.met"
         case VA_ARG : 
-#line 467 "chopb.met"
+#line 471 "chopb.met"
             tokenAhead = 0 ;
-#line 467 "chopb.met"
+#line 471 "chopb.met"
             CommTerm();
-#line 467 "chopb.met"
-#line 468 "chopb.met"
-#line 469 "chopb.met"
+#line 471 "chopb.met"
+#line 472 "chopb.met"
+#line 473 "chopb.met"
             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 469 "chopb.met"
+#line 473 "chopb.met"
             if (  !SEE_TOKEN( POUV,"(") || !(CommTerm(),1)) {
-#line 469 "chopb.met"
+#line 473 "chopb.met"
                 MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                 TOKEN_EXIT(primary_expression_exit,"(")
-#line 469 "chopb.met"
+#line 473 "chopb.met"
             } else {
-#line 469 "chopb.met"
+#line 473 "chopb.met"
                 tokenAhead = 0 ;
-#line 469 "chopb.met"
+#line 473 "chopb.met"
             }
-#line 469 "chopb.met"
-#line 470 "chopb.met"
+#line 473 "chopb.met"
+#line 474 "chopb.met"
             {
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 PPTREE _ptTree0=0,_ptRes0=0;
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 _ptRes0= MakeTree(VA_ARG, 2);
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(assignment_expression)(error_free), 21, chopb))== (PPTREE) -1 ) {
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                     MulFreeTree(7,_ptRes0,_ptTree0,_addlist1,expTree,list,result,statTree);
                     PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 }
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 ReplaceTree(_ptRes0, 1, _ptTree0);
-#line 470 "chopb.met"
+#line 474 "chopb.met"
                 expTree=_ptRes0;
-#line 470 "chopb.met"
+#line 474 "chopb.met"
             }
-#line 470 "chopb.met"
-#line 471 "chopb.met"
+#line 474 "chopb.met"
+#line 475 "chopb.met"
             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 471 "chopb.met"
+#line 475 "chopb.met"
             if (  !SEE_TOKEN( VIRG,",") || !(CommTerm(),1)) {
-#line 471 "chopb.met"
+#line 475 "chopb.met"
                 MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                 TOKEN_EXIT(primary_expression_exit,",")
-#line 471 "chopb.met"
+#line 475 "chopb.met"
             } else {
-#line 471 "chopb.met"
+#line 475 "chopb.met"
                 tokenAhead = 0 ;
-#line 471 "chopb.met"
+#line 475 "chopb.met"
             }
-#line 471 "chopb.met"
-#line 472 "chopb.met"
+#line 475 "chopb.met"
+#line 476 "chopb.met"
             {
-#line 472 "chopb.met"
+#line 476 "chopb.met"
                 PPTREE _ptTree0=0;
-#line 472 "chopb.met"
+#line 476 "chopb.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(type_name)(error_free), 157, chopb))== (PPTREE) -1 ) {
-#line 472 "chopb.met"
+#line 476 "chopb.met"
                     MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                     PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 472 "chopb.met"
+#line 476 "chopb.met"
                 }
-#line 472 "chopb.met"
+#line 476 "chopb.met"
                 ReplaceTree(expTree , 2 , _ptTree0);
-#line 472 "chopb.met"
+#line 476 "chopb.met"
             }
-#line 472 "chopb.met"
-#line 473 "chopb.met"
+#line 476 "chopb.met"
+#line 477 "chopb.met"
             (tokenAhead == 1|| (Lex(),TRACE_LEX(1)));
-#line 473 "chopb.met"
+#line 477 "chopb.met"
             if (  !SEE_TOKEN( PFER,")") || !(CommTerm(),1)) {
-#line 473 "chopb.met"
+#line 477 "chopb.met"
                 MulFreeTree(5,_addlist1,expTree,list,result,statTree);
                 TOKEN_EXIT(primary_expression_exit,")")
-#line 473 "chopb.met"
+#line 477 "chopb.met"
             } else {
-#line 473 "chopb.met"
+#line 477 "chopb.met"
                 tokenAhead = 0 ;
-#line 473 "chopb.met"
+#line 477 "chopb.met"
             }
-#line 473 "chopb.met"
-#line 474 "chopb.met"
+#line 477 "chopb.met"
+#line 478 "chopb.met"
             {
-#line 474 "chopb.met"
+#line 478 "chopb.met"
                 _retValue = expTree ;
-#line 474 "chopb.met"
+#line 478 "chopb.met"
                 goto primary_expression_ret;
-#line 474 "chopb.met"
+#line 478 "chopb.met"
                 
-#line 474 "chopb.met"
+#line 478 "chopb.met"
             }
-#line 474 "chopb.met"
-#line 474 "chopb.met"
+#line 478 "chopb.met"
+#line 478 "chopb.met"
             break;
-#line 474 "chopb.met"
-#line 476 "chopb.met"
+#line 478 "chopb.met"
+#line 480 "chopb.met"
         case COUV : 
-#line 476 "chopb.met"
-#line 476 "chopb.met"
+#line 480 "chopb.met"
+#line 480 "chopb.met"
             {
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                 PPTREE _ptTree0=0;
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(lambda)(error_free), 95, chopb))== (PPTREE) -1 ) {
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                     MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                     PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                 }
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                 _retValue =_ptTree0;
-#line 476 "chopb.met"
+#line 480 "chopb.met"
                 goto primary_expression_ret;
-#line 476 "chopb.met"
+#line 480 "chopb.met"
             }
-#line 476 "chopb.met"
+#line 480 "chopb.met"
             break;
-#line 476 "chopb.met"
-#line 477 "chopb.met"
+#line 480 "chopb.met"
+#line 481 "chopb.met"
         default : 
-#line 477 "chopb.met"
-#line 477 "chopb.met"
+#line 481 "chopb.met"
+#line 481 "chopb.met"
             {
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                 PPTREE _ptTree0=0;
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                 if ( (_ptTree0=NQUICK_CALL(_Tak(constan)(error_free), 36, chopb))== (PPTREE) -1 ) {
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                     MulFreeTree(6,_ptTree0,_addlist1,expTree,list,result,statTree);
                     PROG_EXIT(primary_expression_exit,"primary_expression")
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                 }
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                 _retValue =_ptTree0;
-#line 477 "chopb.met"
+#line 481 "chopb.met"
                 goto primary_expression_ret;
-#line 477 "chopb.met"
+#line 481 "chopb.met"
             }
-#line 477 "chopb.met"
+#line 481 "chopb.met"
             break;
-#line 477 "chopb.met"
+#line 481 "chopb.met"
     }
-#line 477 "chopb.met"
-#line 477 "chopb.met"
-#line 478 "chopb.met"
+#line 481 "chopb.met"
+#line 481 "chopb.met"
+#line 482 "chopb.met"
 (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,(PPTREE) 0,lastTree); else {_lastTree=(PPTREE)0;_funcLevel--;}
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 parse =  _oldparse;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 inMakeTree =  _oldinMakeTree;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 return((PPTREE) 0);
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 primary_expression_exit :
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     _Debug = TRACE_RULE("primary_expression",TRACE_EXIT,(PPTREE)0);
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     _funcLevel--;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     parse =  _oldparse;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     inMakeTree =  _oldinMakeTree;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     return((PPTREE) -1) ;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 primary_expression_ret :
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     _Debug = TRACE_RULE("primary_expression",TRACE_RETURN,_retValue);
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     (tokenAhead|| (LexComment(),tokenAhead=-1,TRACE_LEX(1)));
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     if (_nbPre || listComm) AddComm(_ptPreComm,_nbPre,_retValue,lastTree); else {_lastTree=_retValue;_funcLevel--;}
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     parse =  _oldparse;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     inMakeTree =  _oldinMakeTree;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
     return _retValue ;
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 }
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 
-#line 478 "chopb.met"
+#line 482 "chopb.met"
 #line 260 "chopb.met"
 PPTREE chopb::prog ( int error_free)
 #line 260 "chopb.met"
